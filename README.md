@@ -15,9 +15,21 @@ Trang web tĩnh (HTML/CSS/JS thuần) giúp học tiếng Tagalog bằng cách g
 
 ## Dữ liệu
 
-- `data.json` được sinh tự động từ `tao_pdf_tagalog.py` (95 chủ đề) và
-  `dinh_nghia_tieng_tagalog.py` (95 định nghĩa tiếng Tagalog).
+- `data.json` được sinh tự động từ `tao_pdf_tagalog.py` (100 chủ đề) và
+  `dinh_nghia_tieng_tagalog.py` (100 định nghĩa tiếng Tagalog).
+- `cau.json` gồm câu song ngữ từ kho GitHub và câu mới lấy từ tài liệu
+  Telegram (`du_lieu_tagalog/cau_tu_telegram.json`).
+- `data.json` có thêm mục `tu_vung_tu_telegram` (từ/cụm từ mới từ sách ảnh
+  Telegram trích bằng OCR).
 - Không chứa mật khẩu, token hay Service Account.
+
+## Nguồn tài liệu Telegram
+
+- 4 nhóm Tagalog riêng tư: *Tiếng Tagalog AI 02/03/04*, *Bài tập - Tiếng Tagalog*.
+- Tài khoản `@xiuche_gaigoi2025`: 50 file `.docx` (50 chủ đề × 50 câu), 3 sách PDF,
+  149 ảnh sách/ bài học được OCR, và file Excel 500 câu Anh – Tagalog – Việt.
+- Script xử lý: `tai_tai_lieu_tagalog_telegram.py`, `ocr_anh_tagalog.py`,
+  `trich_xuat_tai_lieu_tagalog.py`, `xay_du_lieu_tagalog_telegram.py`.
 
 ## Chạy thử local
 
