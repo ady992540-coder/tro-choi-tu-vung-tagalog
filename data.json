@@ -45617,5 +45617,562 @@
       "tl": "Wastong Salin sa Filipino",
       "vi": "Bản dịch tiếng Philipin chính xác"
     }
+  ],
+  "tu_vung_tu_telegram": [
+    {
+      "id": 9700001,
+      "tl": "Mas masarap",
+      "vi": "Ngon hơn"
+    },
+    {
+      "id": 9700002,
+      "tl": "Hunyo",
+      "vi": "tháng sáu"
+    },
+    {
+      "id": 9700004,
+      "tl": "Enero",
+      "vi": "tháng Giêng"
+    },
+    {
+      "id": 9700005,
+      "tl": "Hulyo",
+      "vi": "tháng bảy"
+    },
+    {
+      "id": 9700006,
+      "tl": "Sabado",
+      "vi": "thứ bảy"
+    },
+    {
+      "id": 9700007,
+      "tl": "Sa sakay",
+      "vi": "Trên tàu"
+    },
+    {
+      "id": 9700009,
+      "tl": "Sa akin",
+      "vi": "Với tôi"
+    },
+    {
+      "id": 9700010,
+      "tl": "Naniniwala ako sa",
+      "vi": "tôi tin vào"
+    },
+    {
+      "id": 9700011,
+      "tl": "Tsansa mong",
+      "vi": "cơ hội của bạn"
+    },
+    {
+      "id": 9700015,
+      "tl": "Kaibigan niya",
+      "vi": "Bạn của anh ấy"
+    },
+    {
+      "id": 9700016,
+      "tl": "Sa Disyembre",
+      "vi": "Vào tháng 12?"
+    },
+    {
+      "id": 9700022,
+      "tl": "Pumunta ka",
+      "vi": "bạn đi"
+    },
+    {
+      "id": 9700034,
+      "tl": "Marso ngayon",
+      "vi": "Bây giờ là tháng ba"
+    },
+    {
+      "id": 9700035,
+      "tl": "Mga Petsa",
+      "vi": "Ngày"
+    },
+    {
+      "id": 9700039,
+      "tl": "Isang linggo",
+      "vi": "một tuần"
+    },
+    {
+      "id": 9700040,
+      "tl": "Isang oras",
+      "vi": "Một giờ"
+    },
+    {
+      "id": 9700041,
+      "tl": "Isang araw",
+      "vi": "Một ngày"
+    },
+    {
+      "id": 9700044,
+      "tl": "Isang dekada",
+      "vi": "Một thập kỷ"
+    },
+    {
+      "id": 9700045,
+      "tl": "Isang taon",
+      "vi": "một năm"
+    },
+    {
+      "id": 9700046,
+      "tl": "Isang siglo",
+      "vi": "Một thế kỷ"
+    },
+    {
+      "id": 9700047,
+      "tl": "Mga Panahon",
+      "vi": "Mùa"
+    },
+    {
+      "id": 9700048,
+      "tl": "Mga Buwan",
+      "vi": "Tháng"
+    },
+    {
+      "id": 9700049,
+      "tl": "Araw ng Pagkabuhay",
+      "vi": "ngày lễ Phục sinh"
+    },
+    {
+      "id": 9700051,
+      "tl": "Bakasyon,",
+      "vi": "kỳ nghỉ,"
+    },
+    {
+      "id": 9700053,
+      "tl": "Miyerkules,Huwebes,",
+      "vi": "Thứ Tư, Thứ Năm,"
+    },
+    {
+      "id": 9700054,
+      "tl": "Watch TV",
+      "vi": "xem tivi"
+    },
+    {
+      "id": 9700056,
+      "tl": "Anong oras na",
+      "vi": "bây giờ là mấy giờ"
+    },
+    {
+      "id": 9700057,
+      "tl": "Alas siyete",
+      "vi": "Bảy giờ"
+    },
+    {
+      "id": 9700058,
+      "tl": "Ilan ang",
+      "vi": "Có bao nhiêu"
+    },
+    {
+      "id": 9700059,
+      "tl": "isang milyon",
+      "vi": "một triệu"
+    },
+    {
+      "id": 9700061,
+      "tl": "Masustansiya ng pagkain",
+      "vi": "Thực phẩm dinh dưỡng"
+    },
+    {
+      "id": 9700062,
+      "tl": "Pinakamalaking bansa",
+      "vi": "Đất nước lớn nhất"
+    },
+    {
+      "id": 9700063,
+      "tl": "Libro iyan",
+      "vi": "Đó là một cuốn sách"
+    },
+    {
+      "id": 9700065,
+      "tl": "Sa eroplano",
+      "vi": "Trên máy bay"
+    },
+    {
+      "id": 9700066,
+      "tl": "na oras",
+      "vi": "lần đó"
+    },
+    {
+      "id": 9700067,
+      "tl": "ng oras",
+      "vi": "thời gian"
+    },
+    {
+      "id": 9700068,
+      "tl": "Mas mura iyan",
+      "vi": "Cái đó rẻ hơn"
+    },
+    {
+      "id": 9700074,
+      "tl": "Ice cream",
+      "vi": "Kem"
+    },
+    {
+      "id": 9700075,
+      "tl": "Ang opisina",
+      "vi": "Văn phòng"
+    },
+    {
+      "id": 9700081,
+      "tl": "Siya si",
+      "vi": "Anh ấy là"
+    },
+    {
+      "id": 9700084,
+      "tl": "Siya nakatira",
+      "vi": "Anh ấy sống"
+    },
+    {
+      "id": 9700085,
+      "tl": "Siyang asawa",
+      "vi": "Anh ấy là vợ"
+    },
+    {
+      "id": 9700086,
+      "tl": "Ang Kaibigan Ko",
+      "vi": "Bạn của tôi"
+    },
+    {
+      "id": 9700087,
+      "tl": "Siya sa",
+      "vi": "Anh ấy ở"
+    },
+    {
+      "id": 9700089,
+      "tl": "Ko siya",
+      "vi": "Tôi có anh ấy"
+    },
+    {
+      "id": 9700095,
+      "tl": "Ang mga",
+      "vi": "Những cái đó"
+    },
+    {
+      "id": 9700097,
+      "tl": "Ko.Si",
+      "vi": "I. Sĩ"
+    },
+    {
+      "id": 9700099,
+      "tl": "Mga Wika",
+      "vi": "Ngôn ngữ"
+    },
+    {
+      "id": 9700100,
+      "tl": "Mga Bansa",
+      "vi": "Quốc gia"
+    },
+    {
+      "id": 9700101,
+      "tl": "Ako nakatira",
+      "vi": "tôi sống"
+    },
+    {
+      "id": 9700104,
+      "tl": "Sige.Bay",
+      "vi": "Được rồi. Ông"
+    },
+    {
+      "id": 9700105,
+      "tl": "Ang pangalan ko",
+      "vi": "Tên tôi là"
+    },
+    {
+      "id": 9700106,
+      "tl": "Ang apelyido ko",
+      "vi": "Họ của tôi"
+    },
+    {
+      "id": 9700108,
+      "tl": "Kagigising lang",
+      "vi": "Vừa thức dậy"
+    },
+    {
+      "id": 9700110,
+      "tl": "Sa telepono",
+      "vi": "Trên điện thoại"
+    },
+    {
+      "id": 9700111,
+      "tl": "Noong Lunes",
+      "vi": "vào thứ hai"
+    },
+    {
+      "id": 9700112,
+      "tl": "Kaarawan niya",
+      "vi": "Hôm nay là sinh nhật anh ấy"
+    },
+    {
+      "id": 9700114,
+      "tl": "Sa Linggo",
+      "vi": "vào chủ nhật"
+    },
+    {
+      "id": 9700115,
+      "tl": "Sa Biyernes",
+      "vi": "vào thứ sáu"
+    },
+    {
+      "id": 9700116,
+      "tl": "Tuwing Lunes",
+      "vi": "Thứ Hai hàng tuần"
+    },
+    {
+      "id": 9700117,
+      "tl": "Sa party kagabi",
+      "vi": "Tại bữa tiệc tối qua"
+    },
+    {
+      "id": 9700118,
+      "tl": "Sa Sabado",
+      "vi": "Vào thứ bảy?"
+    },
+    {
+      "id": 9700121,
+      "tl": "Damdamin t",
+      "vi": "cảm thấy t"
+    },
+    {
+      "id": 9700122,
+      "tl": "Nagustuhan ko",
+      "vi": "tôi thích nó"
+    },
+    {
+      "id": 9700123,
+      "tl": "Nalaman ko",
+      "vi": "tôi phát hiện ra"
+    },
+    {
+      "id": 9700124,
+      "tl": "Sinasabi mo",
+      "vi": "bạn nói?"
+    },
+    {
+      "id": 9700125,
+      "tl": "Naranasan ko",
+      "vi": "Tôi đã trải nghiệm nó"
+    },
+    {
+      "id": 9700126,
+      "tl": "Natuklasan ko",
+      "vi": "tôi phát hiện ra"
+    },
+    {
+      "id": 9700127,
+      "tl": "Naintindihan ko",
+      "vi": "tôi đã hiểu"
+    },
+    {
+      "id": 9700132,
+      "tl": "Malapit dito",
+      "vi": "gần đây à?"
+    },
+    {
+      "id": 9700134,
+      "tl": "Ang bata",
+      "vi": "đứa trẻ"
+    },
+    {
+      "id": 9700138,
+      "tl": "Tatawagan ko siya",
+      "vi": "tôi sẽ gọi cho anh ấy"
+    },
+    {
+      "id": 9700140,
+      "tl": "Hindi siya",
+      "vi": "Anh ấy không phải"
+    },
+    {
+      "id": 9700141,
+      "tl": "Gusto nilang",
+      "vi": "Họ thích nó"
+    },
+    {
+      "id": 9700142,
+      "tl": "Natutuwa ako",
+      "vi": "tôi rất vui"
+    },
+    {
+      "id": 9700143,
+      "tl": "Nagtatrabaho ako",
+      "vi": "tôi đang làm việc"
+    },
+    {
+      "id": 9700144,
+      "tl": "Phone someone",
+      "vi": "Gọi điện cho ai đó"
+    },
+    {
+      "id": 9700145,
+      "tl": "Huwag kang",
+      "vi": "Phải không bạn"
+    },
+    {
+      "id": 9700148,
+      "tl": "Masarap ito",
+      "vi": "Nó ngon"
+    },
+    {
+      "id": 9700149,
+      "tl": "Tuwing Sabado",
+      "vi": "Thứ bảy hàng tuần"
+    },
+    {
+      "id": 9700150,
+      "tl": "Sa Customs",
+      "vi": "Tại hải quan"
+    },
+    {
+      "id": 9700151,
+      "tl": "Walang bumibili",
+      "vi": "Không có ai mua"
+    },
+    {
+      "id": 9700156,
+      "tl": "Sana hi",
+      "vi": "Tôi hy vọng xin chào"
+    },
+    {
+      "id": 9700157,
+      "tl": "Gagawa na",
+      "vi": "Nó sẽ được thực hiện"
+    },
+    {
+      "id": 9700158,
+      "tl": "Kailangan ni",
+      "vi": "Điều này là cần thiết"
+    },
+    {
+      "id": 9700161,
+      "tl": "Mainit ang",
+      "vi": "trời nóng quá"
+    },
+    {
+      "id": 9700162,
+      "tl": "Malinaw ang",
+      "vi": "Rõ ràng là"
+    },
+    {
+      "id": 9700163,
+      "tl": "Tahimik ang",
+      "vi": "Yên tĩnh"
+    },
+    {
+      "id": 9700164,
+      "tl": "Maayos ang",
+      "vi": "ổn"
+    },
+    {
+      "id": 9700165,
+      "tl": "Malinis ang",
+      "vi": "Làm sạch"
+    },
+    {
+      "id": 9700166,
+      "tl": "Paano ang",
+      "vi": "Thế còn"
+    },
+    {
+      "id": 9700167,
+      "tl": "Kumusta ang",
+      "vi": "thế nào là"
+    },
+    {
+      "id": 9700169,
+      "tl": "Ng gusali",
+      "vi": "Của tòa nhà"
+    },
+    {
+      "id": 9700170,
+      "tl": "Gusto Kong",
+      "vi": "tôi muốn"
+    },
+    {
+      "id": 9700171,
+      "tl": "Dahil sa",
+      "vi": "Bởi vì"
+    },
+    {
+      "id": 9700174,
+      "tl": "Siya.Tapos,",
+      "vi": "Anh ấy. Sau đó,"
+    },
+    {
+      "id": 9700182,
+      "tl": "Tanong oras",
+      "vi": "Thời gian hỏi đáp"
+    },
+    {
+      "id": 9700183,
+      "tl": "Anong araw",
+      "vi": "một ngày tuyệt vời"
+    },
+    {
+      "id": 9700184,
+      "tl": "Ano ito",
+      "vi": "nó là gì vậy"
+    },
+    {
+      "id": 9700185,
+      "tl": "Magkano iyan",
+      "vi": "cái đó bao nhiêu"
+    },
+    {
+      "id": 9700186,
+      "tl": "Mura ito",
+      "vi": "Nó rẻ"
+    },
+    {
+      "id": 9700187,
+      "tl": "Mga Araw",
+      "vi": "ngày"
+    },
+    {
+      "id": 9700188,
+      "tl": "Araw ng Kalayaan",
+      "vi": "ngày độc lập"
+    },
+    {
+      "id": 9700189,
+      "tl": "Isang bilyon",
+      "vi": "Một tỷ"
+    },
+    {
+      "id": 9700190,
+      "tl": "Mas bata siya",
+      "vi": "Anh ấy trẻ hơn"
+    },
+    {
+      "id": 9700191,
+      "tl": "kaysa rito",
+      "vi": "hơn ở đây"
+    },
+    {
+      "id": 9700192,
+      "tl": "Sa kanya",
+      "vi": "Gửi anh ấy"
+    },
+    {
+      "id": 9700193,
+      "tl": "Ang palayaw",
+      "vi": "Biệt danh"
+    },
+    {
+      "id": 9700194,
+      "tl": "Ang bagahe",
+      "vi": "Hành lý"
+    },
+    {
+      "id": 9700195,
+      "tl": "Ng mga",
+      "vi": "Trong số đó"
+    },
+    {
+      "id": 9700196,
+      "tl": "Sa mga",
+      "vi": "Trong số đó"
+    }
   ]
 }
