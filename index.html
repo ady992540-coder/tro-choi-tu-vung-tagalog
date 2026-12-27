@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trò chơi từ vựng Tagalog: ghép cặp Việt - Tagalog hoặc Tagalog - giải thích bằng Tagalog, theo 95 chủ đề đời sống.">
+  <title>Trò ch</title>ơi từ vựng Tagalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">🟢 HỌC TAGALOG BẰNG TRÒ CHƠI</div>
+      <h1>🎮 Trò chơi từ vựng Tagalog</h1></h1>
+      <p class="subtitle">95 chủ đề đời sống · ghép cặp Việt ↔ Tagalog hoặc Tagalog ↔ giải thích bằng Tagalog</p>
+      <div class="stats" aria-label="Thống kê">
+        <div class="stat"><span class="label">Điểm</span><span id="statScore" class="value">0</span></div>
+        <div class="stat"><span class="label">Đã ghép</span><span id="statMatched" class="value">0</span></div>
+        <div class="stat"><span class="label">Chuỗi đúng</span><span id="statStreak" class="value">0</span></div>
+        <div class="stat"><span class="label">Thời gian</span><span id="statTime" class="value">00:00</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel" aria-label="Điều khiển">
+      <div class="row">
+        <label class="field">
+          <span>🔵 Chọn nhóm ch</span>ủ đề</span>
+          <select id="groupSelect"></select>
+        </label>
+        <div class="field">
+          <span></span>🟣 Chế độ chơi</span>
+          <div class="modes" role="group" aria-label="Chế độ chơi">
+            <button class="mode-btn active" data-mode="vi_tl" type="button">Việt ↔ Tagalog</button>
+            <button class="mode-btn" data-mode="tl_ndef" type="button">Tagalog ↔ Giải thích</button>
+          </div>
+        </div>
+        <button id="newRoundBtn" class="btn primary" type="button">🔄 Ván mới</button>
+      </div>
+      <div id="hint" class="hint" role="status" aria-live="polite">Chọn 2 thẻ tương ứng. Ghép xong 6 cặp là thắng ván.</div>
+      <div class="progress" aria-label="Tiến độ học">
+        <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+        <span id="progressText" class="progress-text">Đã học 0 / 95 từ</span>
+      </div>
+    </section>
+
+    <section id="board" class="board" aria-live="polite" aria-label="Bàn chơi"></section>
+
+    <section id="winPanel" class="win hidden" aria-live="assertive">
+      <h2>🎉 Ghép xong</h2> 6 cặp!</h2>
+      <p id="winText"></p>
+      <button id="nextRoundBtn" class="btn primary" type="button">▶️ Ván tiếp</button>
+    </section>
+
+    <footer class="foot">
+      <p>🟤 D</p>ữ liệu: 95 chủ đề Tagalog · 95 định nghĩa tiếng Tagalog · nguồn <code>data</code>.json</code></p>
+      <p class="foot-actions">
+        <button id="resetBtn" class="btn ghost" type="button">🗑️ Xóa tiến độ học</button>
+      </p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
