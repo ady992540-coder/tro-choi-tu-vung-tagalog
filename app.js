@@ -186,6 +186,15 @@
                (it.trai_nghia_tl && it.trai_nghia_tl.length);
       });
     }
+    if (state.mode === "tu_vung") {
+      var words = [];
+      list.forEach(function (it) {
+        (it.tu_vung || []).forEach(function (w) {
+          words.push({ id: w.id, tl: w.tl, vi: w.vi });
+        });
+      });
+      return words;
+    }
     return list;
   }
 
@@ -225,6 +234,9 @@
       } else if (state.mode === "tl_ndef") {
         cards.push({ key: item.id + "-tl", itemId: item.id, kind: "tl", text: item.tl, tag: "TAGALOG", pair: idx });
         cards.push({ key: item.id + "-ndef", itemId: item.id, kind: "ndef", text: item.dinh_nghia, tag: "GIẢI THÍCH", pair: idx });
+      } else if (state.mode === "tu_vung") {
+        cards.push({ key: item.id + "-wvi", itemId: item.id, kind: "vvi", text: item.vi, tag: "NGHĨA VIỆT", pair: idx });
+        cards.push({ key: item.id + "-wtl", itemId: item.id, kind: "vtl", text: item.tl, tag: "TAGALOG", pair: idx });
       } else {
         // Chế độ 3: Tagalog ↔ Tagalog (đồng nghĩa / trái nghĩa)
         var syn = item.dong_nghia_tl || [];
@@ -247,8 +259,8 @@
 
   function cardClass(c) {
     var cls = "card";
-    if (c.kind === "vi") cls += " vi";
-    else if (c.kind === "tl") cls += " tl";
+    if (c.kind === "vi" || c.kind === "vvi") cls += " vi";
+    else if (c.kind === "tl" || c.kind === "vtl") cls += " tl";
     else if (c.kind === "ndef") cls += " ndef";
     else if (c.kind === "syn") cls += " syn";
     else if (c.kind === "ant") cls += " ant";
@@ -256,8 +268,8 @@
   }
 
   function tagClass(kind) {
-    if (kind === "vi") return "vi";
-    if (kind === "tl") return "tl";
+    if (kind === "vi" || kind === "vvi") return "vi";
+    if (kind === "tl" || kind === "vtl") return "tl";
     if (kind === "ndef") return "def";
     if (kind === "syn") return "syn";
     if (kind === "ant") return "ant";
@@ -265,7 +277,7 @@
   }
 
   function textClass(kind) {
-    if (kind === "tl") return "text tl-word";
+    if (kind === "tl" || kind === "vtl") return "text tl-word";
     if (kind === "ndef") return "text def-text";
     if (kind === "syn") return "text syn-word";
     if (kind === "ant") return "text ant-word";
@@ -321,7 +333,7 @@
       a.btn.classList.add("matched", "locked", "pair-" + a.pair);
       btn.classList.add("matched", "locked", "pair-" + c.pair);
       state.matched += 1;
-      state.learned[c.itemId] = true;
+      if (c.itemId < 1000) state.learned[c.itemId] = true;
       saveLearned();
       updateProgress();
       updateStats();
@@ -359,7 +371,12 @@
   function findItem(id) {
     if (!state.data) return null;
     for (var i = 0; i < state.data.tu.length; i++) {
-      if (state.data.tu[i].id === id) return state.data.tu[i];
+      var t = state.data.tu[i];
+      if (t.id === id) return t;
+      var tv = t.tu_vung || [];
+      for (var j = 0; j < tv.length; j++) {
+        if (tv[j].id === id) return { tl: tv[j].tl, vi: tv[j].vi, is_word: true };
+      }
     }
     return null;
   }
@@ -387,7 +404,9 @@
     var pairs = pickPairs();
     if (!pairs.length) {
       el.board.innerHTML = "";
-      el.hint.textContent = "🔴 Không có dữ liệu cho nhóm này.";
+      el.hint.textContent = state.mode === "tu_vung"
+        ? "🔴 Nhóm này chưa có từ vựng chi tiết (đang mở dần theo buổi)."
+        : "🔴 Không có dữ liệu cho nhóm này.";
       return;
     }
     state.cards = makeCards(pairs);
