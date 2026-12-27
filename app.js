@@ -19,7 +19,8 @@
     timerId: null,
     learned: {},
     cursor: 0,
-    deck: []
+    deck: [],
+    sound: true
   };
 
   var el = {
@@ -28,6 +29,7 @@
     newRoundBtn: document.getElementById("newRoundBtn"),
     nextRoundBtn: document.getElementById("nextRoundBtn"),
     resetBtn: document.getElementById("resetBtn"),
+    soundBtn: document.getElementById("soundBtn"),
     board: document.getElementById("board"),
     winPanel: document.getElementById("winPanel"),
     winText: document.getElementById("winText"),
@@ -40,6 +42,67 @@
     progressText: document.getElementById("progressText")
   };
 
+  /* ------------------------- Âm thanh (Web Audio) ------------------------- */
+  var audioCtx = null;
+
+  function getAudio() {
+    try {
+      if (!audioCtx) {
+        var AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        audioCtx = new AC();
+      }
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      return audioCtx;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function tone(ctx, freq, start, dur, type, vol) {
+    var osc = ctx.createOscillator();
+    var gain = ctx.createGain();
+    osc.type = type || "sine";
+    osc.frequency.setValueAtTime(freq, start);
+    gain.gain.setValueAtTime(0.0001, start);
+    gain.gain.exponentialRampToValueAtTime(vol || 0.18, start + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(start);
+    osc.stop(start + dur + 0.05);
+  }
+
+  function playCorrect() {
+    if (!state.sound) return;
+    var ctx = getAudio();
+    if (!ctx) return;
+    var t = ctx.currentTime;
+    tone(ctx, 660, t, 0.1, "sine", 0.2);
+    tone(ctx, 880, t + 0.11, 0.16, "sine", 0.2);
+  }
+
+  function playWrong() {
+    if (!state.sound) return;
+    var ctx = getAudio();
+    if (!ctx) return;
+    var t = ctx.currentTime;
+    tone(ctx, 220, t, 0.16, "square", 0.12);
+    tone(ctx, 165, t + 0.14, 0.2, "square", 0.12);
+  }
+
+  function playWin() {
+    if (!state.sound) return;
+    var ctx = getAudio();
+    if (!ctx) return;
+    var t = ctx.currentTime;
+    var notes = [523, 659, 784, 1047];
+    for (var i = 0; i < notes.length; i++) {
+      tone(ctx, notes[i], t + i * 0.12, 0.2, "triangle", 0.2);
+    }
+  }
+
+  /* ------------------------- Lưu tiến độ ------------------------- */
   function loadLearned() {
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -98,6 +161,7 @@
     }
   }
 
+  /* ------------------------- Dữ liệu / chọn cặp ------------------------- */
   function shuffle(arr) {
     var a = arr.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -111,16 +175,24 @@
 
   function itemsForCurrentGroup() {
     if (!state.data) return [];
-    if (state.group === "all") return state.data.tu.slice();
-    var gid = Number(state.group);
-    return state.data.tu.filter(function (it) { return it.nhom === gid; });
+    var list = state.data.tu.slice();
+    if (state.group !== "all") {
+      var gid = Number(state.group);
+      list = list.filter(function (it) { return it.nhom === gid; });
+    }
+    if (state.mode === "tl_dn_tn") {
+      list = list.filter(function (it) {
+        return (it.dong_nghia_tl && it.dong_nghia_tl.length) ||
+               (it.trai_nghia_tl && it.trai_nghia_tl.length);
+      });
+    }
+    return list;
   }
 
   function pickPairs() {
     var pool = itemsForCurrentGroup();
     if (!pool.length) return [];
 
-    // Xáo lại bộ bài khi dùng hết.
     if (!state.deck.length || state.cursor >= state.deck.length) {
       state.deck = shuffle(pool.map(function (it) { return it.id; }));
       state.cursor = 0;
@@ -146,13 +218,28 @@
 
   function makeCards(pairs) {
     var cards = [];
-    pairs.forEach(function (item) {
+    pairs.forEach(function (item, idx) {
       if (state.mode === "vi_tl") {
-        cards.push({ key: item.id + "-vi", itemId: item.id, kind: "vi", text: item.vi, tag: "VIỆT" });
-        cards.push({ key: item.id + "-tl", itemId: item.id, kind: "tl", text: item.tl, tag: "TAGALOG" });
+        cards.push({ key: item.id + "-vi", itemId: item.id, kind: "vi", text: item.vi, tag: "VIỆT", pair: idx });
+        cards.push({ key: item.id + "-tl", itemId: item.id, kind: "tl", text: item.tl, tag: "TAGALOG", pair: idx });
+      } else if (state.mode === "tl_ndef") {
+        cards.push({ key: item.id + "-tl", itemId: item.id, kind: "tl", text: item.tl, tag: "TAGALOG", pair: idx });
+        cards.push({ key: item.id + "-ndef", itemId: item.id, kind: "ndef", text: item.dinh_nghia, tag: "GIẢI THÍCH", pair: idx });
       } else {
-        cards.push({ key: item.id + "-tl", itemId: item.id, kind: "tl", text: item.tl, tag: "TAGALOG" });
-        cards.push({ key: item.id + "-ndef", itemId: item.id, kind: "ndef", text: item.dinh_nghia, tag: "GIẢI THÍCH" });
+        // Chế độ 3: Tagalog ↔ Tagalog (đồng nghĩa / trái nghĩa)
+        var syn = item.dong_nghia_tl || [];
+        var ant = item.trai_nghia_tl || [];
+        var opts = [];
+        if (syn.length) {
+          opts.push({ kind: "syn", text: syn[Math.floor(Math.random() * syn.length)], tag: "ĐỒNG NGHĨA" });
+        }
+        if (ant.length) {
+          opts.push({ kind: "ant", text: ant[Math.floor(Math.random() * ant.length)], tag: "TRÁI NGHĨA" });
+        }
+        if (!opts.length) return;
+        var pick = opts[Math.floor(Math.random() * opts.length)];
+        cards.push({ key: item.id + "-tl", itemId: item.id, kind: "tl", text: item.tl, tag: "TAGALOG", pair: idx });
+        cards.push({ key: item.id + "-" + pick.kind, itemId: item.id, kind: pick.kind, text: pick.text, tag: pick.tag, pair: idx });
       }
     });
     return shuffle(cards);
@@ -161,9 +248,28 @@
   function cardClass(c) {
     var cls = "card";
     if (c.kind === "vi") cls += " vi";
-    if (c.kind === "tl") cls += " tl";
-    if (c.kind === "ndef") cls += " ndef";
+    else if (c.kind === "tl") cls += " tl";
+    else if (c.kind === "ndef") cls += " ndef";
+    else if (c.kind === "syn") cls += " syn";
+    else if (c.kind === "ant") cls += " ant";
     return cls;
+  }
+
+  function tagClass(kind) {
+    if (kind === "vi") return "vi";
+    if (kind === "tl") return "tl";
+    if (kind === "ndef") return "def";
+    if (kind === "syn") return "syn";
+    if (kind === "ant") return "ant";
+    return "def";
+  }
+
+  function textClass(kind) {
+    if (kind === "tl") return "text tl-word";
+    if (kind === "ndef") return "text def-text";
+    if (kind === "syn") return "text syn-word";
+    if (kind === "ant") return "text ant-word";
+    return "text";
   }
 
   function renderBoard() {
@@ -176,11 +282,11 @@
       btn.setAttribute("data-item", String(c.itemId));
 
       var tag = document.createElement("span");
-      tag.className = "tag " + (c.kind === "vi" ? "vi" : c.kind === "tl" ? "tl" : "def");
+      tag.className = "tag " + tagClass(c.kind);
       tag.textContent = c.tag;
 
       var text = document.createElement("span");
-      text.className = "text" + (c.kind === "tl" ? " tl-word" : c.kind === "ndef" ? " def-text" : "");
+      text.className = textClass(c.kind);
       text.textContent = c.text;
 
       btn.appendChild(tag);
@@ -190,26 +296,16 @@
     });
   }
 
-  function showCard(btn, c) {
-    // Tất cả thẻ đã mở sẵn từ đầu, không cần lật.
-    btn.classList.remove("back");
-  }
-
-  function hideCard(btn) {
-    // Không giấu thẻ nữa — nội dung luôn hiển thị.
-    btn.classList.remove("wrong");
-  }
-
   function onCardClick(btn, c) {
     if (state.lock) return;
     if (btn.classList.contains("matched")) return;
     if (state.first && state.first.key === c.key) return;
 
+    getAudio();
     startTimer();
-    showCard(btn, c);
 
     if (!state.first) {
-      state.first = { key: c.key, itemId: c.itemId, btn: btn };
+      state.first = { key: c.key, itemId: c.itemId, pair: c.pair, btn: btn, text: c.text, kind: c.kind };
       btn.classList.add("selected");
       el.hint.textContent = "🟡 Chọn thẻ tương ứng còn lại.";
       return;
@@ -220,25 +316,30 @@
     a.btn.classList.remove("selected");
 
     if (a.itemId === c.itemId) {
-      // Đúng
       state.streak += 1;
       state.score += 10 + Math.min(state.streak - 1, 5) * 2;
-      a.btn.classList.add("matched", "locked");
-      btn.classList.add("matched", "locked");
+      a.btn.classList.add("matched", "locked", "pair-" + a.pair);
+      btn.classList.add("matched", "locked", "pair-" + c.pair);
       state.matched += 1;
       state.learned[c.itemId] = true;
       saveLearned();
       updateProgress();
       updateStats();
+      playCorrect();
 
       var item = findItem(c.itemId);
-      el.hint.textContent = "🟢 Đúng! " + (item ? item.tl + " = " + item.vi : "Ghép đúng");
+      if (state.mode === "tl_dn_tn" && item) {
+        var loai = (c.kind === "syn" || a.kind === "syn") ? "đồng nghĩa" : "trái nghĩa";
+        var tuKhac = c.kind === "tl" ? a.text : c.text;
+        el.hint.textContent = "🟢 Đúng! " + item.tl + " – " + loai + ": " + tuKhac;
+      } else {
+        el.hint.textContent = "🟢 Đúng! " + (item ? item.tl + " = " + item.vi : "Ghép đúng");
+      }
 
       if (state.matched >= PAIRS_PER_ROUND) {
         finishRound();
       }
     } else {
-      // Sai
       state.lock = true;
       state.streak = 0;
       state.score = Math.max(0, state.score - 2);
@@ -246,9 +347,8 @@
       btn.classList.add("wrong");
       el.hint.textContent = "🔴 Chưa đúng, thử lại nhé.";
       updateStats();
+      playWrong();
       setTimeout(function () {
-        hideCard(a.btn);
-        hideCard(btn);
         a.btn.classList.remove("wrong");
         btn.classList.remove("wrong");
         state.lock = false;
@@ -266,6 +366,7 @@
 
   function finishRound() {
     stopTimer();
+    playWin();
     el.winPanel.classList.remove("hidden");
     el.winText.textContent =
       "Điểm: " + state.score + " · Thời gian: " + formatTime(state.seconds) +
@@ -308,6 +409,12 @@
     });
   }
 
+  function updateSoundBtn() {
+    if (!el.soundBtn) return;
+    el.soundBtn.textContent = state.sound ? "🔊 Âm thanh: Bật" : "🔇 Âm thanh: Tắt";
+    el.soundBtn.setAttribute("aria-pressed", state.sound ? "true" : "false");
+  }
+
   function bindEvents() {
     el.groupSelect.addEventListener("change", function () {
       state.group = el.groupSelect.value;
@@ -321,6 +428,8 @@
         state.mode = btn.getAttribute("data-mode");
         el.modeBtns.forEach(function (b) { b.classList.remove("active"); });
         btn.classList.add("active");
+        state.deck = [];
+        state.cursor = 0;
         newRound();
       });
     });
@@ -341,6 +450,14 @@
       updateProgress();
       el.hint.textContent = "🟡 Đã xóa tiến độ học.";
     });
+
+    if (el.soundBtn) {
+      el.soundBtn.addEventListener("click", function () {
+        state.sound = !state.sound;
+        updateSoundBtn();
+        if (state.sound) playCorrect();
+      });
+    }
   }
 
   function init() {
@@ -351,6 +468,7 @@
         state.data = data;
         fillGroups();
         bindEvents();
+        updateSoundBtn();
         updateProgress();
         updateStats();
         newRound();
