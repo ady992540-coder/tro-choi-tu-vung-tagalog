@@ -61,6 +61,16 @@
       "dn": "pagkilala, pagpapakita, pagpapakilala sa sarili",
       "tn": "pagtago, pagtatago, paglihim",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagkilala",
+        "pagpapakita",
+        "pagpapakilala sa sarili"
+      ],
+      "trai_nghia_tl": [
+        "pagtago",
+        "pagtatago",
+        "paglihim"
+      ],
       "dinh_nghia": "Ang pagsasabi ng pangalan at sarili sa iba.",
       "bai_hoc": "Khách chưa biết bạn là ai thì chưa giao tiền. Tập pagpapakilala gọn trong 30 giây: bạn là ai, làm gì, giúp được gì."
     },
@@ -73,6 +83,15 @@
       "dn": "gulang, edad, taon",
       "tn": "bata (trẻ) / matanda (già)",
       "da": "bata (trẻ con) / báta (áo choàng)",
+      "dong_nghia_tl": [
+        "gulang",
+        "edad",
+        "taon"
+      ],
+      "trai_nghia_tl": [
+        "bata",
+        "matanda"
+      ],
       "dinh_nghia": "Ang edad o taon ng isang tao.",
       "bai_hoc": "Tuổi tác không phải rào cản: gulang (kinh nghiệm) là vốn, nhưng mỗi ngày phải học thêm cái mới."
     },
@@ -85,6 +104,16 @@
       "dn": "probinsya, lalawigan, sinilangan",
       "tn": "ibang bansa, dayuhan, dayo",
       "da": "bayan (quê, quốc gia) / bayan (thị trấn) / bayan (dân)",
+      "dong_nghia_tl": [
+        "probinsya",
+        "lalawigan",
+        "sinilangan"
+      ],
+      "trai_nghia_tl": [
+        "ibang bansa",
+        "dayuhan",
+        "dayo"
+      ],
       "dinh_nghia": "Ang lugar kung saan ka ipinanganak o nagmula.",
       "bai_hoc": "Đừng giấu pinagmulan: nguồn gốc, quê quán tạo nên câu chuyện thương hiệu đáng tin."
     },
@@ -97,6 +126,15 @@
       "dn": "hanapbuhay, gawain, propesyon",
       "tn": "kawalan ng trabaho, walang hanapbuhay",
       "da": "—",
+      "dong_nghia_tl": [
+        "hanapbuhay",
+        "gawain",
+        "propesyon"
+      ],
+      "trai_nghia_tl": [
+        "kawalan ng trabaho",
+        "walang hanapbuhay"
+      ],
       "dinh_nghia": "Ang gawain na ginagawa mo para kumita.",
       "bai_hoc": "Chọn trabaho theo nhu cầu thị trường, không chỉ theo sở thích; nghề có khách mới có tiền."
     },
@@ -109,6 +147,16 @@
       "dn": "gusto, libangan, interes",
       "tn": "ayaw, pagkabagot, kawalan ng interes",
       "da": "hilig (sở thích) / hilig (nghiêng về)",
+      "dong_nghia_tl": [
+        "gusto",
+        "libangan",
+        "interes"
+      ],
+      "trai_nghia_tl": [
+        "ayaw",
+        "pagkabagot",
+        "kawalan ng interes"
+      ],
       "dinh_nghia": "Ang bagay na gusto mo o kinahihiligan.",
       "bai_hoc": "Biến hilig thành sản phẩm: đam mê cộng thêm kỹ năng và kỷ luật mới ra tiền."
     },
@@ -121,6 +169,16 @@
       "dn": "pag-uugali, katangian, ugali",
       "tn": "masamang ugali, malupit, bastos",
       "da": "—",
+      "dong_nghia_tl": [
+        "pag-uugali",
+        "katangian",
+        "ugali"
+      ],
+      "trai_nghia_tl": [
+        "masamang ugali",
+        "malupit",
+        "bastos"
+      ],
       "dinh_nghia": "Ang ugali at katangian ng isang tao.",
       "bai_hoc": "Pagkatao của người chủ chính là văn hóa công ty; muốn nhân viên tốt thì chủ phải làm gương."
     },
@@ -133,6 +191,16 @@
       "dn": "kaugalian, gawi, ugali",
       "tn": "pagbabago, bihira, di nakasanayan",
       "da": "—",
+      "dong_nghia_tl": [
+        "kaugalian",
+        "gawi",
+        "ugali"
+      ],
+      "trai_nghia_tl": [
+        "pagbabago",
+        "bihira",
+        "di nakasanayan"
+      ],
       "dinh_nghia": "Ang bagay na lagi mong ginagawa.",
       "bai_hoc": "Nakasanayan tốt tạo lợi thế mỗi ngày; thói quen xấu thì âm thầm tạo lỗ."
     },
@@ -145,6 +213,16 @@
       "dn": "angkan, kamag-anak, sambahayan",
       "tn": "dayuhan, mag-isa, ulila",
       "da": "—",
+      "dong_nghia_tl": [
+        "angkan",
+        "kamag-anak",
+        "sambahayan"
+      ],
+      "trai_nghia_tl": [
+        "dayuhan",
+        "mag-isa",
+        "ulila"
+      ],
       "dinh_nghia": "Ang mga magulang, anak at kamag-anak.",
       "bai_hoc": "Pamilya là đội ngũ đầu tiên, nhưng phải có vai trò và trách nhiệm rõ ràng."
     },
@@ -157,6 +235,15 @@
       "dn": "kadugo, kapamilya, utol",
       "tn": "dayuhan, hindi kadugo",
       "da": "—",
+      "dong_nghia_tl": [
+        "kadugo",
+        "kapamilya",
+        "utol"
+      ],
+      "trai_nghia_tl": [
+        "dayuhan",
+        "hindi kadugo"
+      ],
       "dinh_nghia": "Ang anak ng iyong magulang na kasama mo.",
       "bai_hoc": "Đối tác như kapatid: tin nhau thật, nhưng vẫn ký hợp đồng rõ ràng."
     },
@@ -169,6 +256,16 @@
       "dn": "paggalang, pagsunod, pasasalamat",
       "tn": "kawalan ng galang, pagsuway, kapabayaan",
       "da": "—",
+      "dong_nghia_tl": [
+        "paggalang",
+        "pagsunod",
+        "pasasalamat"
+      ],
+      "trai_nghia_tl": [
+        "kawalan ng galang",
+        "pagsuway",
+        "kapabayaan"
+      ],
       "dinh_nghia": "Ang pagrespeto at pagsunod sa ama at ina.",
       "bai_hoc": "Paggalang với người đi trước là văn hóa doanh nghiệp; hiếu thảo cũng là cách giữ chữ tín."
     },
@@ -181,6 +278,16 @@
       "dn": "trabaho, hanapbuhay, pinagkakaabalahan",
       "tn": "pahinga, bakasyon, walang gawain",
       "da": "—",
+      "dong_nghia_tl": [
+        "trabaho",
+        "hanapbuhay",
+        "pinagkakaabalahan"
+      ],
+      "trai_nghia_tl": [
+        "pahinga",
+        "bakasyon",
+        "walang gawain"
+      ],
       "dinh_nghia": "Ang trabaho o bagay na ginagawa.",
       "bai_hoc": "Gawain nào cũng phải có kết quả đo được; không đo thì không quản lý được."
     },
@@ -193,6 +300,14 @@
       "dn": "tanggapan, pook-trabaho",
       "tn": "tahanan, malayang trabaho",
       "da": "—",
+      "dong_nghia_tl": [
+        "tanggapan",
+        "pook-trabaho"
+      ],
+      "trai_nghia_tl": [
+        "tahanan",
+        "malayang trabaho"
+      ],
       "dinh_nghia": "Ang lugar kung saan nagtatrabaho ang mga tao.",
       "bai_hoc": "Opisina tốt là nơi mọi người làm việc tập trung, không phải nơi nhiều bàn giấy."
     },
@@ -205,6 +320,15 @@
       "dn": "pagtitipon, pagpupulong, konsultasyon",
       "tn": "pag-iisa, hiwa-hiwalay",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagtitipon",
+        "pagpupulong",
+        "konsultasyon"
+      ],
+      "trai_nghia_tl": [
+        "pag-iisa",
+        "hiwa-hiwalay"
+      ],
       "dinh_nghia": "Ang pagtitipon ng mga tao para mag-usap.",
       "bai_hoc": "Pulong ngắn, có quyết định và có người chịu trách nhiệm; họp không căn cứ thì chỉ tốn thời gian."
     },
@@ -217,6 +341,15 @@
       "dn": "kasamahan, kolega",
       "tn": "dayuhan, kalaban, amo",
       "da": "—",
+      "dong_nghia_tl": [
+        "kasamahan",
+        "kolega"
+      ],
+      "trai_nghia_tl": [
+        "dayuhan",
+        "kalaban",
+        "amo"
+      ],
       "dinh_nghia": "Ang taong kasama mo sa trabaho.",
       "bai_hoc": "Katrabaho giỏi là tài sản; hãy tuyển người giỏi hơn mình."
     },
@@ -229,6 +362,15 @@
       "dn": "pagkatuto, pagsasanay, pananaliksik",
       "tn": "katamaran, paghinto sa pag-aaral",
       "da": "aral (học) / aral (bài học)",
+      "dong_nghia_tl": [
+        "pagkatuto",
+        "pagsasanay",
+        "pananaliksik"
+      ],
+      "trai_nghia_tl": [
+        "katamaran",
+        "paghinto sa pag-aaral"
+      ],
       "dinh_nghia": "Ang pagkuha ng kaalaman sa paaralan.",
       "bai_hoc": "Pag-aaral không dừng sau khi mở công ty: học mỗi ngày một từ, một kỹ năng."
     },
@@ -241,6 +383,15 @@
       "dn": "eksamen, pagtataya, pagsusuri",
       "tn": "pagliban, pagbagsak",
       "da": "—",
+      "dong_nghia_tl": [
+        "eksamen",
+        "pagtataya",
+        "pagsusuri"
+      ],
+      "trai_nghia_tl": [
+        "pagliban",
+        "pagbagsak"
+      ],
       "dinh_nghia": "Ang pagsubok sa kaalaman ng mag-aaral.",
       "bai_hoc": "Pagsusulit là thước đo để sửa, không phải để sợ; đo rồi cải tiến."
     },
@@ -253,6 +404,14 @@
       "dn": "kamag-aral, kaibigan sa paaralan",
       "tn": "dayuhan, estranghero",
       "da": "—",
+      "dong_nghia_tl": [
+        "kamag-aral",
+        "kaibigan sa paaralan"
+      ],
+      "trai_nghia_tl": [
+        "dayuhan",
+        "estranghero"
+      ],
       "dinh_nghia": "Ang kaibigan mo sa paaralan.",
       "bai_hoc": "Kaklase cũ là mạng lưới khách hàng và đối tác đầu tiên của bạn."
     },
@@ -265,6 +424,16 @@
       "dn": "titser, tagapagturo, propesor",
       "tn": "mag-aaral, estudyante, tinuturuan",
       "da": "—",
+      "dong_nghia_tl": [
+        "titser",
+        "tagapagturo",
+        "propesor"
+      ],
+      "trai_nghia_tl": [
+        "mag-aaral",
+        "estudyante",
+        "tinuturuan"
+      ],
       "dinh_nghia": "Ang taong nagtuturo sa paaralan.",
       "bai_hoc": "Guro tốt là người nhân bản người giỏi; dạy lại là cách học sâu nhất."
     },
@@ -277,6 +446,15 @@
       "dn": "kakayahan, husay, kaalaman",
       "tn": "kawalan ng kakayahan, kahinaan",
       "da": "—",
+      "dong_nghia_tl": [
+        "kakayahan",
+        "husay",
+        "kaalaman"
+      ],
+      "trai_nghia_tl": [
+        "kawalan ng kakayahan",
+        "kahinaan"
+      ],
       "dinh_nghia": "Ang kakayahang gawin ang isang bagay.",
       "bai_hoc": "Kasanayan bán được tiền; kỹ năng càng hiếm càng tạo lợi nhuận cao."
     },
@@ -289,6 +467,16 @@
       "dn": "layunin, hangarin, plano, direksyon",
       "tn": "kawalan ng layunin, pagkalito",
       "da": "—",
+      "dong_nghia_tl": [
+        "layunin",
+        "hangarin",
+        "plano",
+        "direksyon"
+      ],
+      "trai_nghia_tl": [
+        "kawalan ng layunin",
+        "pagkalito"
+      ],
       "dinh_nghia": "Ang plano o hangarin sa pag-aaral.",
       "bai_hoc": "Layunin rõ thì mới biết khi nào dừng, khi nào tăng tốc."
     },
@@ -301,6 +489,15 @@
       "dn": "ulam, putahe, pagkaing masarap",
       "tn": "pagkaing sira, walang lasa",
       "da": "—",
+      "dong_nghia_tl": [
+        "ulam",
+        "putahe",
+        "pagkaing masarap"
+      ],
+      "trai_nghia_tl": [
+        "pagkaing sira",
+        "walang lasa"
+      ],
       "dinh_nghia": "Ang bagay na kinakain ng tao.",
       "bai_hoc": "Pagkain ngon nhưng phải nhất quán mỗi ngày; khách quay lại vì sự ổn định."
     },
@@ -313,6 +510,15 @@
       "dn": "matamis-tamis, may asukal",
       "tn": "mapait (đắng), maasim (chua), maalat (mặn)",
       "da": "—",
+      "dong_nghia_tl": [
+        "matamis-tamis",
+        "may asukal"
+      ],
+      "trai_nghia_tl": [
+        "mapait",
+        "maasim",
+        "maalat"
+      ],
       "dinh_nghia": "Ang lasa na parang asukal.",
       "bai_hoc": "Vị ngọt (matamis) dễ bán, nhưng khách cần sự cân bằng để không ngán."
     },
@@ -325,6 +531,14 @@
       "dn": "malinamnam, kasiya-siya",
       "tn": "walang lasa, masama ang lasa",
       "da": "—",
+      "dong_nghia_tl": [
+        "malinamnam",
+        "kasiya-siya"
+      ],
+      "trai_nghia_tl": [
+        "walang lasa",
+        "masama ang lasa"
+      ],
       "dinh_nghia": "Ang pagkain na maganda ang lasa.",
       "bai_hoc": "Masarap là thứ khách kể lại với người khác — đó là truyền miệng miễn phí."
     },
@@ -337,6 +551,14 @@
       "dn": "tuyong-tuyo ang lalamunan",
       "tn": "busog, nabusog, hindi uhaw",
       "da": "—",
+      "dong_nghia_tl": [
+        "tuyong-tuyo ang lalamunan"
+      ],
+      "trai_nghia_tl": [
+        "busog",
+        "nabusog",
+        "hindi uhaw"
+      ],
       "dinh_nghia": "Ang pangangailangan ng tubig.",
       "bai_hoc": "Giải uhaw đúng lúc khách cần nghĩa là bán đúng thứ, đúng lúc."
     },
@@ -349,6 +571,14 @@
       "dn": "kumain sa restawran, kumain sa karinderya",
       "tn": "kumain sa bahay, pagluluto sa bahay",
       "da": "—",
+      "dong_nghia_tl": [
+        "kumain sa restawran",
+        "kumain sa karinderya"
+      ],
+      "trai_nghia_tl": [
+        "kumain sa bahay",
+        "pagluluto sa bahay"
+      ],
       "dinh_nghia": "Ang pagkain sa restawran o karinderya.",
       "bai_hoc": "Quán ăn ngoài cạnh tranh bằng trải nghiệm, không chỉ bằng món ăn."
     },
@@ -361,6 +591,14 @@
       "dn": "paghahanda ng pagkain, pagluluto sa kusina",
       "tn": "pagbili ng luto na, instant food",
       "da": "—",
+      "dong_nghia_tl": [
+        "paghahanda ng pagkain",
+        "pagluluto sa kusina"
+      ],
+      "trai_nghia_tl": [
+        "pagbili ng luto na",
+        "instant food"
+      ],
       "dinh_nghia": "Ang paghahanda ng pagkain sa kusina.",
       "bai_hoc": "Pagluluto phải chuẩn hóa công thức thì mới mở thêm chi nhánh."
     },
@@ -373,6 +611,14 @@
       "dn": "pag-iwas sa taba, masustansyang pagkain",
       "tn": "katakawan, pagkain ng walang habas",
       "da": "—",
+      "dong_nghia_tl": [
+        "pag-iwas sa taba",
+        "masustansyang pagkain"
+      ],
+      "trai_nghia_tl": [
+        "katakawan",
+        "pagkain ng walang habas"
+      ],
       "dinh_nghia": "Ang pagkain ng kaunti at masustansyang pagkain.",
       "bai_hoc": "Pagdiyeta là phân khúc khách hàng mới, có nhu cầu rõ ràng và sẵn sàng trả giá."
     },
@@ -385,6 +631,14 @@
       "dn": "nagugutom, kumakalam ang sikmura",
       "tn": "busog, busog na busog",
       "da": "—",
+      "dong_nghia_tl": [
+        "nagugutom",
+        "kumakalam ang sikmura"
+      ],
+      "trai_nghia_tl": [
+        "busog",
+        "busog na busog"
+      ],
       "dinh_nghia": "Ang pakiramdam na kailangan ng pagkain.",
       "bai_hoc": "Khách đang gutom thì mua nhanh; đừng để họ chờ."
     },
@@ -397,6 +651,15 @@
       "dn": "pagbibiyahe, pamumasyal, turismo",
       "tn": "pananatili sa bahay, paghinto",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagbibiyahe",
+        "pamumasyal",
+        "turismo"
+      ],
+      "trai_nghia_tl": [
+        "pananatili sa bahay",
+        "paghinto"
+      ],
       "dinh_nghia": "Ang pagpunta sa ibang lugar.",
       "bai_hoc": "Paglalakbay dạy bạn thấy thị trường ở nơi khác và cách người ta làm hay hơn."
     },
@@ -409,6 +672,15 @@
       "dn": "malayong-malayo, mahirap abutin",
       "tn": "malapit, katabi, kalapit",
       "da": "—",
+      "dong_nghia_tl": [
+        "malayong-malayo",
+        "mahirap abutin"
+      ],
+      "trai_nghia_tl": [
+        "malapit",
+        "katabi",
+        "kalapit"
+      ],
       "dinh_nghia": "Ang lugar na hindi malapit.",
       "bai_hoc": "Khách ở malayo vẫn tìm thấy bạn nếu bạn hiện diện online và rõ ràng."
     },
@@ -421,6 +693,16 @@
       "dn": "masikip, maingay, abala",
       "tn": "kaunti ang tao, tahimik, walang tao",
       "da": "—",
+      "dong_nghia_tl": [
+        "masikip",
+        "maingay",
+        "abala"
+      ],
+      "trai_nghia_tl": [
+        "kaunti ang tao",
+        "tahimik",
+        "walang tao"
+      ],
       "dinh_nghia": "Ang lugar na masikip at abala.",
       "bai_hoc": "Maraming tao là cơ hội, nhưng phải chuẩn bị sức để phục vụ kịp."
     },
@@ -433,6 +715,16 @@
       "dn": "marikit, kaakit-akit, kamangha-mangha",
       "tn": "pangit, marumi, masagwa",
       "da": "—",
+      "dong_nghia_tl": [
+        "marikit",
+        "kaakit-akit",
+        "kamangha-mangha"
+      ],
+      "trai_nghia_tl": [
+        "pangit",
+        "marumi",
+        "masagwa"
+      ],
       "dinh_nghia": "Ang lugar na kaakit-akit sa mata.",
       "bai_hoc": "Magandang tanawin là tài sản; đừng phá nó để kiếm lời ngắn hạn."
     },
@@ -445,6 +737,14 @@
       "dn": "panahon ng bakasyon, maraming bisita",
       "tn": "hindi panahon, kaunti ang bisita",
       "da": "—",
+      "dong_nghia_tl": [
+        "panahon ng bakasyon",
+        "maraming bisita"
+      ],
+      "trai_nghia_tl": [
+        "hindi panahon",
+        "kaunti ang bisita"
+      ],
       "dinh_nghia": "Ang panahon na maraming turista.",
       "bai_hoc": "Kasagsagan là lúc bán giá tốt nhất, nhưng phải chuẩn bị từ trước cả tháng."
     },
@@ -457,6 +757,14 @@
       "dn": "pagbiyahe, paglayas",
       "tn": "pananatili, pagkatigil",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagbiyahe",
+        "paglayas"
+      ],
+      "trai_nghia_tl": [
+        "pananatili",
+        "pagkatigil"
+      ],
       "dinh_nghia": "Ang paglisan sa isang lugar.",
       "bai_hoc": "Pag-alis khỏi vùng an toàn là bước đầu của người làm chủ."
     },
@@ -469,6 +777,14 @@
       "dn": "mawala sa direksyon, maguluhan",
       "tn": "matagpuan ang daan, wasto ang direksyon",
       "da": "daan (đường) / daán (trăm)",
+      "dong_nghia_tl": [
+        "mawala sa direksyon",
+        "maguluhan"
+      ],
+      "trai_nghia_tl": [
+        "matagpuan ang daan",
+        "wasto ang direksyon"
+      ],
       "dinh_nghia": "Ang hindi malaman ang tamang daan.",
       "bai_hoc": "Maligaw là bài học; hãy ghi lại bản đồ để không lặp lỗi cũ."
     },
@@ -481,6 +797,16 @@
       "dn": "kakaiba, natatangi, bagong karanasan",
       "tn": "luma, pamilyar, nakasanayan",
       "da": "bago (mới) / bago (trước khi)",
+      "dong_nghia_tl": [
+        "kakaiba",
+        "natatangi",
+        "bagong karanasan"
+      ],
+      "trai_nghia_tl": [
+        "luma",
+        "pamilyar",
+        "nakasanayan"
+      ],
       "dinh_nghia": "Ang bagay na hindi pa nakikita o nagawa.",
       "bai_hoc": "Bago tạo sự chú ý, nhưng đổi mới phải giữ giá trị cốt lõi."
     },
@@ -493,6 +819,15 @@
       "dn": "maigting ang init, nakakapaso",
       "tn": "malamig, maginaw, malamigan",
       "da": "—",
+      "dong_nghia_tl": [
+        "maigting ang init",
+        "nakakapaso"
+      ],
+      "trai_nghia_tl": [
+        "malamig",
+        "maginaw",
+        "malamigan"
+      ],
       "dinh_nghia": "Ang panahon na mataas ang temperatura.",
       "bai_hoc": "Mainit là mùa của nước mát; đọc thời tiết để bán đúng sản phẩm."
     },
@@ -505,6 +840,15 @@
       "dn": "malakas na ulan, ambon (mưa phùn)",
       "tn": "araw (nắng), tuyo, tagtuyot",
       "da": "araw (nắng) / araw (ngày)",
+      "dong_nghia_tl": [
+        "malakas na ulan",
+        "ambon"
+      ],
+      "trai_nghia_tl": [
+        "araw",
+        "tuyo",
+        "tagtuyot"
+      ],
       "dinh_nghia": "Ang tubig na bumabagsak mula sa ulap.",
       "bai_hoc": "Ulan làm thay đổi nhu cầu; mỗi mùa cần một phương án bán hàng."
     },
@@ -517,6 +861,15 @@
       "dn": "unos, sigwa",
       "tn": "tahimik, mahinahon, payapa",
       "da": "—",
+      "dong_nghia_tl": [
+        "unos",
+        "sigwa"
+      ],
+      "trai_nghia_tl": [
+        "tahimik",
+        "mahinahon",
+        "payapa"
+      ],
       "dinh_nghia": "Ang malakas na hangin at ulan.",
       "bai_hoc": "Bagyo là khủng hoảng; người chủ phải có quỹ dự phòng trước."
     },
@@ -529,6 +882,16 @@
       "dn": "malinis, mabango, presko",
       "tn": "marumi, maamoy, polusyon",
       "da": "—",
+      "dong_nghia_tl": [
+        "malinis",
+        "mabango",
+        "presko"
+      ],
+      "trai_nghia_tl": [
+        "marumi",
+        "maamoy",
+        "polusyon"
+      ],
       "dinh_nghia": "Ang hangin o pagkain na malinis at bago.",
       "bai_hoc": "Sariwa là cam kết chất lượng; truyền thông xanh phải thật, không chỉ nói."
     },
@@ -541,6 +904,15 @@
       "dn": "maghapon, tanghali",
       "tn": "gabi, madilim, hatinggabi",
       "da": "gabi (đêm) / gabi (khoai môn)",
+      "dong_nghia_tl": [
+        "maghapon",
+        "tanghali"
+      ],
+      "trai_nghia_tl": [
+        "gabi",
+        "madilim",
+        "hatinggabi"
+      ],
       "dinh_nghia": "Ang liwanag sa langit o ang maghapon.",
       "bai_hoc": "Mỗi araw là cơ hội; quản trị thời gian từng ngày mới tích được tháng."
     },
@@ -553,6 +925,16 @@
       "dn": "matipuno, malakas, masigla",
       "tn": "mahina, sakitin, marupok",
       "da": "—",
+      "dong_nghia_tl": [
+        "matipuno",
+        "malakas",
+        "masigla"
+      ],
+      "trai_nghia_tl": [
+        "mahina",
+        "sakitin",
+        "marupok"
+      ],
       "dinh_nghia": "Ang katawang walang sakit.",
       "bai_hoc": "Malusog là nền tảng; người chủ bệnh thì công ty cũng chậm."
     },
@@ -565,6 +947,15 @@
       "dn": "masama ang pakiramdam, nilalagnat",
       "tn": "malusog, gumaling, magaling na",
       "da": "sakit (đau) / sakit (bệnh)",
+      "dong_nghia_tl": [
+        "masama ang pakiramdam",
+        "nilalagnat"
+      ],
+      "trai_nghia_tl": [
+        "malusog",
+        "gumaling",
+        "magaling na"
+      ],
       "dinh_nghia": "Ang taong may sakit o masama ang pakiramdam.",
       "bai_hoc": "Maysakit nhắc bạn cần hệ thống vận hành không phụ thuộc một người."
     },
@@ -577,6 +968,14 @@
       "dn": "pag-eehersisyo, paghuhubog",
       "tn": "katamaran, pagpapabaya",
       "da": "—",
+      "dong_nghia_tl": [
+        "pag-eehersisyo",
+        "paghuhubog"
+      ],
+      "trai_nghia_tl": [
+        "katamaran",
+        "pagpapabaya"
+      ],
       "dinh_nghia": "Ang pag-eehersisyo para lumakas.",
       "bai_hoc": "Pagsasanay tạo thói quen; nhân viên phải được đào tạo liên tục."
     },
@@ -589,6 +988,15 @@
       "dn": "magpahinga, matulog nang mahimbing",
       "tn": "puyat, walang tulog, gising",
       "da": "—",
+      "dong_nghia_tl": [
+        "magpahinga",
+        "matulog nang mahimbing"
+      ],
+      "trai_nghia_tl": [
+        "puyat",
+        "walang tulog",
+        "gising"
+      ],
       "dinh_nghia": "Ang tahimik at maayos na pagtulog.",
       "bai_hoc": "Mahimbing na tulog giúp quyết định sáng suốt; đừng để áp lực lấy mất giấc ngủ."
     },
@@ -601,6 +1009,15 @@
       "dn": "isports, ehersisyo",
       "tn": "pag-upo, katamaran, walang galaw",
       "da": "—",
+      "dong_nghia_tl": [
+        "isports",
+        "ehersisyo"
+      ],
+      "trai_nghia_tl": [
+        "pag-upo",
+        "katamaran",
+        "walang galaw"
+      ],
       "dinh_nghia": "Ang laro o isports na may panalo at talo.",
       "bai_hoc": "Palakasan dạy tinh thần đồng đội và cách đón nhận thắng thua."
     },
@@ -613,6 +1030,15 @@
       "dn": "tagumpay, pagkapanalo",
       "tn": "talo, pagkatalo, kabiguan",
       "da": "—",
+      "dong_nghia_tl": [
+        "tagumpay",
+        "pagkapanalo"
+      ],
+      "trai_nghia_tl": [
+        "talo",
+        "pagkatalo",
+        "kabiguan"
+      ],
       "dinh_nghia": "Ang taong nakakuha ng unang puwesto.",
       "bai_hoc": "Panalo không bền nếu không có quy trình lặp lại được."
     },
@@ -625,6 +1051,16 @@
       "dn": "pagod, hirap, kabalisan",
       "tn": "relaks, pagpapahinga, kapanatagan",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagod",
+        "hirap",
+        "kabalisan"
+      ],
+      "trai_nghia_tl": [
+        "relaks",
+        "pagpapahinga",
+        "kapanatagan"
+      ],
       "dinh_nghia": "Ang pakiramdam na pagod at nabibigatan.",
       "bai_hoc": "Stress là tín hiệu; hãy xử lý nguyên nhân thay vì chỉ triệu chứng."
     },
@@ -637,6 +1073,14 @@
       "dn": "nakapagpapalusog, mabuti sa katawan",
       "tn": "walang sustansya, masama sa katawan",
       "da": "—",
+      "dong_nghia_tl": [
+        "nakapagpapalusog",
+        "mabuti sa katawan"
+      ],
+      "trai_nghia_tl": [
+        "walang sustansya",
+        "masama sa katawan"
+      ],
       "dinh_nghia": "Ang pagkaing mabuti sa katawan.",
       "bai_hoc": "Masustansya cho đội ngũ là đầu tư dài hạn, không phải chi phí."
     },
@@ -649,6 +1093,15 @@
       "dn": "salapi, kuwarta, datung",
       "tn": "kawalan ng pera, kahirapan",
       "da": "—",
+      "dong_nghia_tl": [
+        "salapi",
+        "kuwarta",
+        "datung"
+      ],
+      "trai_nghia_tl": [
+        "kawalan ng pera",
+        "kahirapan"
+      ],
       "dinh_nghia": "Ang bagay na ginagamit sa pagbili.",
       "bai_hoc": "Pera là công cụ, không phải mục tiêu; dòng tiền quan trọng hơn số dư."
     },
@@ -661,6 +1114,14 @@
       "dn": "magastos, mataas ang presyo",
       "tn": "mura, mababa ang presyo",
       "da": "mahal (đắt) / mahal (yêu, quý)",
+      "dong_nghia_tl": [
+        "magastos",
+        "mataas ang presyo"
+      ],
+      "trai_nghia_tl": [
+        "mura",
+        "mababa ang presyo"
+      ],
       "dinh_nghia": "Ang bagay na mataas ang presyo.",
       "bai_hoc": "Mahal chỉ là vấn đề nếu khách không thấy giá trị; làm rõ giá trị trước."
     },
@@ -673,6 +1134,15 @@
       "dn": "mamili, magpabili",
       "tn": "magbenta, ipagbili, tuminda",
       "da": "—",
+      "dong_nghia_tl": [
+        "mamili",
+        "magpabili"
+      ],
+      "trai_nghia_tl": [
+        "magbenta",
+        "ipagbili",
+        "tuminda"
+      ],
       "dinh_nghia": "Ang pagkuha ng bagay kapalit ng pera.",
       "bai_hoc": "Bumili vì giá trị, đừng mua chỉ vì rẻ."
     },
@@ -685,6 +1155,14 @@
       "dn": "magtipid, magtabi",
       "tn": "magwaldas, maglustay",
       "da": "—",
+      "dong_nghia_tl": [
+        "magtipid",
+        "magtabi"
+      ],
+      "trai_nghia_tl": [
+        "magwaldas",
+        "maglustay"
+      ],
       "dinh_nghia": "Ang pagtatabi ng pera para sa hinaharap.",
       "bai_hoc": "Mag-ipon trước khi chi; quỹ dự phòng là bảo hiểm của người chủ."
     },
@@ -697,6 +1175,16 @@
       "dn": "masalapi, mapera, sagana",
       "tn": "mahirap, maralita, dukha",
       "da": "—",
+      "dong_nghia_tl": [
+        "masalapi",
+        "mapera",
+        "sagana"
+      ],
+      "trai_nghia_tl": [
+        "mahirap",
+        "maralita",
+        "dukha"
+      ],
       "dinh_nghia": "Ang taong maraming pera.",
       "bai_hoc": "Mayaman không phải số tiền mà là tự do chọn cách sống và cách làm việc."
     },
@@ -709,6 +1197,14 @@
       "dn": "umutang, naiutang",
       "tn": "walang utang, nakabayad na",
       "da": "—",
+      "dong_nghia_tl": [
+        "umutang",
+        "naiutang"
+      ],
+      "trai_nghia_tl": [
+        "walang utang",
+        "nakabayad na"
+      ],
       "dinh_nghia": "Ang taong may hinulugang pera sa iba.",
       "bai_hoc": "May utang phải có kế hoạch trả; nợ tốt tạo tài sản, nợ xấu ăn lãi."
     },
@@ -721,6 +1217,14 @@
       "dn": "pagbili-bili, pamamasyal sa mall",
       "tn": "pagtitipid, paghinto sa pagbili",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagbili-bili",
+        "pamamasyal sa mall"
+      ],
+      "trai_nghia_tl": [
+        "pagtitipid",
+        "paghinto sa pagbili"
+      ],
       "dinh_nghia": "Ang pagbili ng mga bagay sa tindahan.",
       "bai_hoc": "Pamimili thông minh là so sánh giá trị, không chỉ so giá."
     },
@@ -733,6 +1237,15 @@
       "dn": "sine, bidyo, palabas",
       "tn": "walang panonood, totoong buhay",
       "da": "—",
+      "dong_nghia_tl": [
+        "sine",
+        "bidyo",
+        "palabas"
+      ],
+      "trai_nghia_tl": [
+        "walang panonood",
+        "totoong buhay"
+      ],
       "dinh_nghia": "Ang kuwentong pinapanood sa sine.",
       "bai_hoc": "Pelikula kể chuyện; thương hiệu cũng phải kể chuyện để khách nhớ."
     },
@@ -745,6 +1258,15 @@
       "dn": "awit, tugtog, himig",
       "tn": "katahimikan, ingay",
       "da": "—",
+      "dong_nghia_tl": [
+        "awit",
+        "tugtog",
+        "himig"
+      ],
+      "trai_nghia_tl": [
+        "katahimikan",
+        "ingay"
+      ],
       "dinh_nghia": "Ang tunog at awit na pinakikinggan.",
       "bai_hoc": "Musika tạo cảm xúc; không gian bán hàng cũng cần nhịp và âm thanh phù hợp."
     },
@@ -757,6 +1279,14 @@
       "dn": "pagbasa, pag-aaral ng aklat",
       "tn": "hindi pagbasa, katamaran",
       "da": "basa (đọc) / basa (ướt)",
+      "dong_nghia_tl": [
+        "pagbasa",
+        "pag-aaral ng aklat"
+      ],
+      "trai_nghia_tl": [
+        "hindi pagbasa",
+        "katamaran"
+      ],
       "dinh_nghia": "Ang pagtingin sa mga salita sa aklat.",
       "bai_hoc": "Pagbabasa là cách học rẻ nhất; mỗi cuốn sách là một cố vấn."
     },
@@ -769,6 +1299,14 @@
       "dn": "maglibang, magsaya",
       "tn": "magtrabaho, maging seryoso",
       "da": "—",
+      "dong_nghia_tl": [
+        "maglibang",
+        "magsaya"
+      ],
+      "trai_nghia_tl": [
+        "magtrabaho",
+        "maging seryoso"
+      ],
       "dinh_nghia": "Ang paggawa ng bagay na masaya.",
       "bai_hoc": "Maglaro để sáng tạo, nhưng công việc phải có giờ giấc."
     },
@@ -781,6 +1319,14 @@
       "dn": "Sabado at Linggo, pahinga",
       "tn": "araw ng trabaho, Lunes",
       "da": "Linggo (Chủ nhật) / linggo (tuần)",
+      "dong_nghia_tl": [
+        "Sabado at Linggo",
+        "pahinga"
+      ],
+      "trai_nghia_tl": [
+        "araw ng trabaho",
+        "Lunes"
+      ],
       "dinh_nghia": "Ang Sabado at Linggo.",
       "bai_hoc": "Katapusan ng linggo là lúc rà soát sổ sách và nghỉ ngơi để tuần sau mạnh hơn."
     },
@@ -793,6 +1339,15 @@
       "dn": "maligaya, masigla, natutuwa",
       "tn": "malungkot, nalulungkot",
       "da": "—",
+      "dong_nghia_tl": [
+        "maligaya",
+        "masigla",
+        "natutuwa"
+      ],
+      "trai_nghia_tl": [
+        "malungkot",
+        "nalulungkot"
+      ],
       "dinh_nghia": "Ang pakiramdam na maligaya.",
       "bai_hoc": "Masaya với khách hàng là lợi thế cạnh tranh khó sao chép."
     },
@@ -805,6 +1360,14 @@
       "dn": "pagsasama-sama, pagtitipon ng mga kaibigan",
       "tn": "pag-iisa, paglalayo",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagsasama-sama",
+        "pagtitipon ng mga kaibigan"
+      ],
+      "trai_nghia_tl": [
+        "pag-iisa",
+        "paglalayo"
+      ],
       "dinh_nghia": "Ang pagsasama-sama ng mga kaibigan.",
       "bai_hoc": "Pagtitipon tạo cộng đồng; cộng đồng tạo khách trung thành."
     },
@@ -817,6 +1380,14 @@
       "dn": "panonood ng TV, paglalaro sa bahay",
       "tn": "paglalabas, gawain sa labas",
       "da": "—",
+      "dong_nghia_tl": [
+        "panonood ng TV",
+        "paglalaro sa bahay"
+      ],
+      "trai_nghia_tl": [
+        "paglalabas",
+        "gawain sa labas"
+      ],
       "dinh_nghia": "Ang gawain sa loob ng bahay para magsaya.",
       "bai_hoc": "Libangan sa bahay đang là xu hướng; hãy để ý và đáp ứng."
     },
@@ -829,6 +1400,14 @@
       "dn": "sigasig, pagsuyo",
       "tn": "kawalan ng interes, pagkabagot",
       "da": "—",
+      "dong_nghia_tl": [
+        "sigasig",
+        "pagsuyo"
+      ],
+      "trai_nghia_tl": [
+        "kawalan ng interes",
+        "pagkabagot"
+      ],
       "dinh_nghia": "Ang malakas na interes sa isang bagay.",
       "bai_hoc": "Pagkahilig phải có kỷ luật đi kèm mới thành nghề."
     },
@@ -841,6 +1420,15 @@
       "dn": "pagrerelaks, paglilibang",
       "tn": "pagod, stress, pagkabalisa",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagrerelaks",
+        "paglilibang"
+      ],
+      "trai_nghia_tl": [
+        "pagod",
+        "stress",
+        "pagkabalisa"
+      ],
       "dinh_nghia": "Ang pagtigil sa trabaho upang magrelaks.",
       "bai_hoc": "Pagpapahinga đúng lúc giúp làm việc hiệu quả hơn."
     },
@@ -853,6 +1441,15 @@
       "dn": "selpon, cellphone, smartphone",
       "tn": "sulat-kamay, liham",
       "da": "—",
+      "dong_nghia_tl": [
+        "selpon",
+        "cellphone",
+        "smartphone"
+      ],
+      "trai_nghia_tl": [
+        "sulat-kamay",
+        "liham"
+      ],
       "dinh_nghia": "Ang aparatong ginagamit sa pagtawag.",
       "bai_hoc": "Telepono là cửa hàng trong túi khách; hãy làm cho nó dễ dùng."
     },
@@ -865,6 +1462,14 @@
       "dn": "Facebook, social network",
       "tn": "totoong buhay, harap-harapan",
       "da": "—",
+      "dong_nghia_tl": [
+        "Facebook",
+        "social network"
+      ],
+      "trai_nghia_tl": [
+        "totoong buhay",
+        "harap-harapan"
+      ],
       "dinh_nghia": "Ang website kung saan nagkikita ang mga tao online.",
       "bai_hoc": "Social media là nơi nghe khách, không chỉ là nơi rao hàng."
     },
@@ -877,6 +1482,15 @@
       "dn": "mabilis na koneksyon, mabilis mag-load",
       "tn": "mabagal, nag-la-lag, mahina ang signal",
       "da": "—",
+      "dong_nghia_tl": [
+        "mabilis na koneksyon",
+        "mabilis mag-load"
+      ],
+      "trai_nghia_tl": [
+        "mabagal",
+        "nag-la-lag",
+        "mahina ang signal"
+      ],
       "dinh_nghia": "Ang bagay na hindi mabagal.",
       "bai_hoc": "Mabilis phản hồi tạo niềm tin; chậm một ngày có thể mất khách."
     },
@@ -889,6 +1503,14 @@
       "dn": "madaling gamitin, praktikal",
       "tn": "mahirap gamitin, kumplikado",
       "da": "—",
+      "dong_nghia_tl": [
+        "madaling gamitin",
+        "praktikal"
+      ],
+      "trai_nghia_tl": [
+        "mahirap gamitin",
+        "kumplikado"
+      ],
       "dinh_nghia": "Ang bagay na madaling gamitin.",
       "bai_hoc": "Maginhawa cho khách là lợi thế; hãy đơn giản hóa thanh toán và đặt hàng."
     },
@@ -901,6 +1523,15 @@
       "dn": "kaligtasan, pag-iingat",
       "tn": "panganib, paghahack, paglabas ng impormasyon",
       "da": "—",
+      "dong_nghia_tl": [
+        "kaligtasan",
+        "pag-iingat"
+      ],
+      "trai_nghia_tl": [
+        "panganib",
+        "paghahack",
+        "paglabas ng impormasyon"
+      ],
       "dinh_nghia": "Ang kaligtasan ng datos at tao.",
       "bai_hoc": "Seguridad là niềm tin; mất dữ liệu là mất khách."
     },
@@ -913,6 +1544,15 @@
       "dn": "online, hindi totoo",
       "tn": "totoo, aktwal, tunay",
       "da": "—",
+      "dong_nghia_tl": [
+        "online",
+        "hindi totoo"
+      ],
+      "trai_nghia_tl": [
+        "totoo",
+        "aktwal",
+        "tunay"
+      ],
       "dinh_nghia": "Ang bagay na nasa computer lamang.",
       "bai_hoc": "Virtual tiết kiệm chi phí, nhưng đừng quên gặp trực tiếp khi cần."
     },
@@ -925,6 +1565,15 @@
       "dn": "konektado, may internet",
       "tn": "offline, walang koneksyon, putol",
       "da": "—",
+      "dong_nghia_tl": [
+        "konektado",
+        "may internet"
+      ],
+      "trai_nghia_tl": [
+        "offline",
+        "walang koneksyon",
+        "putol"
+      ],
       "dinh_nghia": "Ang konektado sa internet.",
       "bai_hoc": "Online mở rộng thị trường vượt khỏi địa lý."
     },
@@ -937,6 +1586,14 @@
       "dn": "ulat, impormasyon",
       "tn": "fake news, kasinungalingan",
       "da": "—",
+      "dong_nghia_tl": [
+        "ulat",
+        "impormasyon"
+      ],
+      "trai_nghia_tl": [
+        "fake news",
+        "kasinungalingan"
+      ],
       "dinh_nghia": "Ang impormasyon tungkol sa mga pangyayari.",
       "bai_hoc": "Balita là tín hiệu thị trường; đọc tin để biết khách cần gì."
     },
@@ -949,6 +1606,14 @@
       "dn": "transportasyon, pagbibiyahe",
       "tn": "maluwag na daloy, walang abala",
       "da": "—",
+      "dong_nghia_tl": [
+        "transportasyon",
+        "pagbibiyahe"
+      ],
+      "trai_nghia_tl": [
+        "maluwag na daloy",
+        "walang abala"
+      ],
       "dinh_nghia": "Ang maraming sasakyan sa daan.",
       "bai_hoc": "Trapiko là rào cản; chọn vị trí kinh doanh gần khách."
     },
@@ -961,6 +1626,15 @@
       "dn": "komunidad, barangay, lugar",
       "tn": "malayong lugar, dayuhang pook",
       "da": "—",
+      "dong_nghia_tl": [
+        "komunidad",
+        "barangay",
+        "lugar"
+      ],
+      "trai_nghia_tl": [
+        "malayong lugar",
+        "dayuhang pook"
+      ],
       "dinh_nghia": "Ang lugar kung saan nakatira ang mga kapitbahay.",
       "bai_hoc": "Kapitbahayan là khách đầu tiên; làm tốt quanh mình trước khi ra xa."
     },
@@ -973,6 +1647,15 @@
       "dn": "okasyon, selebrasyon, kaganapan",
       "tn": "karaniwang araw, walang okasyon",
       "da": "—",
+      "dong_nghia_tl": [
+        "okasyon",
+        "selebrasyon",
+        "kaganapan"
+      ],
+      "trai_nghia_tl": [
+        "karaniwang araw",
+        "walang okasyon"
+      ],
       "dinh_nghia": "Ang bagay na nangyari o okasyon.",
       "bai_hoc": "Pangyayari tạo cơ hội bán hàng theo mùa và theo dịp."
     },
@@ -985,6 +1668,15 @@
       "dn": "halaga, singil",
       "tn": "diskwento, mura, sale",
       "da": "—",
+      "dong_nghia_tl": [
+        "halaga",
+        "singil"
+      ],
+      "trai_nghia_tl": [
+        "diskwento",
+        "mura",
+        "sale"
+      ],
       "dinh_nghia": "Ang halaga ng isang bagay.",
       "bai_hoc": "Presyo phải dựa trên giá trị cảm nhận, không chỉ chi phí."
     },
@@ -997,6 +1689,15 @@
       "dn": "kalinisan, pagiging maayos",
       "tn": "kaguluhan, kalat, magulo",
       "da": "—",
+      "dong_nghia_tl": [
+        "kalinisan",
+        "pagiging maayos"
+      ],
+      "trai_nghia_tl": [
+        "kaguluhan",
+        "kalat",
+        "magulo"
+      ],
       "dinh_nghia": "Ang maayos at malinis na kalagayan.",
       "bai_hoc": "Kaayusan giúp vận hành ổn định và giảm sai sót."
     },
@@ -1009,6 +1710,15 @@
       "dn": "kagalakan, ligaya",
       "tn": "kalungkutan, dalamhati, pighati",
       "da": "—",
+      "dong_nghia_tl": [
+        "kagalakan",
+        "ligaya"
+      ],
+      "trai_nghia_tl": [
+        "kalungkutan",
+        "dalamhati",
+        "pighati"
+      ],
       "dinh_nghia": "Ang pakiramdam na masaya.",
       "bai_hoc": "Kaligayahan của khách hàng là mục tiêu cuối cùng, không chỉ là doanh số."
     },
@@ -1021,6 +1731,15 @@
       "dn": "nalulungkot, malungkot ang loob",
       "tn": "masaya, masigla, natutuwa",
       "da": "—",
+      "dong_nghia_tl": [
+        "nalulungkot",
+        "malungkot ang loob"
+      ],
+      "trai_nghia_tl": [
+        "masaya",
+        "masigla",
+        "natutuwa"
+      ],
       "dinh_nghia": "Ang pakiramdam na gusto mong umiyak.",
       "bai_hoc": "Malungkot là bài học; đừng để cảm xúc quyết định việc lớn."
     },
@@ -1033,6 +1752,16 @@
       "dn": "poot, ngitngit, inis",
       "tn": "kalmado, mahinahon, payapa",
       "da": "—",
+      "dong_nghia_tl": [
+        "poot",
+        "ngitngit",
+        "inis"
+      ],
+      "trai_nghia_tl": [
+        "kalmado",
+        "mahinahon",
+        "payapa"
+      ],
       "dinh_nghia": "Ang pakiramdam na mainit ang ulo.",
       "bai_hoc": "Galit làm mất khách; hãy trả lời chậm một nhịp rồi mới nói."
     },
@@ -1045,6 +1774,15 @@
       "dn": "kabalisan, pagkabalisa, takot",
       "tn": "kapanatagan, pag-asa",
       "da": "—",
+      "dong_nghia_tl": [
+        "kabalisan",
+        "pagkabalisa",
+        "takot"
+      ],
+      "trai_nghia_tl": [
+        "kapanatagan",
+        "pag-asa"
+      ],
       "dinh_nghia": "Ang pakiramdam na takot sa mangyayari.",
       "bai_hoc": "Pag-aalala hợp lý thì lập kế hoạch; quá mức thì hành động ngay."
     },
@@ -1057,6 +1795,16 @@
       "dn": "pag-ibig, pagsinta, pagmamalasakit",
       "tn": "poot, galit, pagkayamot",
       "da": "mahal (yêu) / mahal (đắt)",
+      "dong_nghia_tl": [
+        "pag-ibig",
+        "pagsinta",
+        "pagmamalasakit"
+      ],
+      "trai_nghia_tl": [
+        "poot",
+        "galit",
+        "pagkayamot"
+      ],
       "dinh_nghia": "Ang malakas na pagtingin sa isang tao.",
       "bai_hoc": "Pagmamahal với sản phẩm giúp khách cảm nhận được sự tử tế."
     },
@@ -1069,6 +1817,15 @@
       "dn": "pagkakatiwala, paniniwala",
       "tn": "paghihinala, pag-aalinlangan, kawalan ng tiwala",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagkakatiwala",
+        "paniniwala"
+      ],
+      "trai_nghia_tl": [
+        "paghihinala",
+        "pag-aalinlangan",
+        "kawalan ng tiwala"
+      ],
       "dinh_nghia": "Ang paniniwala na tapat ang iba.",
       "bai_hoc": "Tiwala khó xây, dễ mất; hãy giữ lời hứa nhỏ mỗi ngày."
     },
@@ -1081,6 +1838,16 @@
       "dn": "totoo, tapat, wagas",
       "tn": "paglilinlang, kasinungalingan, doble-kara",
       "da": "—",
+      "dong_nghia_tl": [
+        "totoo",
+        "tapat",
+        "wagas"
+      ],
+      "trai_nghia_tl": [
+        "paglilinlang",
+        "kasinungalingan",
+        "doble-kara"
+      ],
       "dinh_nghia": "Ang tunay at tapat na salita o gawa.",
       "bai_hoc": "Taos-puso trong phục vụ là chiến lược dài hạn, không phải chiêu tạm thời."
     },
@@ -1093,6 +1860,16 @@
       "dn": "pagkukwento, pagtatapat, pakikipag-usap",
       "tn": "pagtago, paglihim, pananahimik",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagkukwento",
+        "pagtatapat",
+        "pakikipag-usap"
+      ],
+      "trai_nghia_tl": [
+        "pagtago",
+        "paglihim",
+        "pananahimik"
+      ],
       "dinh_nghia": "Ang pagbibigay sa iba ng pagkain o impormasyon.",
       "bai_hoc": "Pagbabahagi kiến thức tạo uy tín và kéo khách đến với bạn."
     },
@@ -1105,6 +1882,15 @@
       "dn": "mithiin, layunin, hangarin",
       "tn": "kawalan ng pangarap, pagkawala ng pag-asa",
       "da": "—",
+      "dong_nghia_tl": [
+        "mithiin",
+        "layunin",
+        "hangarin"
+      ],
+      "trai_nghia_tl": [
+        "kawalan ng pangarap",
+        "pagkawala ng pag-asa"
+      ],
       "dinh_nghia": "Ang gusto mong marating sa buhay.",
       "bai_hoc": "Pangarap cần con số và thời hạn mới thành mục tiêu."
     },
@@ -1117,6 +1903,14 @@
       "dn": "balak, programa",
       "tn": "walang plano, kaguluhan",
       "da": "—",
+      "dong_nghia_tl": [
+        "balak",
+        "programa"
+      ],
+      "trai_nghia_tl": [
+        "walang plano",
+        "kaguluhan"
+      ],
       "dinh_nghia": "Ang hakbang na gagawin para sa layunin.",
       "bai_hoc": "Plano phải viết ra giấy; không viết thì chỉ là mong muốn."
     },
@@ -1129,6 +1923,14 @@
       "dn": "pagsusumikap, pagpupunyagi",
       "tn": "katamaran, pagsuko",
       "da": "—",
+      "dong_nghia_tl": [
+        "pagsusumikap",
+        "pagpupunyagi"
+      ],
+      "trai_nghia_tl": [
+        "katamaran",
+        "pagsuko"
+      ],
       "dinh_nghia": "Ang paggawa ng mabuti para sa layunin.",
       "bai_hoc": "Pagsisikap đều đặn thắng tài năng bốc đồng."
     },
@@ -1141,6 +1943,15 @@
       "dn": "panalo, pagtatagumpay",
       "tn": "kabiguan, pagkabigo, pagkatalo",
       "da": "—",
+      "dong_nghia_tl": [
+        "panalo",
+        "pagtatagumpay"
+      ],
+      "trai_nghia_tl": [
+        "kabiguan",
+        "pagkabigo",
+        "pagkatalo"
+      ],
       "dinh_nghia": "Ang pagtatapos ng layunin nang panalo.",
       "bai_hoc": "Tagumpay đến từ thói quen mỗi ngày, không phải một đêm."
     },
@@ -1153,6 +1964,15 @@
       "dn": "masalimuot, matigas",
       "tn": "madali, magaan, simple",
       "da": "mahirap (khó) / mahirap (nghèo)",
+      "dong_nghia_tl": [
+        "masalimuot",
+        "matigas"
+      ],
+      "trai_nghia_tl": [
+        "madali",
+        "magaan",
+        "simple"
+      ],
       "dinh_nghia": "Ang bagay na hindi madali.",
       "bai_hoc": "Mahirap là bình thường; vượt khó tạo lợi thế khó bắt chước."
     },
@@ -1165,6 +1985,14 @@
       "dn": "pag-iiba, pag-unlad",
       "tn": "pananatili, walang pagbabago",
       "da": "—",
+      "dong_nghia_tl": [
+        "pag-iiba",
+        "pag-unlad"
+      ],
+      "trai_nghia_tl": [
+        "pananatili",
+        "walang pagbabago"
+      ],
       "dinh_nghia": "Ang pagba-bago ng bagay o kalagayan.",
       "bai_hoc": "Pagbabago là điều chắc chắn duy nhất; thích nghi nhanh hơn đối thủ."
     },
@@ -1177,6 +2005,14 @@
       "dn": "pag-aaral, pagkuha ng kaalaman",
       "tn": "kawalan ng kaalaman, pagpapabaya",
       "da": "—",
+      "dong_nghia_tl": [
+        "pag-aaral",
+        "pagkuha ng kaalaman"
+      ],
+      "trai_nghia_tl": [
+        "kawalan ng kaalaman",
+        "pagpapabaya"
+      ],
       "dinh_nghia": "Ang pagkakaroon ng bagong kaalaman.",
       "bai_hoc": "Pagkatuto mỗi ngày giữ doanh nghiệp trẻ và không lạc hậu."
     },
@@ -1189,6 +2025,15 @@
       "dn": "bukas, darating na panahon",
       "tn": "nakaraan, nakalipas, kasaysayan",
       "da": "bukas (ngày mai) / bukas (mở)",
+      "dong_nghia_tl": [
+        "bukas",
+        "darating na panahon"
+      ],
+      "trai_nghia_tl": [
+        "nakaraan",
+        "nakalipas",
+        "kasaysayan"
+      ],
       "dinh_nghia": "Ang panahong darating pa.",
       "bai_hoc": "Hinaharap được xây từ hôm nay, từng quyết định nhỏ."
     }
