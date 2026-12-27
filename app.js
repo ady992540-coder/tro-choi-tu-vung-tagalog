@@ -171,7 +171,7 @@
     state.cards.forEach(function (c) {
       var btn = document.createElement("button");
       btn.type = "button";
-      btn.className = cardClass(c) + " back";
+      btn.className = cardClass(c);
       btn.setAttribute("data-key", c.key);
       btn.setAttribute("data-item", String(c.itemId));
 
@@ -181,7 +181,7 @@
 
       var text = document.createElement("span");
       text.className = "text" + (c.kind === "tl" ? " tl-word" : c.kind === "ndef" ? " def-text" : "");
-      text.textContent = "?";
+      text.textContent = c.text;
 
       btn.appendChild(tag);
       btn.appendChild(text);
@@ -191,15 +191,13 @@
   }
 
   function showCard(btn, c) {
-    var text = btn.querySelector(".text");
-    text.textContent = c.text;
+    // Tất cả thẻ đã mở sẵn từ đầu, không cần lật.
     btn.classList.remove("back");
   }
 
   function hideCard(btn) {
-    var text = btn.querySelector(".text");
-    text.textContent = "?";
-    btn.classList.add("back");
+    // Không giấu thẻ nữa — nội dung luôn hiển thị.
+    btn.classList.remove("wrong");
   }
 
   function onCardClick(btn, c) {
