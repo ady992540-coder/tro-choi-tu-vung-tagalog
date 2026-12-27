@@ -8,7 +8,10 @@ Trang web tĩnh (HTML/CSS/JS thuần) giúp học tiếng Tagalog bằng cách g
 2. Chọn **chế độ chơi**:
    - `Việt ↔ Tagalog`: ghép chủ đề tiếng Việt với từ khóa Tagalog.
    - `Tagalog ↔ Giải thích`: ghép từ khóa Tagalog với câu giải thích bằng tiếng Tagalog.
+   - `Tagalog ↔ Đồng/Trái nghĩa`: ghép từ khóa Tagalog với từ đồng nghĩa hoặc trái nghĩa.
 3. Bấm 2 thẻ tương ứng để ghép. Ghép xong 6 cặp là thắng ván.
+   - Mỗi cặp ghép đúng được tô một màu nền riêng.
+   - Có âm thanh khi ghép đúng / sai (bật/tắt bằng nút Âm thanh).
 
 ## Dữ liệu
 
