@@ -1,6 +1,6 @@
 {
   "tieu_de": "Trò chơi từ vựng Tagalog",
-  "so_chu_de": 95,
+  "so_chu_de": 100,
   "nhom": [
     {
       "id": 1,
@@ -49,6 +49,10 @@
     {
       "id": 12,
       "ten": "Kế hoạch, ước mơ, sở thích"
+    },
+    {
+      "id": 13,
+      "ten": "Chủ đề bổ sung"
     }
   ],
   "tu": [
@@ -72,7 +76,509 @@
         "paglihim"
       ],
       "dinh_nghia": "Ang pagsasabi ng pangalan at sarili sa iba.",
-      "bai_hoc": "Khách chưa biết bạn là ai thì chưa giao tiền. Tập pagpapakilala gọn trong 30 giây: bạn là ai, làm gì, giúp được gì."
+      "bai_hoc": "Khách chưa biết bạn là ai thì chưa giao tiền. Tập pagpapakilala gọn trong 30 giây: bạn là ai, làm gì, giúp được gì.",
+      "tu_vung": [
+        {
+          "id": 1001,
+          "tl": "pagpapakilala",
+          "vi": "lời giới thiệu"
+        },
+        {
+          "id": 1002,
+          "tl": "pangalan",
+          "vi": "tên"
+        },
+        {
+          "id": 1003,
+          "tl": "buong pangalan",
+          "vi": "họ và tên"
+        },
+        {
+          "id": 1004,
+          "tl": "apelyido",
+          "vi": "họ"
+        },
+        {
+          "id": 1005,
+          "tl": "palayaw",
+          "vi": "biệt danh"
+        },
+        {
+          "id": 1006,
+          "tl": "unang pangalan",
+          "vi": "tên gọi"
+        },
+        {
+          "id": 1007,
+          "tl": "ako",
+          "vi": "tôi"
+        },
+        {
+          "id": 1008,
+          "tl": "ikaw",
+          "vi": "bạn"
+        },
+        {
+          "id": 1009,
+          "tl": "siya",
+          "vi": "anh ấy, cô ấy"
+        },
+        {
+          "id": 1010,
+          "tl": "kami",
+          "vi": "chúng tôi"
+        },
+        {
+          "id": 1011,
+          "tl": "tayo",
+          "vi": "chúng ta"
+        },
+        {
+          "id": 1012,
+          "tl": "kayo",
+          "vi": "các bạn"
+        },
+        {
+          "id": 1013,
+          "tl": "sila",
+          "vi": "họ"
+        },
+        {
+          "id": 1014,
+          "tl": "sarili",
+          "vi": "bản thân"
+        },
+        {
+          "id": 1015,
+          "tl": "tao",
+          "vi": "người"
+        },
+        {
+          "id": 1016,
+          "tl": "lalaki",
+          "vi": "nam"
+        },
+        {
+          "id": 1017,
+          "tl": "babae",
+          "vi": "nữ"
+        },
+        {
+          "id": 1018,
+          "tl": "gulang",
+          "vi": "tuổi"
+        },
+        {
+          "id": 1019,
+          "tl": "tirahan",
+          "vi": "nơi ở"
+        },
+        {
+          "id": 1020,
+          "tl": "tahanan",
+          "vi": "nhà"
+        },
+        {
+          "id": 1021,
+          "tl": "bayan",
+          "vi": "quê hương"
+        },
+        {
+          "id": 1022,
+          "tl": "lungsod",
+          "vi": "thành phố"
+        },
+        {
+          "id": 1023,
+          "tl": "probinsya",
+          "vi": "tỉnh"
+        },
+        {
+          "id": 1024,
+          "tl": "trabaho",
+          "vi": "công việc"
+        },
+        {
+          "id": 1025,
+          "tl": "hanapbuhay",
+          "vi": "nghề mưu sinh"
+        },
+        {
+          "id": 1026,
+          "tl": "estudyante",
+          "vi": "học sinh"
+        },
+        {
+          "id": 1027,
+          "tl": "mag-aaral",
+          "vi": "người học"
+        },
+        {
+          "id": 1028,
+          "tl": "guro",
+          "vi": "giáo viên"
+        },
+        {
+          "id": 1029,
+          "tl": "kumpanya",
+          "vi": "công ty"
+        },
+        {
+          "id": 1030,
+          "tl": "paaralan",
+          "vi": "trường học"
+        },
+        {
+          "id": 1031,
+          "tl": "pamilya",
+          "vi": "gia đình"
+        },
+        {
+          "id": 1032,
+          "tl": "magulang",
+          "vi": "cha mẹ"
+        },
+        {
+          "id": 1033,
+          "tl": "ama",
+          "vi": "cha"
+        },
+        {
+          "id": 1034,
+          "tl": "ina",
+          "vi": "mẹ"
+        },
+        {
+          "id": 1035,
+          "tl": "kapatid",
+          "vi": "anh chị em"
+        },
+        {
+          "id": 1036,
+          "tl": "anak",
+          "vi": "con"
+        },
+        {
+          "id": 1037,
+          "tl": "asawa",
+          "vi": "vợ, chồng"
+        },
+        {
+          "id": 1038,
+          "tl": "kaibigan",
+          "vi": "bạn bè"
+        },
+        {
+          "id": 1039,
+          "tl": "kakilala",
+          "vi": "người quen"
+        },
+        {
+          "id": 1040,
+          "tl": "kapitbahay",
+          "vi": "hàng xóm"
+        },
+        {
+          "id": 1041,
+          "tl": "pagbati",
+          "vi": "lời chào"
+        },
+        {
+          "id": 1042,
+          "tl": "kumusta",
+          "vi": "bạn khỏe không"
+        },
+        {
+          "id": 1043,
+          "tl": "magandang umaga",
+          "vi": "chào buổi sáng"
+        },
+        {
+          "id": 1044,
+          "tl": "magandang hapon",
+          "vi": "chào buổi chiều"
+        },
+        {
+          "id": 1045,
+          "tl": "magandang gabi",
+          "vi": "chào buổi tối"
+        },
+        {
+          "id": 1046,
+          "tl": "paalam",
+          "vi": "tạm biệt"
+        },
+        {
+          "id": 1047,
+          "tl": "salamat",
+          "vi": "cảm ơn"
+        },
+        {
+          "id": 1048,
+          "tl": "walang anuman",
+          "vi": "không có gì"
+        },
+        {
+          "id": 1049,
+          "tl": "pakiusap",
+          "vi": "làm ơn"
+        },
+        {
+          "id": 1050,
+          "tl": "paumanhin",
+          "vi": "xin lỗi"
+        },
+        {
+          "id": 1051,
+          "tl": "oo",
+          "vi": "vâng"
+        },
+        {
+          "id": 1052,
+          "tl": "hindi",
+          "vi": "không"
+        },
+        {
+          "id": 1053,
+          "tl": "po",
+          "vi": "ạ (lễ phép)"
+        },
+        {
+          "id": 1054,
+          "tl": "opo",
+          "vi": "vâng ạ"
+        },
+        {
+          "id": 1055,
+          "tl": "mahal",
+          "vi": "yêu quý"
+        },
+        {
+          "id": 1056,
+          "tl": "mabait",
+          "vi": "tốt bụng"
+        },
+        {
+          "id": 1057,
+          "tl": "masaya",
+          "vi": "vui"
+        },
+        {
+          "id": 1058,
+          "tl": "malungkot",
+          "vi": "buồn"
+        },
+        {
+          "id": 1059,
+          "tl": "natatakot",
+          "vi": "sợ"
+        },
+        {
+          "id": 1060,
+          "tl": "nahihiya",
+          "vi": "ngại ngùng"
+        },
+        {
+          "id": 1061,
+          "tl": "ikinagagalak",
+          "vi": "rất hân hạnh"
+        },
+        {
+          "id": 1062,
+          "tl": "makilala",
+          "vi": "được biết"
+        },
+        {
+          "id": 1063,
+          "tl": "kilala",
+          "vi": "quen biết"
+        },
+        {
+          "id": 1064,
+          "tl": "hilig",
+          "vi": "sở thích"
+        },
+        {
+          "id": 1065,
+          "tl": "libangan",
+          "vi": "giải trí"
+        },
+        {
+          "id": 1066,
+          "tl": "paborito",
+          "vi": "yêu thích nhất"
+        },
+        {
+          "id": 1067,
+          "tl": "musika",
+          "vi": "âm nhạc"
+        },
+        {
+          "id": 1068,
+          "tl": "pelikula",
+          "vi": "phim"
+        },
+        {
+          "id": 1069,
+          "tl": "aklat",
+          "vi": "sách"
+        },
+        {
+          "id": 1070,
+          "tl": "pagbabasa",
+          "vi": "việc đọc"
+        },
+        {
+          "id": 1071,
+          "tl": "paglalaro",
+          "vi": "việc chơi"
+        },
+        {
+          "id": 1072,
+          "tl": "isports",
+          "vi": "thể thao"
+        },
+        {
+          "id": 1073,
+          "tl": "pagluluto",
+          "vi": "việc nấu ăn"
+        },
+        {
+          "id": 1074,
+          "tl": "paglalakbay",
+          "vi": "việc du lịch"
+        },
+        {
+          "id": 1075,
+          "tl": "larawan",
+          "vi": "ảnh"
+        },
+        {
+          "id": 1076,
+          "tl": "telepono",
+          "vi": "điện thoại"
+        },
+        {
+          "id": 1077,
+          "tl": "numero",
+          "vi": "số điện thoại"
+        },
+        {
+          "id": 1078,
+          "tl": "liham",
+          "vi": "thư"
+        },
+        {
+          "id": 1079,
+          "tl": "sulat",
+          "vi": "chữ viết"
+        },
+        {
+          "id": 1080,
+          "tl": "panulat",
+          "vi": "bút viết"
+        },
+        {
+          "id": 1081,
+          "tl": "tandaan",
+          "vi": "ghi nhớ"
+        },
+        {
+          "id": 1082,
+          "tl": "pagkakakilanlan",
+          "vi": "danh tính"
+        },
+        {
+          "id": 1083,
+          "tl": "katangian",
+          "vi": "đặc điểm"
+        },
+        {
+          "id": 1084,
+          "tl": "ugali",
+          "vi": "tính cách"
+        },
+        {
+          "id": 1085,
+          "tl": "paniniwala",
+          "vi": "niềm tin"
+        },
+        {
+          "id": 1086,
+          "tl": "wika",
+          "vi": "ngôn ngữ"
+        },
+        {
+          "id": 1087,
+          "tl": "Tagalog",
+          "vi": "tiếng Tagalog"
+        },
+        {
+          "id": 1088,
+          "tl": "banyagang wika",
+          "vi": "ngoại ngữ"
+        },
+        {
+          "id": 1089,
+          "tl": "pakikipag-usap",
+          "vi": "trò chuyện"
+        },
+        {
+          "id": 1090,
+          "tl": "pag-uusap",
+          "vi": "cuộc trò chuyện"
+        },
+        {
+          "id": 1091,
+          "tl": "tanong",
+          "vi": "câu hỏi"
+        },
+        {
+          "id": 1092,
+          "tl": "sagot",
+          "vi": "câu trả lời"
+        },
+        {
+          "id": 1093,
+          "tl": "paliwanag",
+          "vi": "lời giải thích"
+        },
+        {
+          "id": 1094,
+          "tl": "kuwento",
+          "vi": "câu chuyện"
+        },
+        {
+          "id": 1095,
+          "tl": "biro",
+          "vi": "lời đùa"
+        },
+        {
+          "id": 1096,
+          "tl": "ngiti",
+          "vi": "nụ cười"
+        },
+        {
+          "id": 1097,
+          "tl": "tawa",
+          "vi": "tiếng cười"
+        },
+        {
+          "id": 1098,
+          "tl": "pag-asa",
+          "vi": "hy vọng"
+        },
+        {
+          "id": 1099,
+          "tl": "pangarap",
+          "vi": "ước mơ"
+        },
+        {
+          "id": 1100,
+          "tl": "buhay",
+          "vi": "cuộc sống"
+        }
+      ]
     },
     {
       "id": 2,
@@ -93,7 +599,509 @@
         "matanda"
       ],
       "dinh_nghia": "Ang edad o taon ng isang tao.",
-      "bai_hoc": "Tuổi tác không phải rào cản: gulang (kinh nghiệm) là vốn, nhưng mỗi ngày phải học thêm cái mới."
+      "bai_hoc": "Tuổi tác không phải rào cản: gulang (kinh nghiệm) là vốn, nhưng mỗi ngày phải học thêm cái mới.",
+      "tu_vung": [
+        {
+          "id": 2001,
+          "tl": "gulang",
+          "vi": "tuổi"
+        },
+        {
+          "id": 2002,
+          "tl": "edad",
+          "vi": "tuổi"
+        },
+        {
+          "id": 2003,
+          "tl": "taon",
+          "vi": "năm"
+        },
+        {
+          "id": 2004,
+          "tl": "kaarawan",
+          "vi": "ngày sinh nhật"
+        },
+        {
+          "id": 2005,
+          "tl": "araw ng kaarawan",
+          "vi": "ngày sinh"
+        },
+        {
+          "id": 2006,
+          "tl": "buwan",
+          "vi": "tháng"
+        },
+        {
+          "id": 2007,
+          "tl": "araw",
+          "vi": "ngày"
+        },
+        {
+          "id": 2008,
+          "tl": "bata",
+          "vi": "trẻ con"
+        },
+        {
+          "id": 2009,
+          "tl": "batang lalaki",
+          "vi": "cậu bé"
+        },
+        {
+          "id": 2010,
+          "tl": "batang babae",
+          "vi": "cô bé"
+        },
+        {
+          "id": 2011,
+          "tl": "sanggol",
+          "vi": "em bé sơ sinh"
+        },
+        {
+          "id": 2012,
+          "tl": "paslit",
+          "vi": "trẻ nhỏ"
+        },
+        {
+          "id": 2013,
+          "tl": "musmos",
+          "vi": "ngây thơ"
+        },
+        {
+          "id": 2014,
+          "tl": "kabataan",
+          "vi": "tuổi trẻ"
+        },
+        {
+          "id": 2015,
+          "tl": "kabataang lalaki",
+          "vi": "thanh niên"
+        },
+        {
+          "id": 2016,
+          "tl": "dalaga",
+          "vi": "thiếu nữ"
+        },
+        {
+          "id": 2017,
+          "tl": "binata",
+          "vi": "chàng thanh niên"
+        },
+        {
+          "id": 2018,
+          "tl": "tinedyer",
+          "vi": "thiếu niên"
+        },
+        {
+          "id": 2019,
+          "tl": "matanda",
+          "vi": "người già"
+        },
+        {
+          "id": 2020,
+          "tl": "matandang lalaki",
+          "vi": "ông lão"
+        },
+        {
+          "id": 2021,
+          "tl": "matandang babae",
+          "vi": "bà lão"
+        },
+        {
+          "id": 2022,
+          "tl": "lolo",
+          "vi": "ông"
+        },
+        {
+          "id": 2023,
+          "tl": "lola",
+          "vi": "bà"
+        },
+        {
+          "id": 2024,
+          "tl": "apo",
+          "vi": "cháu"
+        },
+        {
+          "id": 2025,
+          "tl": "magulang",
+          "vi": "cha mẹ"
+        },
+        {
+          "id": 2026,
+          "tl": "ama",
+          "vi": "cha"
+        },
+        {
+          "id": 2027,
+          "tl": "ina",
+          "vi": "mẹ"
+        },
+        {
+          "id": 2028,
+          "tl": "anak",
+          "vi": "con"
+        },
+        {
+          "id": 2029,
+          "tl": "pamilya",
+          "vi": "gia đình"
+        },
+        {
+          "id": 2030,
+          "tl": "henerasyon",
+          "vi": "thế hệ"
+        },
+        {
+          "id": 2031,
+          "tl": "lumaki",
+          "vi": "lớn lên"
+        },
+        {
+          "id": 2032,
+          "tl": "tumanda",
+          "vi": "già đi"
+        },
+        {
+          "id": 2033,
+          "tl": "isinilang",
+          "vi": "được sinh ra"
+        },
+        {
+          "id": 2034,
+          "tl": "kapanganakan",
+          "vi": "sự sinh"
+        },
+        {
+          "id": 2035,
+          "tl": "petsa ng kapanganakan",
+          "vi": "ngày sinh"
+        },
+        {
+          "id": 2036,
+          "tl": "sinilangan",
+          "vi": "nơi sinh"
+        },
+        {
+          "id": 2037,
+          "tl": "paglaki",
+          "vi": "sự lớn lên"
+        },
+        {
+          "id": 2038,
+          "tl": "pagtanda",
+          "vi": "sự già đi"
+        },
+        {
+          "id": 2039,
+          "tl": "kamusmusan",
+          "vi": "thời thơ ấu"
+        },
+        {
+          "id": 2040,
+          "tl": "pagkabata",
+          "vi": "tuổi thơ"
+        },
+        {
+          "id": 2041,
+          "tl": "pagdadalaga",
+          "vi": "tuổi dậy thì (nữ)"
+        },
+        {
+          "id": 2042,
+          "tl": "pagbibinata",
+          "vi": "tuổi dậy thì (nam)"
+        },
+        {
+          "id": 2043,
+          "tl": "may edad",
+          "vi": "có tuổi"
+        },
+        {
+          "id": 2044,
+          "tl": "senior",
+          "vi": "người cao tuổi"
+        },
+        {
+          "id": 2045,
+          "tl": "pensyonado",
+          "vi": "người hưu trí"
+        },
+        {
+          "id": 2046,
+          "tl": "pensyon",
+          "vi": "lương hưu"
+        },
+        {
+          "id": 2047,
+          "tl": "retirado",
+          "vi": "đã nghỉ hưu"
+        },
+        {
+          "id": 2048,
+          "tl": "menor de edad",
+          "vi": "chưa thành niên"
+        },
+        {
+          "id": 2049,
+          "tl": "mayorya",
+          "vi": "tuổi trưởng thành"
+        },
+        {
+          "id": 2050,
+          "tl": "adulto",
+          "vi": "người lớn"
+        },
+        {
+          "id": 2051,
+          "tl": "hustong gulang",
+          "vi": "đủ tuổi"
+        },
+        {
+          "id": 2052,
+          "tl": "gulang ng pag-aasawa",
+          "vi": "tuổi kết hôn"
+        },
+        {
+          "id": 2053,
+          "tl": "taon ng pag-aaral",
+          "vi": "năm học"
+        },
+        {
+          "id": 2054,
+          "tl": "baitang",
+          "vi": "cấp lớp"
+        },
+        {
+          "id": 2055,
+          "tl": "antas",
+          "vi": "cấp độ"
+        },
+        {
+          "id": 2056,
+          "tl": "unang baitang",
+          "vi": "lớp một"
+        },
+        {
+          "id": 2057,
+          "tl": "huling baitang",
+          "vi": "lớp cuối"
+        },
+        {
+          "id": 2058,
+          "tl": "gradwado",
+          "vi": "tốt nghiệp"
+        },
+        {
+          "id": 2059,
+          "tl": "diploma",
+          "vi": "bằng tốt nghiệp"
+        },
+        {
+          "id": 2060,
+          "tl": "sertipiko",
+          "vi": "chứng chỉ"
+        },
+        {
+          "id": 2061,
+          "tl": "katibayan",
+          "vi": "chứng nhận"
+        },
+        {
+          "id": 2062,
+          "tl": "tanda",
+          "vi": "dấu hiệu"
+        },
+        {
+          "id": 2063,
+          "tl": "alaala",
+          "vi": "kỷ niệm"
+        },
+        {
+          "id": 2064,
+          "tl": "alaalang bata",
+          "vi": "ký ức tuổi thơ"
+        },
+        {
+          "id": 2065,
+          "tl": "larawan",
+          "vi": "ảnh"
+        },
+        {
+          "id": 2066,
+          "tl": "lumang larawan",
+          "vi": "ảnh cũ"
+        },
+        {
+          "id": 2067,
+          "tl": "laruan",
+          "vi": "đồ chơi"
+        },
+        {
+          "id": 2068,
+          "tl": "laro",
+          "vi": "trò chơi"
+        },
+        {
+          "id": 2069,
+          "tl": "paaralan",
+          "vi": "trường học"
+        },
+        {
+          "id": 2070,
+          "tl": "kaklase",
+          "vi": "bạn cùng lớp"
+        },
+        {
+          "id": 2071,
+          "tl": "kaibigan",
+          "vi": "bạn bè"
+        },
+        {
+          "id": 2072,
+          "tl": "barkada",
+          "vi": "nhóm bạn"
+        },
+        {
+          "id": 2073,
+          "tl": "kapitbahay",
+          "vi": "hàng xóm"
+        },
+        {
+          "id": 2074,
+          "tl": "lolo't lola",
+          "vi": "ông bà"
+        },
+        {
+          "id": 2075,
+          "tl": "ninuno",
+          "vi": "tổ tiên"
+        },
+        {
+          "id": 2076,
+          "tl": "lahi",
+          "vi": "dòng giống"
+        },
+        {
+          "id": 2077,
+          "tl": "angkan",
+          "vi": "dòng họ"
+        },
+        {
+          "id": 2078,
+          "tl": "kamag-anak",
+          "vi": "họ hàng"
+        },
+        {
+          "id": 2079,
+          "tl": "pinsan",
+          "vi": "anh chị em họ"
+        },
+        {
+          "id": 2080,
+          "tl": "tiyo",
+          "vi": "chú, cậu"
+        },
+        {
+          "id": 2081,
+          "tl": "tiya",
+          "vi": "cô, dì"
+        },
+        {
+          "id": 2082,
+          "tl": "pamangkin",
+          "vi": "cháu"
+        },
+        {
+          "id": 2083,
+          "tl": "hipag",
+          "vi": "chị dâu"
+        },
+        {
+          "id": 2084,
+          "tl": "bayaw",
+          "vi": "anh rể"
+        },
+        {
+          "id": 2085,
+          "tl": "manugang",
+          "vi": "con rể, con dâu"
+        },
+        {
+          "id": 2086,
+          "tl": "biyenan",
+          "vi": "bố mẹ vợ, chồng"
+        },
+        {
+          "id": 2087,
+          "tl": "apo sa tuhod",
+          "vi": "chắt"
+        },
+        {
+          "id": 2088,
+          "tl": "bunso",
+          "vi": "con út"
+        },
+        {
+          "id": 2089,
+          "tl": "panganay",
+          "vi": "con cả"
+        },
+        {
+          "id": 2090,
+          "tl": "gitnang anak",
+          "vi": "con giữa"
+        },
+        {
+          "id": 2091,
+          "tl": "kambal",
+          "vi": "sinh đôi"
+        },
+        {
+          "id": 2092,
+          "tl": "nag-iisa",
+          "vi": "một mình"
+        },
+        {
+          "id": 2093,
+          "tl": "bilang ng taon",
+          "vi": "số năm"
+        },
+        {
+          "id": 2094,
+          "tl": "bilangin",
+          "vi": "đếm"
+        },
+        {
+          "id": 2095,
+          "tl": "isa",
+          "vi": "một"
+        },
+        {
+          "id": 2096,
+          "tl": "dalawa",
+          "vi": "hai"
+        },
+        {
+          "id": 2097,
+          "tl": "sampu",
+          "vi": "mười"
+        },
+        {
+          "id": 2098,
+          "tl": "daan",
+          "vi": "trăm"
+        },
+        {
+          "id": 2099,
+          "tl": "gulang na",
+          "vi": "đã lớn tuổi"
+        },
+        {
+          "id": 2100,
+          "tl": "panahon",
+          "vi": "thời gian"
+        }
+      ]
     },
     {
       "id": 3,
@@ -115,7 +1123,509 @@
         "dayo"
       ],
       "dinh_nghia": "Ang lugar kung saan ka ipinanganak o nagmula.",
-      "bai_hoc": "Đừng giấu pinagmulan: nguồn gốc, quê quán tạo nên câu chuyện thương hiệu đáng tin."
+      "bai_hoc": "Đừng giấu pinagmulan: nguồn gốc, quê quán tạo nên câu chuyện thương hiệu đáng tin.",
+      "tu_vung": [
+        {
+          "id": 3001,
+          "tl": "pinagmulan",
+          "vi": "nguồn gốc"
+        },
+        {
+          "id": 3002,
+          "tl": "sinilangan",
+          "vi": "nơi sinh"
+        },
+        {
+          "id": 3003,
+          "tl": "lugar",
+          "vi": "nơi chốn"
+        },
+        {
+          "id": 3004,
+          "tl": "pook",
+          "vi": "địa điểm"
+        },
+        {
+          "id": 3005,
+          "tl": "bayan",
+          "vi": "quê, đất nước"
+        },
+        {
+          "id": 3006,
+          "tl": "probinsya",
+          "vi": "tỉnh"
+        },
+        {
+          "id": 3007,
+          "tl": "lalawigan",
+          "vi": "tỉnh"
+        },
+        {
+          "id": 3008,
+          "tl": "rehiyon",
+          "vi": "vùng"
+        },
+        {
+          "id": 3009,
+          "tl": "lungsod",
+          "vi": "thành phố"
+        },
+        {
+          "id": 3010,
+          "tl": "munisipyo",
+          "vi": "thị xã, quận"
+        },
+        {
+          "id": 3011,
+          "tl": "barangay",
+          "vi": "phường, xã"
+        },
+        {
+          "id": 3012,
+          "tl": "nayon",
+          "vi": "làng"
+        },
+        {
+          "id": 3013,
+          "tl": "baryo",
+          "vi": "thôn"
+        },
+        {
+          "id": 3014,
+          "tl": "sitio",
+          "vi": "xóm"
+        },
+        {
+          "id": 3015,
+          "tl": "purok",
+          "vi": "khu"
+        },
+        {
+          "id": 3016,
+          "tl": "kapitbahayan",
+          "vi": "khu phố"
+        },
+        {
+          "id": 3017,
+          "tl": "komunidad",
+          "vi": "cộng đồng"
+        },
+        {
+          "id": 3018,
+          "tl": "tirahan",
+          "vi": "nơi ở"
+        },
+        {
+          "id": 3019,
+          "tl": "tahanan",
+          "vi": "nhà"
+        },
+        {
+          "id": 3020,
+          "tl": "bahay",
+          "vi": "nhà"
+        },
+        {
+          "id": 3021,
+          "tl": "kubo",
+          "vi": "nhà lá"
+        },
+        {
+          "id": 3022,
+          "tl": "bakuran",
+          "vi": "sân"
+        },
+        {
+          "id": 3023,
+          "tl": "hardin",
+          "vi": "vườn"
+        },
+        {
+          "id": 3024,
+          "tl": "bukid",
+          "vi": "đồng ruộng"
+        },
+        {
+          "id": 3025,
+          "tl": "sakahan",
+          "vi": "nông trại"
+        },
+        {
+          "id": 3026,
+          "tl": "palayan",
+          "vi": "ruộng lúa"
+        },
+        {
+          "id": 3027,
+          "tl": "taniman",
+          "vi": "vườn trồng"
+        },
+        {
+          "id": 3028,
+          "tl": "gubat",
+          "vi": "rừng"
+        },
+        {
+          "id": 3029,
+          "tl": "bundok",
+          "vi": "núi"
+        },
+        {
+          "id": 3030,
+          "tl": "burol",
+          "vi": "đồi"
+        },
+        {
+          "id": 3031,
+          "tl": "lambak",
+          "vi": "thung lũng"
+        },
+        {
+          "id": 3032,
+          "tl": "ilog",
+          "vi": "sông"
+        },
+        {
+          "id": 3033,
+          "tl": "dagat",
+          "vi": "biển"
+        },
+        {
+          "id": 3034,
+          "tl": "dalampasigan",
+          "vi": "bờ biển"
+        },
+        {
+          "id": 3035,
+          "tl": "lawa",
+          "vi": "hồ"
+        },
+        {
+          "id": 3036,
+          "tl": "bukal",
+          "vi": "suối"
+        },
+        {
+          "id": 3037,
+          "tl": "talon",
+          "vi": "thác"
+        },
+        {
+          "id": 3038,
+          "tl": "isla",
+          "vi": "đảo"
+        },
+        {
+          "id": 3039,
+          "tl": "pampang",
+          "vi": "bờ"
+        },
+        {
+          "id": 3040,
+          "tl": "daan",
+          "vi": "đường"
+        },
+        {
+          "id": 3041,
+          "tl": "kalye",
+          "vi": "phố"
+        },
+        {
+          "id": 3042,
+          "tl": "highway",
+          "vi": "đường lớn"
+        },
+        {
+          "id": 3043,
+          "tl": "tulay",
+          "vi": "cầu"
+        },
+        {
+          "id": 3044,
+          "tl": "palengke",
+          "vi": "chợ"
+        },
+        {
+          "id": 3045,
+          "tl": "tindahan",
+          "vi": "cửa hàng"
+        },
+        {
+          "id": 3046,
+          "tl": "plaza",
+          "vi": "quảng trường"
+        },
+        {
+          "id": 3047,
+          "tl": "simbahan",
+          "vi": "nhà thờ"
+        },
+        {
+          "id": 3048,
+          "tl": "kapilya",
+          "vi": "nhà nguyện"
+        },
+        {
+          "id": 3049,
+          "tl": "paaralan",
+          "vi": "trường học"
+        },
+        {
+          "id": 3050,
+          "tl": "ospital",
+          "vi": "bệnh viện"
+        },
+        {
+          "id": 3051,
+          "tl": "istasyon",
+          "vi": "trạm"
+        },
+        {
+          "id": 3052,
+          "tl": "paliparan",
+          "vi": "sân bay"
+        },
+        {
+          "id": 3053,
+          "tl": "daungan",
+          "vi": "bến cảng"
+        },
+        {
+          "id": 3054,
+          "tl": "pantalan",
+          "vi": "cầu cảng"
+        },
+        {
+          "id": 3055,
+          "tl": "terminal",
+          "vi": "bến xe"
+        },
+        {
+          "id": 3056,
+          "tl": "tanawin",
+          "vi": "cảnh quan"
+        },
+        {
+          "id": 3057,
+          "tl": "hangin",
+          "vi": "không khí"
+        },
+        {
+          "id": 3058,
+          "tl": "klima",
+          "vi": "khí hậu"
+        },
+        {
+          "id": 3059,
+          "tl": "tag-ulan",
+          "vi": "mùa mưa"
+        },
+        {
+          "id": 3060,
+          "tl": "tag-tuyot",
+          "vi": "mùa khô"
+        },
+        {
+          "id": 3061,
+          "tl": "tag-init",
+          "vi": "mùa hè"
+        },
+        {
+          "id": 3062,
+          "tl": "tag-lamig",
+          "vi": "mùa lạnh"
+        },
+        {
+          "id": 3063,
+          "tl": "lindol",
+          "vi": "động đất"
+        },
+        {
+          "id": 3064,
+          "tl": "bagyo",
+          "vi": "bão"
+        },
+        {
+          "id": 3065,
+          "tl": "baha",
+          "vi": "lũ"
+        },
+        {
+          "id": 3066,
+          "tl": "bulkan",
+          "vi": "núi lửa"
+        },
+        {
+          "id": 3067,
+          "tl": "likas na yaman",
+          "vi": "tài nguyên"
+        },
+        {
+          "id": 3068,
+          "tl": "yaman",
+          "vi": "của cải"
+        },
+        {
+          "id": 3069,
+          "tl": "ani",
+          "vi": "mùa vụ"
+        },
+        {
+          "id": 3070,
+          "tl": "pananim",
+          "vi": "cây trồng"
+        },
+        {
+          "id": 3071,
+          "tl": "palay",
+          "vi": "lúa"
+        },
+        {
+          "id": 3072,
+          "tl": "bigas",
+          "vi": "gạo"
+        },
+        {
+          "id": 3073,
+          "tl": "mais",
+          "vi": "ngô"
+        },
+        {
+          "id": 3074,
+          "tl": "niyog",
+          "vi": "dừa"
+        },
+        {
+          "id": 3075,
+          "tl": "tubo",
+          "vi": "mía"
+        },
+        {
+          "id": 3076,
+          "tl": "isda",
+          "vi": "cá"
+        },
+        {
+          "id": 3077,
+          "tl": "karne",
+          "vi": "thịt"
+        },
+        {
+          "id": 3078,
+          "tl": "gulay",
+          "vi": "rau"
+        },
+        {
+          "id": 3079,
+          "tl": "prutas",
+          "vi": "trái cây"
+        },
+        {
+          "id": 3080,
+          "tl": "mangga",
+          "vi": "xoài"
+        },
+        {
+          "id": 3081,
+          "tl": "saging",
+          "vi": "chuối"
+        },
+        {
+          "id": 3082,
+          "tl": "pinya",
+          "vi": "dứa"
+        },
+        {
+          "id": 3083,
+          "tl": "lansones",
+          "vi": "quả lansones"
+        },
+        {
+          "id": 3084,
+          "tl": "durian",
+          "vi": "sầu riêng"
+        },
+        {
+          "id": 3085,
+          "tl": "mangosteen",
+          "vi": "măng cụt"
+        },
+        {
+          "id": 3086,
+          "tl": "kopra",
+          "vi": "cùi dừa khô"
+        },
+        {
+          "id": 3087,
+          "tl": "goma",
+          "vi": "cao su"
+        },
+        {
+          "id": 3088,
+          "tl": "kahoy",
+          "vi": "gỗ"
+        },
+        {
+          "id": 3089,
+          "tl": "kawayan",
+          "vi": "tre"
+        },
+        {
+          "id": 3090,
+          "tl": "nipa",
+          "vi": "lá dừa nước"
+        },
+        {
+          "id": 3091,
+          "tl": "bato",
+          "vi": "đá"
+        },
+        {
+          "id": 3092,
+          "tl": "buhangin",
+          "vi": "cát"
+        },
+        {
+          "id": 3093,
+          "tl": "lupa",
+          "vi": "đất"
+        },
+        {
+          "id": 3094,
+          "tl": "putik",
+          "vi": "bùn"
+        },
+        {
+          "id": 3095,
+          "tl": "alikabok",
+          "vi": "bụi"
+        },
+        {
+          "id": 3096,
+          "tl": "usok",
+          "vi": "khói"
+        },
+        {
+          "id": 3097,
+          "tl": "apoy",
+          "vi": "lửa"
+        },
+        {
+          "id": 3098,
+          "tl": "tubig",
+          "vi": "nước"
+        },
+        {
+          "id": 3099,
+          "tl": "ulan",
+          "vi": "mưa"
+        },
+        {
+          "id": 3100,
+          "tl": "sikat ng araw",
+          "vi": "ánh nắng"
+        }
+      ]
     },
     {
       "id": 4,
@@ -136,7 +1646,509 @@
         "walang hanapbuhay"
       ],
       "dinh_nghia": "Ang gawain na ginagawa mo para kumita.",
-      "bai_hoc": "Chọn trabaho theo nhu cầu thị trường, không chỉ theo sở thích; nghề có khách mới có tiền."
+      "bai_hoc": "Chọn trabaho theo nhu cầu thị trường, không chỉ theo sở thích; nghề có khách mới có tiền.",
+      "tu_vung": [
+        {
+          "id": 4001,
+          "tl": "trabaho",
+          "vi": "công việc"
+        },
+        {
+          "id": 4002,
+          "tl": "hanapbuhay",
+          "vi": "nghề mưu sinh"
+        },
+        {
+          "id": 4003,
+          "tl": "propesyon",
+          "vi": "nghề nghiệp"
+        },
+        {
+          "id": 4004,
+          "tl": "empleyo",
+          "vi": "việc làm"
+        },
+        {
+          "id": 4005,
+          "tl": "gawain",
+          "vi": "công việc"
+        },
+        {
+          "id": 4006,
+          "tl": "opisina",
+          "vi": "văn phòng"
+        },
+        {
+          "id": 4007,
+          "tl": "kumpanya",
+          "vi": "công ty"
+        },
+        {
+          "id": 4008,
+          "tl": "amo",
+          "vi": "chủ"
+        },
+        {
+          "id": 4009,
+          "tl": "empleyado",
+          "vi": "nhân viên"
+        },
+        {
+          "id": 4010,
+          "tl": "manggagawa",
+          "vi": "người lao động"
+        },
+        {
+          "id": 4011,
+          "tl": "kawani",
+          "vi": "nhân viên"
+        },
+        {
+          "id": 4012,
+          "tl": "katrabaho",
+          "vi": "đồng nghiệp"
+        },
+        {
+          "id": 4013,
+          "tl": "guro",
+          "vi": "giáo viên"
+        },
+        {
+          "id": 4014,
+          "tl": "titser",
+          "vi": "cô giáo"
+        },
+        {
+          "id": 4015,
+          "tl": "propesor",
+          "vi": "giáo sư"
+        },
+        {
+          "id": 4016,
+          "tl": "doktor",
+          "vi": "bác sĩ"
+        },
+        {
+          "id": 4017,
+          "tl": "nars",
+          "vi": "y tá"
+        },
+        {
+          "id": 4018,
+          "tl": "dentista",
+          "vi": "nha sĩ"
+        },
+        {
+          "id": 4019,
+          "tl": "parmasyutiko",
+          "vi": "dược sĩ"
+        },
+        {
+          "id": 4020,
+          "tl": "abogado",
+          "vi": "luật sư"
+        },
+        {
+          "id": 4021,
+          "tl": "hukom",
+          "vi": "thẩm phán"
+        },
+        {
+          "id": 4022,
+          "tl": "pulis",
+          "vi": "cảnh sát"
+        },
+        {
+          "id": 4023,
+          "tl": "sundalo",
+          "vi": "binh lính"
+        },
+        {
+          "id": 4024,
+          "tl": "bumbero",
+          "vi": "lính cứu hỏa"
+        },
+        {
+          "id": 4025,
+          "tl": "inhinyero",
+          "vi": "kỹ sư"
+        },
+        {
+          "id": 4026,
+          "tl": "arkitekto",
+          "vi": "kiến trúc sư"
+        },
+        {
+          "id": 4027,
+          "tl": "kontratista",
+          "vi": "nhà thầu"
+        },
+        {
+          "id": 4028,
+          "tl": "karpintero",
+          "vi": "thợ mộc"
+        },
+        {
+          "id": 4029,
+          "tl": "tubero",
+          "vi": "thợ sửa ống nước"
+        },
+        {
+          "id": 4030,
+          "tl": "elektrisista",
+          "vi": "thợ điện"
+        },
+        {
+          "id": 4031,
+          "tl": "mekaniko",
+          "vi": "thợ máy"
+        },
+        {
+          "id": 4032,
+          "tl": "drayber",
+          "vi": "tài xế"
+        },
+        {
+          "id": 4033,
+          "tl": "konduktor",
+          "vi": "nhân viên soát vé"
+        },
+        {
+          "id": 4034,
+          "tl": "piloto",
+          "vi": "phi công"
+        },
+        {
+          "id": 4035,
+          "tl": "tripulante",
+          "vi": "thủy thủ đoàn"
+        },
+        {
+          "id": 4036,
+          "tl": "marino",
+          "vi": "thủy thủ"
+        },
+        {
+          "id": 4037,
+          "tl": "mangingisda",
+          "vi": "ngư dân"
+        },
+        {
+          "id": 4038,
+          "tl": "magsasaka",
+          "vi": "nông dân"
+        },
+        {
+          "id": 4039,
+          "tl": "pastol",
+          "vi": "người chăn nuôi"
+        },
+        {
+          "id": 4040,
+          "tl": "panadero",
+          "vi": "thợ làm bánh"
+        },
+        {
+          "id": 4041,
+          "tl": "kusinero",
+          "vi": "đầu bếp"
+        },
+        {
+          "id": 4042,
+          "tl": "tagapagluto",
+          "vi": "người nấu ăn"
+        },
+        {
+          "id": 4043,
+          "tl": "weyter",
+          "vi": "bồi bàn"
+        },
+        {
+          "id": 4044,
+          "tl": "barista",
+          "vi": "pha chế cà phê"
+        },
+        {
+          "id": 4045,
+          "tl": "barbero",
+          "vi": "thợ cắt tóc"
+        },
+        {
+          "id": 4046,
+          "tl": "mananahi",
+          "vi": "thợ may"
+        },
+        {
+          "id": 4047,
+          "tl": "sastre",
+          "vi": "thợ may đo"
+        },
+        {
+          "id": 4048,
+          "tl": "sapatero",
+          "vi": "thợ đóng giày"
+        },
+        {
+          "id": 4049,
+          "tl": "maglalako",
+          "vi": "người bán rong"
+        },
+        {
+          "id": 4050,
+          "tl": "tindera",
+          "vi": "người bán hàng"
+        },
+        {
+          "id": 4051,
+          "tl": "negosyante",
+          "vi": "doanh nhân"
+        },
+        {
+          "id": 4052,
+          "tl": "mangangalakal",
+          "vi": "thương nhân"
+        },
+        {
+          "id": 4053,
+          "tl": "bangkero",
+          "vi": "chủ ngân hàng"
+        },
+        {
+          "id": 4054,
+          "tl": "akawntant",
+          "vi": "kế toán"
+        },
+        {
+          "id": 4055,
+          "tl": "taga-audit",
+          "vi": "kiểm toán viên"
+        },
+        {
+          "id": 4056,
+          "tl": "sekretarya",
+          "vi": "thư ký"
+        },
+        {
+          "id": 4057,
+          "tl": "tagasalin",
+          "vi": "phiên dịch"
+        },
+        {
+          "id": 4058,
+          "tl": "tagapagsulat",
+          "vi": "người viết"
+        },
+        {
+          "id": 4059,
+          "tl": "mamamahayag",
+          "vi": "nhà báo"
+        },
+        {
+          "id": 4060,
+          "tl": "patnugot",
+          "vi": "biên tập viên"
+        },
+        {
+          "id": 4061,
+          "tl": "litratista",
+          "vi": "nhiếp ảnh gia"
+        },
+        {
+          "id": 4062,
+          "tl": "pintor",
+          "vi": "họa sĩ"
+        },
+        {
+          "id": 4063,
+          "tl": "iskultor",
+          "vi": "nhà điêu khắc"
+        },
+        {
+          "id": 4064,
+          "tl": "mang-aawit",
+          "vi": "ca sĩ"
+        },
+        {
+          "id": 4065,
+          "tl": "mananayaw",
+          "vi": "vũ công"
+        },
+        {
+          "id": 4066,
+          "tl": "artista",
+          "vi": "diễn viên"
+        },
+        {
+          "id": 4067,
+          "tl": "direktor",
+          "vi": "đạo diễn"
+        },
+        {
+          "id": 4068,
+          "tl": "musiko",
+          "vi": "nhạc sĩ"
+        },
+        {
+          "id": 4069,
+          "tl": "manunulat",
+          "vi": "tác giả"
+        },
+        {
+          "id": 4070,
+          "tl": "makata",
+          "vi": "nhà thơ"
+        },
+        {
+          "id": 4071,
+          "tl": "laybraryan",
+          "vi": "thủ thư"
+        },
+        {
+          "id": 4072,
+          "tl": "arkeologo",
+          "vi": "nhà khảo cổ"
+        },
+        {
+          "id": 4073,
+          "tl": "siyentipiko",
+          "vi": "nhà khoa học"
+        },
+        {
+          "id": 4074,
+          "tl": "kemiko",
+          "vi": "nhà hóa học"
+        },
+        {
+          "id": 4075,
+          "tl": "biyologo",
+          "vi": "nhà sinh học"
+        },
+        {
+          "id": 4076,
+          "tl": "pisiko",
+          "vi": "nhà vật lý"
+        },
+        {
+          "id": 4077,
+          "tl": "matematiko",
+          "vi": "nhà toán học"
+        },
+        {
+          "id": 4078,
+          "tl": "astronomo",
+          "vi": "nhà thiên văn"
+        },
+        {
+          "id": 4079,
+          "tl": "programer",
+          "vi": "lập trình viên"
+        },
+        {
+          "id": 4080,
+          "tl": "web developer",
+          "vi": "người làm web"
+        },
+        {
+          "id": 4081,
+          "tl": "taga-disenyo",
+          "vi": "nhà thiết kế"
+        },
+        {
+          "id": 4082,
+          "tl": "graphic artist",
+          "vi": "họa sĩ thiết kế"
+        },
+        {
+          "id": 4083,
+          "tl": "tagapamahala",
+          "vi": "quản lý"
+        },
+        {
+          "id": 4084,
+          "tl": "supervisor",
+          "vi": "giám sát"
+        },
+        {
+          "id": 4085,
+          "tl": "direktor ng opisina",
+          "vi": "giám đốc"
+        },
+        {
+          "id": 4086,
+          "tl": "CEO",
+          "vi": "tổng giám đốc"
+        },
+        {
+          "id": 4087,
+          "tl": "tagapagtatag",
+          "vi": "người sáng lập"
+        },
+        {
+          "id": 4088,
+          "tl": "investor",
+          "vi": "nhà đầu tư"
+        },
+        {
+          "id": 4089,
+          "tl": "tagapayo",
+          "vi": "cố vấn"
+        },
+        {
+          "id": 4090,
+          "tl": "tagapag-ayos",
+          "vi": "người sửa chữa"
+        },
+        {
+          "id": 4091,
+          "tl": "tagapaglinis",
+          "vi": "người dọn dẹp"
+        },
+        {
+          "id": 4092,
+          "tl": "kasama sa bahay",
+          "vi": "người giúp việc"
+        },
+        {
+          "id": 4093,
+          "tl": "yaya",
+          "vi": "bảo mẫu"
+        },
+        {
+          "id": 4094,
+          "tl": "drayber ng taksi",
+          "vi": "tài xế taxi"
+        },
+        {
+          "id": 4095,
+          "tl": "tsuper",
+          "vi": "tài xế"
+        },
+        {
+          "id": 4096,
+          "tl": "tagapaghatid",
+          "vi": "người giao hàng"
+        },
+        {
+          "id": 4097,
+          "tl": "tagapagbantay",
+          "vi": "bảo vệ"
+        },
+        {
+          "id": 4098,
+          "tl": "kawal",
+          "vi": "lính"
+        },
+        {
+          "id": 4099,
+          "tl": "katiwala",
+          "vi": "người trông coi"
+        },
+        {
+          "id": 4100,
+          "tl": "tagapangasiwa",
+          "vi": "người điều hành"
+        }
+      ]
     },
     {
       "id": 5,
@@ -158,7 +2170,509 @@
         "kawalan ng interes"
       ],
       "dinh_nghia": "Ang bagay na gusto mo o kinahihiligan.",
-      "bai_hoc": "Biến hilig thành sản phẩm: đam mê cộng thêm kỹ năng và kỷ luật mới ra tiền."
+      "bai_hoc": "Biến hilig thành sản phẩm: đam mê cộng thêm kỹ năng và kỷ luật mới ra tiền.",
+      "tu_vung": [
+        {
+          "id": 5001,
+          "tl": "hilig",
+          "vi": "sở thích"
+        },
+        {
+          "id": 5002,
+          "tl": "interes",
+          "vi": "hứng thú"
+        },
+        {
+          "id": 5003,
+          "tl": "libangan",
+          "vi": "giải trí"
+        },
+        {
+          "id": 5004,
+          "tl": "paborito",
+          "vi": "yêu thích nhất"
+        },
+        {
+          "id": 5005,
+          "tl": "gusto",
+          "vi": "thích"
+        },
+        {
+          "id": 5006,
+          "tl": "ayaw",
+          "vi": "không thích"
+        },
+        {
+          "id": 5007,
+          "tl": "pagbabasa",
+          "vi": "việc đọc"
+        },
+        {
+          "id": 5008,
+          "tl": "aklat",
+          "vi": "sách"
+        },
+        {
+          "id": 5009,
+          "tl": "nobela",
+          "vi": "tiểu thuyết"
+        },
+        {
+          "id": 5010,
+          "tl": "kuwento",
+          "vi": "truyện"
+        },
+        {
+          "id": 5011,
+          "tl": "komiks",
+          "vi": "truyện tranh"
+        },
+        {
+          "id": 5012,
+          "tl": "diyaryo",
+          "vi": "báo"
+        },
+        {
+          "id": 5013,
+          "tl": "magasin",
+          "vi": "tạp chí"
+        },
+        {
+          "id": 5014,
+          "tl": "tula",
+          "vi": "thơ"
+        },
+        {
+          "id": 5015,
+          "tl": "awit",
+          "vi": "bài hát"
+        },
+        {
+          "id": 5016,
+          "tl": "musika",
+          "vi": "âm nhạc"
+        },
+        {
+          "id": 5017,
+          "tl": "gitara",
+          "vi": "đàn guitar"
+        },
+        {
+          "id": 5018,
+          "tl": "piyano",
+          "vi": "đàn piano"
+        },
+        {
+          "id": 5019,
+          "tl": "biyolin",
+          "vi": "đàn violin"
+        },
+        {
+          "id": 5020,
+          "tl": "tambol",
+          "vi": "trống"
+        },
+        {
+          "id": 5021,
+          "tl": "banda",
+          "vi": "ban nhạc"
+        },
+        {
+          "id": 5022,
+          "tl": "konsiyerto",
+          "vi": "buổi hòa nhạc"
+        },
+        {
+          "id": 5023,
+          "tl": "karaoke",
+          "vi": "karaoke"
+        },
+        {
+          "id": 5024,
+          "tl": "sayaw",
+          "vi": "điệu múa"
+        },
+        {
+          "id": 5025,
+          "tl": "pagsasayaw",
+          "vi": "việc nhảy múa"
+        },
+        {
+          "id": 5026,
+          "tl": "pelikula",
+          "vi": "phim"
+        },
+        {
+          "id": 5027,
+          "tl": "sine",
+          "vi": "rạp chiếu phim"
+        },
+        {
+          "id": 5028,
+          "tl": "teleserye",
+          "vi": "phim truyền hình"
+        },
+        {
+          "id": 5029,
+          "tl": "dula",
+          "vi": "kịch"
+        },
+        {
+          "id": 5030,
+          "tl": "teatro",
+          "vi": "nhà hát"
+        },
+        {
+          "id": 5031,
+          "tl": "laro",
+          "vi": "trò chơi"
+        },
+        {
+          "id": 5032,
+          "tl": "laruan",
+          "vi": "đồ chơi"
+        },
+        {
+          "id": 5033,
+          "tl": "chess",
+          "vi": "cờ vua"
+        },
+        {
+          "id": 5034,
+          "tl": "basketbol",
+          "vi": "bóng rổ"
+        },
+        {
+          "id": 5035,
+          "tl": "boksing",
+          "vi": "quyền anh"
+        },
+        {
+          "id": 5036,
+          "tl": "volleyball",
+          "vi": "bóng chuyền"
+        },
+        {
+          "id": 5037,
+          "tl": "badminton",
+          "vi": "cầu lông"
+        },
+        {
+          "id": 5038,
+          "tl": "tennis",
+          "vi": "quần vợt"
+        },
+        {
+          "id": 5039,
+          "tl": "sipa",
+          "vi": "trò đá cầu"
+        },
+        {
+          "id": 5040,
+          "tl": "patintero",
+          "vi": "trò chơi dân gian"
+        },
+        {
+          "id": 5041,
+          "tl": "luksong baka",
+          "vi": "trò nhảy qua bò"
+        },
+        {
+          "id": 5042,
+          "tl": "tumbang preso",
+          "vi": "trò đập lon"
+        },
+        {
+          "id": 5043,
+          "tl": "pagsasanay",
+          "vi": "tập luyện"
+        },
+        {
+          "id": 5044,
+          "tl": "ehersisyo",
+          "vi": "thể dục"
+        },
+        {
+          "id": 5045,
+          "tl": "paglalakad",
+          "vi": "đi bộ"
+        },
+        {
+          "id": 5046,
+          "tl": "pagtakbo",
+          "vi": "chạy"
+        },
+        {
+          "id": 5047,
+          "tl": "paglangoy",
+          "vi": "bơi"
+        },
+        {
+          "id": 5048,
+          "tl": "pagbibisikleta",
+          "vi": "đạp xe"
+        },
+        {
+          "id": 5049,
+          "tl": "pamamangka",
+          "vi": "chèo thuyền"
+        },
+        {
+          "id": 5050,
+          "tl": "pamimitas ng bulaklak",
+          "vi": "hái hoa"
+        },
+        {
+          "id": 5051,
+          "tl": "pagtatanim",
+          "vi": "trồng cây"
+        },
+        {
+          "id": 5052,
+          "tl": "paghahalaman",
+          "vi": "làm vườn"
+        },
+        {
+          "id": 5053,
+          "tl": "bulaklak",
+          "vi": "hoa"
+        },
+        {
+          "id": 5054,
+          "tl": "halaman",
+          "vi": "cây"
+        },
+        {
+          "id": 5055,
+          "tl": "pagluluto",
+          "vi": "nấu ăn"
+        },
+        {
+          "id": 5056,
+          "tl": "paggawa ng kakanin",
+          "vi": "làm bánh gạo"
+        },
+        {
+          "id": 5057,
+          "tl": "panaderya",
+          "vi": "tiệm bánh"
+        },
+        {
+          "id": 5058,
+          "tl": "kape",
+          "vi": "cà phê"
+        },
+        {
+          "id": 5059,
+          "tl": "tsaa",
+          "vi": "trà"
+        },
+        {
+          "id": 5060,
+          "tl": "paglalakbay",
+          "vi": "du lịch"
+        },
+        {
+          "id": 5061,
+          "tl": "bakasyon",
+          "vi": "kỳ nghỉ"
+        },
+        {
+          "id": 5062,
+          "tl": "pasyal",
+          "vi": "dạo chơi"
+        },
+        {
+          "id": 5063,
+          "tl": "piknik",
+          "vi": "dã ngoại"
+        },
+        {
+          "id": 5064,
+          "tl": "bundok",
+          "vi": "núi"
+        },
+        {
+          "id": 5065,
+          "tl": "dagat",
+          "vi": "biển"
+        },
+        {
+          "id": 5066,
+          "tl": "lugar",
+          "vi": "nơi chốn"
+        },
+        {
+          "id": 5067,
+          "tl": "larawan",
+          "vi": "ảnh chụp"
+        },
+        {
+          "id": 5068,
+          "tl": "pagkuha ng larawan",
+          "vi": "chụp ảnh"
+        },
+        {
+          "id": 5069,
+          "tl": "kamera",
+          "vi": "máy ảnh"
+        },
+        {
+          "id": 5070,
+          "tl": "pagpipinta",
+          "vi": "vẽ tranh"
+        },
+        {
+          "id": 5071,
+          "tl": "pintura",
+          "vi": "sơn, màu vẽ"
+        },
+        {
+          "id": 5072,
+          "tl": "pagguhit",
+          "vi": "vẽ"
+        },
+        {
+          "id": 5073,
+          "tl": "guhit",
+          "vi": "nét vẽ"
+        },
+        {
+          "id": 5074,
+          "tl": "kulay",
+          "vi": "màu"
+        },
+        {
+          "id": 5075,
+          "tl": "paggupit",
+          "vi": "cắt dán"
+        },
+        {
+          "id": 5076,
+          "tl": "pagbuburda",
+          "vi": "thêu"
+        },
+        {
+          "id": 5077,
+          "tl": "pagniniting",
+          "vi": "đan len"
+        },
+        {
+          "id": 5078,
+          "tl": "libangan sa bahay",
+          "vi": "giải trí tại nhà"
+        },
+        {
+          "id": 5079,
+          "tl": "video game",
+          "vi": "trò chơi điện tử"
+        },
+        {
+          "id": 5080,
+          "tl": "online game",
+          "vi": "trò chơi trực tuyến"
+        },
+        {
+          "id": 5081,
+          "tl": "social media",
+          "vi": "mạng xã hội"
+        },
+        {
+          "id": 5082,
+          "tl": "panonood ng TV",
+          "vi": "xem tivi"
+        },
+        {
+          "id": 5083,
+          "tl": "telebisyon",
+          "vi": "tivi"
+        },
+        {
+          "id": 5084,
+          "tl": "radyo",
+          "vi": "radio"
+        },
+        {
+          "id": 5085,
+          "tl": "pagpapatugtog",
+          "vi": "bật nhạc"
+        },
+        {
+          "id": 5086,
+          "tl": "pista",
+          "vi": "lễ hội"
+        },
+        {
+          "id": 5087,
+          "tl": "selebrasyon",
+          "vi": "lễ kỷ niệm"
+        },
+        {
+          "id": 5088,
+          "tl": "regalo",
+          "vi": "quà"
+        },
+        {
+          "id": 5089,
+          "tl": "kaarawan",
+          "vi": "sinh nhật"
+        },
+        {
+          "id": 5090,
+          "tl": "piknik sa parke",
+          "vi": "dã ngoại ở công viên"
+        },
+        {
+          "id": 5091,
+          "tl": "parke",
+          "vi": "công viên"
+        },
+        {
+          "id": 5092,
+          "tl": "pagsusubok",
+          "vi": "sự thử thách"
+        },
+        {
+          "id": 5093,
+          "tl": "hamon",
+          "vi": "thử thách"
+        },
+        {
+          "id": 5094,
+          "tl": "bagong karanasan",
+          "vi": "trải nghiệm mới"
+        },
+        {
+          "id": 5095,
+          "tl": "kasanayan",
+          "vi": "kỹ năng"
+        },
+        {
+          "id": 5096,
+          "tl": "talento",
+          "vi": "tài năng"
+        },
+        {
+          "id": 5097,
+          "tl": "pagkamalikhain",
+          "vi": "sự sáng tạo"
+        },
+        {
+          "id": 5098,
+          "tl": "imahinasyon",
+          "vi": "trí tưởng tượng"
+        },
+        {
+          "id": 5099,
+          "tl": "kasiyahan",
+          "vi": "niềm vui"
+        },
+        {
+          "id": 5100,
+          "tl": "pagpapahinga",
+          "vi": "sự nghỉ ngơi"
+        }
+      ]
     },
     {
       "id": 6,
@@ -180,7 +2694,8 @@
         "bastos"
       ],
       "dinh_nghia": "Ang ugali at katangian ng isang tao.",
-      "bai_hoc": "Pagkatao của người chủ chính là văn hóa công ty; muốn nhân viên tốt thì chủ phải làm gương."
+      "bai_hoc": "Pagkatao của người chủ chính là văn hóa công ty; muốn nhân viên tốt thì chủ phải làm gương.",
+      "tu_vung": []
     },
     {
       "id": 7,
@@ -202,7 +2717,8 @@
         "di nakasanayan"
       ],
       "dinh_nghia": "Ang bagay na lagi mong ginagawa.",
-      "bai_hoc": "Nakasanayan tốt tạo lợi thế mỗi ngày; thói quen xấu thì âm thầm tạo lỗ."
+      "bai_hoc": "Nakasanayan tốt tạo lợi thế mỗi ngày; thói quen xấu thì âm thầm tạo lỗ.",
+      "tu_vung": []
     },
     {
       "id": 8,
@@ -224,7 +2740,8 @@
         "ulila"
       ],
       "dinh_nghia": "Ang mga magulang, anak at kamag-anak.",
-      "bai_hoc": "Pamilya là đội ngũ đầu tiên, nhưng phải có vai trò và trách nhiệm rõ ràng."
+      "bai_hoc": "Pamilya là đội ngũ đầu tiên, nhưng phải có vai trò và trách nhiệm rõ ràng.",
+      "tu_vung": []
     },
     {
       "id": 9,
@@ -245,7 +2762,8 @@
         "hindi kadugo"
       ],
       "dinh_nghia": "Ang anak ng iyong magulang na kasama mo.",
-      "bai_hoc": "Đối tác như kapatid: tin nhau thật, nhưng vẫn ký hợp đồng rõ ràng."
+      "bai_hoc": "Đối tác như kapatid: tin nhau thật, nhưng vẫn ký hợp đồng rõ ràng.",
+      "tu_vung": []
     },
     {
       "id": 10,
@@ -267,7 +2785,8 @@
         "kapabayaan"
       ],
       "dinh_nghia": "Ang pagrespeto at pagsunod sa ama at ina.",
-      "bai_hoc": "Paggalang với người đi trước là văn hóa doanh nghiệp; hiếu thảo cũng là cách giữ chữ tín."
+      "bai_hoc": "Paggalang với người đi trước là văn hóa doanh nghiệp; hiếu thảo cũng là cách giữ chữ tín.",
+      "tu_vung": []
     },
     {
       "id": 11,
@@ -289,7 +2808,8 @@
         "walang gawain"
       ],
       "dinh_nghia": "Ang trabaho o bagay na ginagawa.",
-      "bai_hoc": "Gawain nào cũng phải có kết quả đo được; không đo thì không quản lý được."
+      "bai_hoc": "Gawain nào cũng phải có kết quả đo được; không đo thì không quản lý được.",
+      "tu_vung": []
     },
     {
       "id": 12,
@@ -309,7 +2829,8 @@
         "malayang trabaho"
       ],
       "dinh_nghia": "Ang lugar kung saan nagtatrabaho ang mga tao.",
-      "bai_hoc": "Opisina tốt là nơi mọi người làm việc tập trung, không phải nơi nhiều bàn giấy."
+      "bai_hoc": "Opisina tốt là nơi mọi người làm việc tập trung, không phải nơi nhiều bàn giấy.",
+      "tu_vung": []
     },
     {
       "id": 13,
@@ -330,7 +2851,8 @@
         "hiwa-hiwalay"
       ],
       "dinh_nghia": "Ang pagtitipon ng mga tao para mag-usap.",
-      "bai_hoc": "Pulong ngắn, có quyết định và có người chịu trách nhiệm; họp không căn cứ thì chỉ tốn thời gian."
+      "bai_hoc": "Pulong ngắn, có quyết định và có người chịu trách nhiệm; họp không căn cứ thì chỉ tốn thời gian.",
+      "tu_vung": []
     },
     {
       "id": 14,
@@ -351,7 +2873,8 @@
         "amo"
       ],
       "dinh_nghia": "Ang taong kasama mo sa trabaho.",
-      "bai_hoc": "Katrabaho giỏi là tài sản; hãy tuyển người giỏi hơn mình."
+      "bai_hoc": "Katrabaho giỏi là tài sản; hãy tuyển người giỏi hơn mình.",
+      "tu_vung": []
     },
     {
       "id": 15,
@@ -372,7 +2895,8 @@
         "paghinto sa pag-aaral"
       ],
       "dinh_nghia": "Ang pagkuha ng kaalaman sa paaralan.",
-      "bai_hoc": "Pag-aaral không dừng sau khi mở công ty: học mỗi ngày một từ, một kỹ năng."
+      "bai_hoc": "Pag-aaral không dừng sau khi mở công ty: học mỗi ngày một từ, một kỹ năng.",
+      "tu_vung": []
     },
     {
       "id": 16,
@@ -393,7 +2917,8 @@
         "pagbagsak"
       ],
       "dinh_nghia": "Ang pagsubok sa kaalaman ng mag-aaral.",
-      "bai_hoc": "Pagsusulit là thước đo để sửa, không phải để sợ; đo rồi cải tiến."
+      "bai_hoc": "Pagsusulit là thước đo để sửa, không phải để sợ; đo rồi cải tiến.",
+      "tu_vung": []
     },
     {
       "id": 17,
@@ -413,7 +2938,8 @@
         "estranghero"
       ],
       "dinh_nghia": "Ang kaibigan mo sa paaralan.",
-      "bai_hoc": "Kaklase cũ là mạng lưới khách hàng và đối tác đầu tiên của bạn."
+      "bai_hoc": "Kaklase cũ là mạng lưới khách hàng và đối tác đầu tiên của bạn.",
+      "tu_vung": []
     },
     {
       "id": 18,
@@ -435,7 +2961,8 @@
         "tinuturuan"
       ],
       "dinh_nghia": "Ang taong nagtuturo sa paaralan.",
-      "bai_hoc": "Guro tốt là người nhân bản người giỏi; dạy lại là cách học sâu nhất."
+      "bai_hoc": "Guro tốt là người nhân bản người giỏi; dạy lại là cách học sâu nhất.",
+      "tu_vung": []
     },
     {
       "id": 19,
@@ -456,7 +2983,8 @@
         "kahinaan"
       ],
       "dinh_nghia": "Ang kakayahang gawin ang isang bagay.",
-      "bai_hoc": "Kasanayan bán được tiền; kỹ năng càng hiếm càng tạo lợi nhuận cao."
+      "bai_hoc": "Kasanayan bán được tiền; kỹ năng càng hiếm càng tạo lợi nhuận cao.",
+      "tu_vung": []
     },
     {
       "id": 20,
@@ -478,7 +3006,8 @@
         "pagkalito"
       ],
       "dinh_nghia": "Ang plano o hangarin sa pag-aaral.",
-      "bai_hoc": "Layunin rõ thì mới biết khi nào dừng, khi nào tăng tốc."
+      "bai_hoc": "Layunin rõ thì mới biết khi nào dừng, khi nào tăng tốc.",
+      "tu_vung": []
     },
     {
       "id": 21,
@@ -499,7 +3028,8 @@
         "walang lasa"
       ],
       "dinh_nghia": "Ang bagay na kinakain ng tao.",
-      "bai_hoc": "Pagkain ngon nhưng phải nhất quán mỗi ngày; khách quay lại vì sự ổn định."
+      "bai_hoc": "Pagkain ngon nhưng phải nhất quán mỗi ngày; khách quay lại vì sự ổn định.",
+      "tu_vung": []
     },
     {
       "id": 22,
@@ -520,7 +3050,8 @@
         "maalat"
       ],
       "dinh_nghia": "Ang lasa na parang asukal.",
-      "bai_hoc": "Vị ngọt (matamis) dễ bán, nhưng khách cần sự cân bằng để không ngán."
+      "bai_hoc": "Vị ngọt (matamis) dễ bán, nhưng khách cần sự cân bằng để không ngán.",
+      "tu_vung": []
     },
     {
       "id": 23,
@@ -540,7 +3071,8 @@
         "masama ang lasa"
       ],
       "dinh_nghia": "Ang pagkain na maganda ang lasa.",
-      "bai_hoc": "Masarap là thứ khách kể lại với người khác — đó là truyền miệng miễn phí."
+      "bai_hoc": "Masarap là thứ khách kể lại với người khác — đó là truyền miệng miễn phí.",
+      "tu_vung": []
     },
     {
       "id": 24,
@@ -560,7 +3092,8 @@
         "hindi uhaw"
       ],
       "dinh_nghia": "Ang pangangailangan ng tubig.",
-      "bai_hoc": "Giải uhaw đúng lúc khách cần nghĩa là bán đúng thứ, đúng lúc."
+      "bai_hoc": "Giải uhaw đúng lúc khách cần nghĩa là bán đúng thứ, đúng lúc.",
+      "tu_vung": []
     },
     {
       "id": 25,
@@ -580,7 +3113,8 @@
         "pagluluto sa bahay"
       ],
       "dinh_nghia": "Ang pagkain sa restawran o karinderya.",
-      "bai_hoc": "Quán ăn ngoài cạnh tranh bằng trải nghiệm, không chỉ bằng món ăn."
+      "bai_hoc": "Quán ăn ngoài cạnh tranh bằng trải nghiệm, không chỉ bằng món ăn.",
+      "tu_vung": []
     },
     {
       "id": 26,
@@ -600,7 +3134,8 @@
         "instant food"
       ],
       "dinh_nghia": "Ang paghahanda ng pagkain sa kusina.",
-      "bai_hoc": "Pagluluto phải chuẩn hóa công thức thì mới mở thêm chi nhánh."
+      "bai_hoc": "Pagluluto phải chuẩn hóa công thức thì mới mở thêm chi nhánh.",
+      "tu_vung": []
     },
     {
       "id": 27,
@@ -620,7 +3155,8 @@
         "pagkain ng walang habas"
       ],
       "dinh_nghia": "Ang pagkain ng kaunti at masustansyang pagkain.",
-      "bai_hoc": "Pagdiyeta là phân khúc khách hàng mới, có nhu cầu rõ ràng và sẵn sàng trả giá."
+      "bai_hoc": "Pagdiyeta là phân khúc khách hàng mới, có nhu cầu rõ ràng và sẵn sàng trả giá.",
+      "tu_vung": []
     },
     {
       "id": 28,
@@ -640,7 +3176,8 @@
         "busog na busog"
       ],
       "dinh_nghia": "Ang pakiramdam na kailangan ng pagkain.",
-      "bai_hoc": "Khách đang gutom thì mua nhanh; đừng để họ chờ."
+      "bai_hoc": "Khách đang gutom thì mua nhanh; đừng để họ chờ.",
+      "tu_vung": []
     },
     {
       "id": 29,
@@ -661,7 +3198,8 @@
         "paghinto"
       ],
       "dinh_nghia": "Ang pagpunta sa ibang lugar.",
-      "bai_hoc": "Paglalakbay dạy bạn thấy thị trường ở nơi khác và cách người ta làm hay hơn."
+      "bai_hoc": "Paglalakbay dạy bạn thấy thị trường ở nơi khác và cách người ta làm hay hơn.",
+      "tu_vung": []
     },
     {
       "id": 30,
@@ -682,7 +3220,8 @@
         "kalapit"
       ],
       "dinh_nghia": "Ang lugar na hindi malapit.",
-      "bai_hoc": "Khách ở malayo vẫn tìm thấy bạn nếu bạn hiện diện online và rõ ràng."
+      "bai_hoc": "Khách ở malayo vẫn tìm thấy bạn nếu bạn hiện diện online và rõ ràng.",
+      "tu_vung": []
     },
     {
       "id": 31,
@@ -704,7 +3243,8 @@
         "walang tao"
       ],
       "dinh_nghia": "Ang lugar na masikip at abala.",
-      "bai_hoc": "Maraming tao là cơ hội, nhưng phải chuẩn bị sức để phục vụ kịp."
+      "bai_hoc": "Maraming tao là cơ hội, nhưng phải chuẩn bị sức để phục vụ kịp.",
+      "tu_vung": []
     },
     {
       "id": 32,
@@ -726,7 +3266,8 @@
         "masagwa"
       ],
       "dinh_nghia": "Ang lugar na kaakit-akit sa mata.",
-      "bai_hoc": "Magandang tanawin là tài sản; đừng phá nó để kiếm lời ngắn hạn."
+      "bai_hoc": "Magandang tanawin là tài sản; đừng phá nó để kiếm lời ngắn hạn.",
+      "tu_vung": []
     },
     {
       "id": 33,
@@ -746,7 +3287,8 @@
         "kaunti ang bisita"
       ],
       "dinh_nghia": "Ang panahon na maraming turista.",
-      "bai_hoc": "Kasagsagan là lúc bán giá tốt nhất, nhưng phải chuẩn bị từ trước cả tháng."
+      "bai_hoc": "Kasagsagan là lúc bán giá tốt nhất, nhưng phải chuẩn bị từ trước cả tháng.",
+      "tu_vung": []
     },
     {
       "id": 34,
@@ -766,7 +3308,8 @@
         "pagkatigil"
       ],
       "dinh_nghia": "Ang paglisan sa isang lugar.",
-      "bai_hoc": "Pag-alis khỏi vùng an toàn là bước đầu của người làm chủ."
+      "bai_hoc": "Pag-alis khỏi vùng an toàn là bước đầu của người làm chủ.",
+      "tu_vung": []
     },
     {
       "id": 35,
@@ -786,7 +3329,8 @@
         "wasto ang direksyon"
       ],
       "dinh_nghia": "Ang hindi malaman ang tamang daan.",
-      "bai_hoc": "Maligaw là bài học; hãy ghi lại bản đồ để không lặp lỗi cũ."
+      "bai_hoc": "Maligaw là bài học; hãy ghi lại bản đồ để không lặp lỗi cũ.",
+      "tu_vung": []
     },
     {
       "id": 36,
@@ -808,7 +3352,8 @@
         "nakasanayan"
       ],
       "dinh_nghia": "Ang bagay na hindi pa nakikita o nagawa.",
-      "bai_hoc": "Bago tạo sự chú ý, nhưng đổi mới phải giữ giá trị cốt lõi."
+      "bai_hoc": "Bago tạo sự chú ý, nhưng đổi mới phải giữ giá trị cốt lõi.",
+      "tu_vung": []
     },
     {
       "id": 37,
@@ -829,7 +3374,8 @@
         "malamigan"
       ],
       "dinh_nghia": "Ang panahon na mataas ang temperatura.",
-      "bai_hoc": "Mainit là mùa của nước mát; đọc thời tiết để bán đúng sản phẩm."
+      "bai_hoc": "Mainit là mùa của nước mát; đọc thời tiết để bán đúng sản phẩm.",
+      "tu_vung": []
     },
     {
       "id": 38,
@@ -850,7 +3396,8 @@
         "tagtuyot"
       ],
       "dinh_nghia": "Ang tubig na bumabagsak mula sa ulap.",
-      "bai_hoc": "Ulan làm thay đổi nhu cầu; mỗi mùa cần một phương án bán hàng."
+      "bai_hoc": "Ulan làm thay đổi nhu cầu; mỗi mùa cần một phương án bán hàng.",
+      "tu_vung": []
     },
     {
       "id": 39,
@@ -871,7 +3418,8 @@
         "payapa"
       ],
       "dinh_nghia": "Ang malakas na hangin at ulan.",
-      "bai_hoc": "Bagyo là khủng hoảng; người chủ phải có quỹ dự phòng trước."
+      "bai_hoc": "Bagyo là khủng hoảng; người chủ phải có quỹ dự phòng trước.",
+      "tu_vung": []
     },
     {
       "id": 40,
@@ -893,7 +3441,8 @@
         "polusyon"
       ],
       "dinh_nghia": "Ang hangin o pagkain na malinis at bago.",
-      "bai_hoc": "Sariwa là cam kết chất lượng; truyền thông xanh phải thật, không chỉ nói."
+      "bai_hoc": "Sariwa là cam kết chất lượng; truyền thông xanh phải thật, không chỉ nói.",
+      "tu_vung": []
     },
     {
       "id": 41,
@@ -914,7 +3463,8 @@
         "hatinggabi"
       ],
       "dinh_nghia": "Ang liwanag sa langit o ang maghapon.",
-      "bai_hoc": "Mỗi araw là cơ hội; quản trị thời gian từng ngày mới tích được tháng."
+      "bai_hoc": "Mỗi araw là cơ hội; quản trị thời gian từng ngày mới tích được tháng.",
+      "tu_vung": []
     },
     {
       "id": 42,
@@ -936,7 +3486,8 @@
         "marupok"
       ],
       "dinh_nghia": "Ang katawang walang sakit.",
-      "bai_hoc": "Malusog là nền tảng; người chủ bệnh thì công ty cũng chậm."
+      "bai_hoc": "Malusog là nền tảng; người chủ bệnh thì công ty cũng chậm.",
+      "tu_vung": []
     },
     {
       "id": 43,
@@ -957,7 +3508,8 @@
         "magaling na"
       ],
       "dinh_nghia": "Ang taong may sakit o masama ang pakiramdam.",
-      "bai_hoc": "Maysakit nhắc bạn cần hệ thống vận hành không phụ thuộc một người."
+      "bai_hoc": "Maysakit nhắc bạn cần hệ thống vận hành không phụ thuộc một người.",
+      "tu_vung": []
     },
     {
       "id": 44,
@@ -977,7 +3529,8 @@
         "pagpapabaya"
       ],
       "dinh_nghia": "Ang pag-eehersisyo para lumakas.",
-      "bai_hoc": "Pagsasanay tạo thói quen; nhân viên phải được đào tạo liên tục."
+      "bai_hoc": "Pagsasanay tạo thói quen; nhân viên phải được đào tạo liên tục.",
+      "tu_vung": []
     },
     {
       "id": 45,
@@ -998,7 +3551,8 @@
         "gising"
       ],
       "dinh_nghia": "Ang tahimik at maayos na pagtulog.",
-      "bai_hoc": "Mahimbing na tulog giúp quyết định sáng suốt; đừng để áp lực lấy mất giấc ngủ."
+      "bai_hoc": "Mahimbing na tulog giúp quyết định sáng suốt; đừng để áp lực lấy mất giấc ngủ.",
+      "tu_vung": []
     },
     {
       "id": 46,
@@ -1019,7 +3573,8 @@
         "walang galaw"
       ],
       "dinh_nghia": "Ang laro o isports na may panalo at talo.",
-      "bai_hoc": "Palakasan dạy tinh thần đồng đội và cách đón nhận thắng thua."
+      "bai_hoc": "Palakasan dạy tinh thần đồng đội và cách đón nhận thắng thua.",
+      "tu_vung": []
     },
     {
       "id": 47,
@@ -1040,7 +3595,8 @@
         "kabiguan"
       ],
       "dinh_nghia": "Ang taong nakakuha ng unang puwesto.",
-      "bai_hoc": "Panalo không bền nếu không có quy trình lặp lại được."
+      "bai_hoc": "Panalo không bền nếu không có quy trình lặp lại được.",
+      "tu_vung": []
     },
     {
       "id": 48,
@@ -1062,7 +3618,8 @@
         "kapanatagan"
       ],
       "dinh_nghia": "Ang pakiramdam na pagod at nabibigatan.",
-      "bai_hoc": "Stress là tín hiệu; hãy xử lý nguyên nhân thay vì chỉ triệu chứng."
+      "bai_hoc": "Stress là tín hiệu; hãy xử lý nguyên nhân thay vì chỉ triệu chứng.",
+      "tu_vung": []
     },
     {
       "id": 49,
@@ -1082,7 +3639,8 @@
         "masama sa katawan"
       ],
       "dinh_nghia": "Ang pagkaing mabuti sa katawan.",
-      "bai_hoc": "Masustansya cho đội ngũ là đầu tư dài hạn, không phải chi phí."
+      "bai_hoc": "Masustansya cho đội ngũ là đầu tư dài hạn, không phải chi phí.",
+      "tu_vung": []
     },
     {
       "id": 50,
@@ -1103,7 +3661,8 @@
         "kahirapan"
       ],
       "dinh_nghia": "Ang bagay na ginagamit sa pagbili.",
-      "bai_hoc": "Pera là công cụ, không phải mục tiêu; dòng tiền quan trọng hơn số dư."
+      "bai_hoc": "Pera là công cụ, không phải mục tiêu; dòng tiền quan trọng hơn số dư.",
+      "tu_vung": []
     },
     {
       "id": 51,
@@ -1123,7 +3682,8 @@
         "mababa ang presyo"
       ],
       "dinh_nghia": "Ang bagay na mataas ang presyo.",
-      "bai_hoc": "Mahal chỉ là vấn đề nếu khách không thấy giá trị; làm rõ giá trị trước."
+      "bai_hoc": "Mahal chỉ là vấn đề nếu khách không thấy giá trị; làm rõ giá trị trước.",
+      "tu_vung": []
     },
     {
       "id": 52,
@@ -1144,7 +3704,8 @@
         "tuminda"
       ],
       "dinh_nghia": "Ang pagkuha ng bagay kapalit ng pera.",
-      "bai_hoc": "Bumili vì giá trị, đừng mua chỉ vì rẻ."
+      "bai_hoc": "Bumili vì giá trị, đừng mua chỉ vì rẻ.",
+      "tu_vung": []
     },
     {
       "id": 53,
@@ -1164,7 +3725,8 @@
         "maglustay"
       ],
       "dinh_nghia": "Ang pagtatabi ng pera para sa hinaharap.",
-      "bai_hoc": "Mag-ipon trước khi chi; quỹ dự phòng là bảo hiểm của người chủ."
+      "bai_hoc": "Mag-ipon trước khi chi; quỹ dự phòng là bảo hiểm của người chủ.",
+      "tu_vung": []
     },
     {
       "id": 54,
@@ -1186,7 +3748,8 @@
         "dukha"
       ],
       "dinh_nghia": "Ang taong maraming pera.",
-      "bai_hoc": "Mayaman không phải số tiền mà là tự do chọn cách sống và cách làm việc."
+      "bai_hoc": "Mayaman không phải số tiền mà là tự do chọn cách sống và cách làm việc.",
+      "tu_vung": []
     },
     {
       "id": 55,
@@ -1206,7 +3769,8 @@
         "nakabayad na"
       ],
       "dinh_nghia": "Ang taong may hinulugang pera sa iba.",
-      "bai_hoc": "May utang phải có kế hoạch trả; nợ tốt tạo tài sản, nợ xấu ăn lãi."
+      "bai_hoc": "May utang phải có kế hoạch trả; nợ tốt tạo tài sản, nợ xấu ăn lãi.",
+      "tu_vung": []
     },
     {
       "id": 56,
@@ -1226,7 +3790,8 @@
         "paghinto sa pagbili"
       ],
       "dinh_nghia": "Ang pagbili ng mga bagay sa tindahan.",
-      "bai_hoc": "Pamimili thông minh là so sánh giá trị, không chỉ so giá."
+      "bai_hoc": "Pamimili thông minh là so sánh giá trị, không chỉ so giá.",
+      "tu_vung": []
     },
     {
       "id": 57,
@@ -1247,7 +3812,8 @@
         "totoong buhay"
       ],
       "dinh_nghia": "Ang kuwentong pinapanood sa sine.",
-      "bai_hoc": "Pelikula kể chuyện; thương hiệu cũng phải kể chuyện để khách nhớ."
+      "bai_hoc": "Pelikula kể chuyện; thương hiệu cũng phải kể chuyện để khách nhớ.",
+      "tu_vung": []
     },
     {
       "id": 58,
@@ -1268,7 +3834,8 @@
         "ingay"
       ],
       "dinh_nghia": "Ang tunog at awit na pinakikinggan.",
-      "bai_hoc": "Musika tạo cảm xúc; không gian bán hàng cũng cần nhịp và âm thanh phù hợp."
+      "bai_hoc": "Musika tạo cảm xúc; không gian bán hàng cũng cần nhịp và âm thanh phù hợp.",
+      "tu_vung": []
     },
     {
       "id": 59,
@@ -1288,7 +3855,8 @@
         "katamaran"
       ],
       "dinh_nghia": "Ang pagtingin sa mga salita sa aklat.",
-      "bai_hoc": "Pagbabasa là cách học rẻ nhất; mỗi cuốn sách là một cố vấn."
+      "bai_hoc": "Pagbabasa là cách học rẻ nhất; mỗi cuốn sách là một cố vấn.",
+      "tu_vung": []
     },
     {
       "id": 60,
@@ -1308,7 +3876,8 @@
         "maging seryoso"
       ],
       "dinh_nghia": "Ang paggawa ng bagay na masaya.",
-      "bai_hoc": "Maglaro để sáng tạo, nhưng công việc phải có giờ giấc."
+      "bai_hoc": "Maglaro để sáng tạo, nhưng công việc phải có giờ giấc.",
+      "tu_vung": []
     },
     {
       "id": 61,
@@ -1328,7 +3897,8 @@
         "Lunes"
       ],
       "dinh_nghia": "Ang Sabado at Linggo.",
-      "bai_hoc": "Katapusan ng linggo là lúc rà soát sổ sách và nghỉ ngơi để tuần sau mạnh hơn."
+      "bai_hoc": "Katapusan ng linggo là lúc rà soát sổ sách và nghỉ ngơi để tuần sau mạnh hơn.",
+      "tu_vung": []
     },
     {
       "id": 62,
@@ -1349,7 +3919,8 @@
         "nalulungkot"
       ],
       "dinh_nghia": "Ang pakiramdam na maligaya.",
-      "bai_hoc": "Masaya với khách hàng là lợi thế cạnh tranh khó sao chép."
+      "bai_hoc": "Masaya với khách hàng là lợi thế cạnh tranh khó sao chép.",
+      "tu_vung": []
     },
     {
       "id": 63,
@@ -1369,7 +3940,8 @@
         "paglalayo"
       ],
       "dinh_nghia": "Ang pagsasama-sama ng mga kaibigan.",
-      "bai_hoc": "Pagtitipon tạo cộng đồng; cộng đồng tạo khách trung thành."
+      "bai_hoc": "Pagtitipon tạo cộng đồng; cộng đồng tạo khách trung thành.",
+      "tu_vung": []
     },
     {
       "id": 64,
@@ -1389,7 +3961,8 @@
         "gawain sa labas"
       ],
       "dinh_nghia": "Ang gawain sa loob ng bahay para magsaya.",
-      "bai_hoc": "Libangan sa bahay đang là xu hướng; hãy để ý và đáp ứng."
+      "bai_hoc": "Libangan sa bahay đang là xu hướng; hãy để ý và đáp ứng.",
+      "tu_vung": []
     },
     {
       "id": 65,
@@ -1409,7 +3982,8 @@
         "pagkabagot"
       ],
       "dinh_nghia": "Ang malakas na interes sa isang bagay.",
-      "bai_hoc": "Pagkahilig phải có kỷ luật đi kèm mới thành nghề."
+      "bai_hoc": "Pagkahilig phải có kỷ luật đi kèm mới thành nghề.",
+      "tu_vung": []
     },
     {
       "id": 66,
@@ -1430,7 +4004,8 @@
         "pagkabalisa"
       ],
       "dinh_nghia": "Ang pagtigil sa trabaho upang magrelaks.",
-      "bai_hoc": "Pagpapahinga đúng lúc giúp làm việc hiệu quả hơn."
+      "bai_hoc": "Pagpapahinga đúng lúc giúp làm việc hiệu quả hơn.",
+      "tu_vung": []
     },
     {
       "id": 67,
@@ -1451,7 +4026,8 @@
         "liham"
       ],
       "dinh_nghia": "Ang aparatong ginagamit sa pagtawag.",
-      "bai_hoc": "Telepono là cửa hàng trong túi khách; hãy làm cho nó dễ dùng."
+      "bai_hoc": "Telepono là cửa hàng trong túi khách; hãy làm cho nó dễ dùng.",
+      "tu_vung": []
     },
     {
       "id": 68,
@@ -1471,7 +4047,8 @@
         "harap-harapan"
       ],
       "dinh_nghia": "Ang website kung saan nagkikita ang mga tao online.",
-      "bai_hoc": "Social media là nơi nghe khách, không chỉ là nơi rao hàng."
+      "bai_hoc": "Social media là nơi nghe khách, không chỉ là nơi rao hàng.",
+      "tu_vung": []
     },
     {
       "id": 69,
@@ -1492,7 +4069,8 @@
         "mahina ang signal"
       ],
       "dinh_nghia": "Ang bagay na hindi mabagal.",
-      "bai_hoc": "Mabilis phản hồi tạo niềm tin; chậm một ngày có thể mất khách."
+      "bai_hoc": "Mabilis phản hồi tạo niềm tin; chậm một ngày có thể mất khách.",
+      "tu_vung": []
     },
     {
       "id": 70,
@@ -1512,7 +4090,8 @@
         "kumplikado"
       ],
       "dinh_nghia": "Ang bagay na madaling gamitin.",
-      "bai_hoc": "Maginhawa cho khách là lợi thế; hãy đơn giản hóa thanh toán và đặt hàng."
+      "bai_hoc": "Maginhawa cho khách là lợi thế; hãy đơn giản hóa thanh toán và đặt hàng.",
+      "tu_vung": []
     },
     {
       "id": 71,
@@ -1533,7 +4112,8 @@
         "paglabas ng impormasyon"
       ],
       "dinh_nghia": "Ang kaligtasan ng datos at tao.",
-      "bai_hoc": "Seguridad là niềm tin; mất dữ liệu là mất khách."
+      "bai_hoc": "Seguridad là niềm tin; mất dữ liệu là mất khách.",
+      "tu_vung": []
     },
     {
       "id": 72,
@@ -1554,7 +4134,8 @@
         "tunay"
       ],
       "dinh_nghia": "Ang bagay na nasa computer lamang.",
-      "bai_hoc": "Virtual tiết kiệm chi phí, nhưng đừng quên gặp trực tiếp khi cần."
+      "bai_hoc": "Virtual tiết kiệm chi phí, nhưng đừng quên gặp trực tiếp khi cần.",
+      "tu_vung": []
     },
     {
       "id": 73,
@@ -1575,7 +4156,8 @@
         "putol"
       ],
       "dinh_nghia": "Ang konektado sa internet.",
-      "bai_hoc": "Online mở rộng thị trường vượt khỏi địa lý."
+      "bai_hoc": "Online mở rộng thị trường vượt khỏi địa lý.",
+      "tu_vung": []
     },
     {
       "id": 74,
@@ -1595,7 +4177,8 @@
         "kasinungalingan"
       ],
       "dinh_nghia": "Ang impormasyon tungkol sa mga pangyayari.",
-      "bai_hoc": "Balita là tín hiệu thị trường; đọc tin để biết khách cần gì."
+      "bai_hoc": "Balita là tín hiệu thị trường; đọc tin để biết khách cần gì.",
+      "tu_vung": []
     },
     {
       "id": 75,
@@ -1615,7 +4198,8 @@
         "walang abala"
       ],
       "dinh_nghia": "Ang maraming sasakyan sa daan.",
-      "bai_hoc": "Trapiko là rào cản; chọn vị trí kinh doanh gần khách."
+      "bai_hoc": "Trapiko là rào cản; chọn vị trí kinh doanh gần khách.",
+      "tu_vung": []
     },
     {
       "id": 76,
@@ -1636,7 +4220,8 @@
         "dayuhang pook"
       ],
       "dinh_nghia": "Ang lugar kung saan nakatira ang mga kapitbahay.",
-      "bai_hoc": "Kapitbahayan là khách đầu tiên; làm tốt quanh mình trước khi ra xa."
+      "bai_hoc": "Kapitbahayan là khách đầu tiên; làm tốt quanh mình trước khi ra xa.",
+      "tu_vung": []
     },
     {
       "id": 77,
@@ -1657,7 +4242,8 @@
         "walang okasyon"
       ],
       "dinh_nghia": "Ang bagay na nangyari o okasyon.",
-      "bai_hoc": "Pangyayari tạo cơ hội bán hàng theo mùa và theo dịp."
+      "bai_hoc": "Pangyayari tạo cơ hội bán hàng theo mùa và theo dịp.",
+      "tu_vung": []
     },
     {
       "id": 78,
@@ -1678,7 +4264,8 @@
         "sale"
       ],
       "dinh_nghia": "Ang halaga ng isang bagay.",
-      "bai_hoc": "Presyo phải dựa trên giá trị cảm nhận, không chỉ chi phí."
+      "bai_hoc": "Presyo phải dựa trên giá trị cảm nhận, không chỉ chi phí.",
+      "tu_vung": []
     },
     {
       "id": 79,
@@ -1699,7 +4286,8 @@
         "magulo"
       ],
       "dinh_nghia": "Ang maayos at malinis na kalagayan.",
-      "bai_hoc": "Kaayusan giúp vận hành ổn định và giảm sai sót."
+      "bai_hoc": "Kaayusan giúp vận hành ổn định và giảm sai sót.",
+      "tu_vung": []
     },
     {
       "id": 80,
@@ -1720,7 +4308,8 @@
         "pighati"
       ],
       "dinh_nghia": "Ang pakiramdam na masaya.",
-      "bai_hoc": "Kaligayahan của khách hàng là mục tiêu cuối cùng, không chỉ là doanh số."
+      "bai_hoc": "Kaligayahan của khách hàng là mục tiêu cuối cùng, không chỉ là doanh số.",
+      "tu_vung": []
     },
     {
       "id": 81,
@@ -1741,7 +4330,8 @@
         "natutuwa"
       ],
       "dinh_nghia": "Ang pakiramdam na gusto mong umiyak.",
-      "bai_hoc": "Malungkot là bài học; đừng để cảm xúc quyết định việc lớn."
+      "bai_hoc": "Malungkot là bài học; đừng để cảm xúc quyết định việc lớn.",
+      "tu_vung": []
     },
     {
       "id": 82,
@@ -1763,7 +4353,8 @@
         "payapa"
       ],
       "dinh_nghia": "Ang pakiramdam na mainit ang ulo.",
-      "bai_hoc": "Galit làm mất khách; hãy trả lời chậm một nhịp rồi mới nói."
+      "bai_hoc": "Galit làm mất khách; hãy trả lời chậm một nhịp rồi mới nói.",
+      "tu_vung": []
     },
     {
       "id": 83,
@@ -1784,7 +4375,8 @@
         "pag-asa"
       ],
       "dinh_nghia": "Ang pakiramdam na takot sa mangyayari.",
-      "bai_hoc": "Pag-aalala hợp lý thì lập kế hoạch; quá mức thì hành động ngay."
+      "bai_hoc": "Pag-aalala hợp lý thì lập kế hoạch; quá mức thì hành động ngay.",
+      "tu_vung": []
     },
     {
       "id": 84,
@@ -1806,7 +4398,8 @@
         "pagkayamot"
       ],
       "dinh_nghia": "Ang malakas na pagtingin sa isang tao.",
-      "bai_hoc": "Pagmamahal với sản phẩm giúp khách cảm nhận được sự tử tế."
+      "bai_hoc": "Pagmamahal với sản phẩm giúp khách cảm nhận được sự tử tế.",
+      "tu_vung": []
     },
     {
       "id": 85,
@@ -1827,7 +4420,8 @@
         "kawalan ng tiwala"
       ],
       "dinh_nghia": "Ang paniniwala na tapat ang iba.",
-      "bai_hoc": "Tiwala khó xây, dễ mất; hãy giữ lời hứa nhỏ mỗi ngày."
+      "bai_hoc": "Tiwala khó xây, dễ mất; hãy giữ lời hứa nhỏ mỗi ngày.",
+      "tu_vung": []
     },
     {
       "id": 86,
@@ -1849,7 +4443,8 @@
         "doble-kara"
       ],
       "dinh_nghia": "Ang tunay at tapat na salita o gawa.",
-      "bai_hoc": "Taos-puso trong phục vụ là chiến lược dài hạn, không phải chiêu tạm thời."
+      "bai_hoc": "Taos-puso trong phục vụ là chiến lược dài hạn, không phải chiêu tạm thời.",
+      "tu_vung": []
     },
     {
       "id": 87,
@@ -1871,7 +4466,8 @@
         "pananahimik"
       ],
       "dinh_nghia": "Ang pagbibigay sa iba ng pagkain o impormasyon.",
-      "bai_hoc": "Pagbabahagi kiến thức tạo uy tín và kéo khách đến với bạn."
+      "bai_hoc": "Pagbabahagi kiến thức tạo uy tín và kéo khách đến với bạn.",
+      "tu_vung": []
     },
     {
       "id": 88,
@@ -1892,7 +4488,8 @@
         "pagkawala ng pag-asa"
       ],
       "dinh_nghia": "Ang gusto mong marating sa buhay.",
-      "bai_hoc": "Pangarap cần con số và thời hạn mới thành mục tiêu."
+      "bai_hoc": "Pangarap cần con số và thời hạn mới thành mục tiêu.",
+      "tu_vung": []
     },
     {
       "id": 89,
@@ -1912,7 +4509,8 @@
         "kaguluhan"
       ],
       "dinh_nghia": "Ang hakbang na gagawin para sa layunin.",
-      "bai_hoc": "Plano phải viết ra giấy; không viết thì chỉ là mong muốn."
+      "bai_hoc": "Plano phải viết ra giấy; không viết thì chỉ là mong muốn.",
+      "tu_vung": []
     },
     {
       "id": 90,
@@ -1932,7 +4530,8 @@
         "pagsuko"
       ],
       "dinh_nghia": "Ang paggawa ng mabuti para sa layunin.",
-      "bai_hoc": "Pagsisikap đều đặn thắng tài năng bốc đồng."
+      "bai_hoc": "Pagsisikap đều đặn thắng tài năng bốc đồng.",
+      "tu_vung": []
     },
     {
       "id": 91,
@@ -1953,7 +4552,8 @@
         "pagkatalo"
       ],
       "dinh_nghia": "Ang pagtatapos ng layunin nang panalo.",
-      "bai_hoc": "Tagumpay đến từ thói quen mỗi ngày, không phải một đêm."
+      "bai_hoc": "Tagumpay đến từ thói quen mỗi ngày, không phải một đêm.",
+      "tu_vung": []
     },
     {
       "id": 92,
@@ -1974,7 +4574,8 @@
         "simple"
       ],
       "dinh_nghia": "Ang bagay na hindi madali.",
-      "bai_hoc": "Mahirap là bình thường; vượt khó tạo lợi thế khó bắt chước."
+      "bai_hoc": "Mahirap là bình thường; vượt khó tạo lợi thế khó bắt chước.",
+      "tu_vung": []
     },
     {
       "id": 93,
@@ -1994,7 +4595,8 @@
         "walang pagbabago"
       ],
       "dinh_nghia": "Ang pagba-bago ng bagay o kalagayan.",
-      "bai_hoc": "Pagbabago là điều chắc chắn duy nhất; thích nghi nhanh hơn đối thủ."
+      "bai_hoc": "Pagbabago là điều chắc chắn duy nhất; thích nghi nhanh hơn đối thủ.",
+      "tu_vung": []
     },
     {
       "id": 94,
@@ -2014,7 +4616,8 @@
         "pagpapabaya"
       ],
       "dinh_nghia": "Ang pagkakaroon ng bagong kaalaman.",
-      "bai_hoc": "Pagkatuto mỗi ngày giữ doanh nghiệp trẻ và không lạc hậu."
+      "bai_hoc": "Pagkatuto mỗi ngày giữ doanh nghiệp trẻ và không lạc hậu.",
+      "tu_vung": []
     },
     {
       "id": 95,
@@ -2035,7 +4638,123 @@
         "kasaysayan"
       ],
       "dinh_nghia": "Ang panahong darating pa.",
-      "bai_hoc": "Hinaharap được xây từ hôm nay, từng quyết định nhỏ."
+      "bai_hoc": "Hinaharap được xây từ hôm nay, từng quyết định nhỏ.",
+      "tu_vung": []
+    },
+    {
+      "id": 96,
+      "nhom": 13,
+      "khoa": "13.1",
+      "vi": "Thời trang & quần áo",
+      "tl": "damit",
+      "dn": "kasuotan, pananamit, bistida",
+      "tn": "hubad, luma, sira",
+      "da": "—",
+      "dong_nghia_tl": [
+        "kasuotan",
+        "pananamit",
+        "bistida"
+      ],
+      "trai_nghia_tl": [
+        "hubad",
+        "luma",
+        "sira"
+      ],
+      "dinh_nghia": "Ang mga bagay na isinusuot sa katawan.",
+      "bai_hoc": "Damit là ấn tượng đầu tiên khi gặp khách; ăn mặc gọn gàng thể hiện sự tôn trọng.",
+      "tu_vung": []
+    },
+    {
+      "id": 97,
+      "nhom": 13,
+      "khoa": "13.2",
+      "vi": "Vật nuôi",
+      "tl": "alagang hayop",
+      "dn": "alaga, hayop sa bahay, inaalagaan",
+      "tn": "mabangis, ligaw, walang alaga",
+      "da": "—",
+      "dong_nghia_tl": [
+        "alaga",
+        "hayop sa bahay",
+        "inaalagaan"
+      ],
+      "trai_nghia_tl": [
+        "mabangis",
+        "ligaw",
+        "walang alaga"
+      ],
+      "dinh_nghia": "Ang hayop na inaalagaan sa bahay.",
+      "bai_hoc": "Alagang hayop dạy sự kiên nhẫn và chăm sóc; khách hàng cũng cần được chăm như vậy.",
+      "tu_vung": []
+    },
+    {
+      "id": 98,
+      "nhom": 13,
+      "khoa": "13.3",
+      "vi": "Thiên nhiên",
+      "tl": "kalikasan",
+      "dn": "kapaligiran, likas na yaman, kalikasan",
+      "tn": "artipisyal, gawa ng tao, polusyon",
+      "da": "—",
+      "dong_nghia_tl": [
+        "kapaligiran",
+        "likas na yaman",
+        "kalikasan"
+      ],
+      "trai_nghia_tl": [
+        "artipisyal",
+        "gawa ng tao",
+        "polusyon"
+      ],
+      "dinh_nghia": "Ang paligid na hindi gawa ng tao.",
+      "bai_hoc": "Kalikasan là tài nguyên kinh doanh; bảo vệ môi trường là lợi thế dài hạn.",
+      "tu_vung": []
+    },
+    {
+      "id": 99,
+      "nhom": 13,
+      "khoa": "13.4",
+      "vi": "Lễ hội & truyền thống",
+      "tl": "pista",
+      "dn": "piyesta, kapistahan, selebrasyon",
+      "tn": "karaniwang araw, walang okasyon, ordinaryong araw",
+      "da": "—",
+      "dong_nghia_tl": [
+        "piyesta",
+        "kapistahan",
+        "selebrasyon"
+      ],
+      "trai_nghia_tl": [
+        "karaniwang araw",
+        "walang okasyon",
+        "ordinaryong araw"
+      ],
+      "dinh_nghia": "Ang selebrasyon ng tradisyon at paniniwala.",
+      "bai_hoc": "Pista dạy cách tổ chức sự kiện và giữ truyền thống trong thương hiệu.",
+      "tu_vung": []
+    },
+    {
+      "id": 100,
+      "nhom": 13,
+      "khoa": "13.5",
+      "vi": "Giao tiếp xã hội",
+      "tl": "pakikipagkapwa",
+      "dn": "pakikisama, pakikipag-usap, ugnayan",
+      "tn": "pag-iisa, pag-iwas, hiwalay",
+      "da": "—",
+      "dong_nghia_tl": [
+        "pakikisama",
+        "pakikipag-usap",
+        "ugnayan"
+      ],
+      "trai_nghia_tl": [
+        "pag-iisa",
+        "pag-iwas",
+        "hiwalay"
+      ],
+      "dinh_nghia": "Ang pakikisama at pakikipag-usap sa ibang tao.",
+      "bai_hoc": "Pakikipagkapwa là kỹ năng bán hàng: hiểu người mới bán được hàng.",
+      "tu_vung": []
     }
   ]
 }
