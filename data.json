@@ -7928,7 +7928,508 @@
       ],
       "dinh_nghia": "Ang pagsubok sa kaalaman ng mag-aaral.",
       "bai_hoc": "Pagsusulit là thước đo để sửa, không phải để sợ; đo rồi cải tiến.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 16001,
+          "tl": "pagsusulit",
+          "vi": "bài kiểm tra"
+        },
+        {
+          "id": 16002,
+          "tl": "eksamen",
+          "vi": "kỳ thi"
+        },
+        {
+          "id": 16003,
+          "tl": "pagsusubok",
+          "vi": "sự thử thách"
+        },
+        {
+          "id": 16004,
+          "tl": "pagsubok",
+          "vi": "thử thách"
+        },
+        {
+          "id": 16005,
+          "tl": "quiz",
+          "vi": "bài trắc nghiệm"
+        },
+        {
+          "id": 16006,
+          "tl": "pasulit",
+          "vi": "bài kiểm tra ngắn"
+        },
+        {
+          "id": 16007,
+          "tl": "pagsusulit sa gitna",
+          "vi": "thi giữa kỳ"
+        },
+        {
+          "id": 16008,
+          "tl": "pagsusulit sa katapusan",
+          "vi": "thi cuối kỳ"
+        },
+        {
+          "id": 16009,
+          "tl": "pagsusulit sa bibig",
+          "vi": "thi vấn đáp"
+        },
+        {
+          "id": 16010,
+          "tl": "pagsusulit na nakasulat",
+          "vi": "thi viết"
+        },
+        {
+          "id": 16011,
+          "tl": "tanong",
+          "vi": "câu hỏi"
+        },
+        {
+          "id": 16012,
+          "tl": "sagot",
+          "vi": "câu trả lời"
+        },
+        {
+          "id": 16013,
+          "tl": "sagot na tama",
+          "vi": "đáp án đúng"
+        },
+        {
+          "id": 16014,
+          "tl": "sagot na mali",
+          "vi": "đáp án sai"
+        },
+        {
+          "id": 16015,
+          "tl": "pagpili",
+          "vi": "sự chọn"
+        },
+        {
+          "id": 16016,
+          "tl": "multiple choice",
+          "vi": "trắc nghiệm"
+        },
+        {
+          "id": 16017,
+          "tl": "punan ang patlang",
+          "vi": "điền vào chỗ trống"
+        },
+        {
+          "id": 16018,
+          "tl": "pagtutugma",
+          "vi": "nối cặp"
+        },
+        {
+          "id": 16019,
+          "tl": "pagsulat ng sanaysay",
+          "vi": "viết luận"
+        },
+        {
+          "id": 16020,
+          "tl": "sanaysay",
+          "vi": "bài luận"
+        },
+        {
+          "id": 16021,
+          "tl": "sulatin",
+          "vi": "bài viết"
+        },
+        {
+          "id": 16022,
+          "tl": "komposisyon",
+          "vi": "bài làm văn"
+        },
+        {
+          "id": 16023,
+          "tl": "matematika",
+          "vi": "toán"
+        },
+        {
+          "id": 16024,
+          "tl": "agham",
+          "vi": "khoa học"
+        },
+        {
+          "id": 16025,
+          "tl": "kasaysayan",
+          "vi": "lịch sử"
+        },
+        {
+          "id": 16026,
+          "tl": "heograpiya",
+          "vi": "địa lý"
+        },
+        {
+          "id": 16027,
+          "tl": "wika",
+          "vi": "ngôn ngữ"
+        },
+        {
+          "id": 16028,
+          "tl": "Ingles",
+          "vi": "tiếng Anh"
+        },
+        {
+          "id": 16029,
+          "tl": "Filipino",
+          "vi": "tiếng Filipino"
+        },
+        {
+          "id": 16030,
+          "tl": "asignatura",
+          "vi": "môn học"
+        },
+        {
+          "id": 16031,
+          "tl": "paksa",
+          "vi": "chủ đề"
+        },
+        {
+          "id": 16032,
+          "tl": "aralin",
+          "vi": "bài học"
+        },
+        {
+          "id": 16033,
+          "tl": "kabanata",
+          "vi": "chương"
+        },
+        {
+          "id": 16034,
+          "tl": "aklat",
+          "vi": "sách"
+        },
+        {
+          "id": 16035,
+          "tl": "kuwaderno",
+          "vi": "vở"
+        },
+        {
+          "id": 16036,
+          "tl": "papel",
+          "vi": "giấy"
+        },
+        {
+          "id": 16037,
+          "tl": "answer sheet",
+          "vi": "phiếu trả lời"
+        },
+        {
+          "id": 16038,
+          "tl": "panulat",
+          "vi": "bút"
+        },
+        {
+          "id": 16039,
+          "tl": "lapis",
+          "vi": "bút chì"
+        },
+        {
+          "id": 16040,
+          "tl": "pambura",
+          "vi": "cục tẩy"
+        },
+        {
+          "id": 16041,
+          "tl": "ruler",
+          "vi": "thước"
+        },
+        {
+          "id": 16042,
+          "tl": "kalkulador",
+          "vi": "máy tính bỏ túi"
+        },
+        {
+          "id": 16043,
+          "tl": "notebook",
+          "vi": "sổ tay"
+        },
+        {
+          "id": 16044,
+          "tl": "orasan",
+          "vi": "đồng hồ"
+        },
+        {
+          "id": 16045,
+          "tl": "oras",
+          "vi": "giờ"
+        },
+        {
+          "id": 16046,
+          "tl": "takdang oras",
+          "vi": "thời gian quy định"
+        },
+        {
+          "id": 16047,
+          "tl": "minuto",
+          "vi": "phút"
+        },
+        {
+          "id": 16048,
+          "tl": "oras ng pagsisimula",
+          "vi": "giờ bắt đầu"
+        },
+        {
+          "id": 16049,
+          "tl": "oras ng pagtatapos",
+          "vi": "giờ kết thúc"
+        },
+        {
+          "id": 16050,
+          "tl": "silid-aralan",
+          "vi": "phòng thi"
+        },
+        {
+          "id": 16051,
+          "tl": "upuan",
+          "vi": "ghế"
+        },
+        {
+          "id": 16052,
+          "tl": "mesa",
+          "vi": "bàn"
+        },
+        {
+          "id": 16053,
+          "tl": "numero ng upuan",
+          "vi": "số ghế"
+        },
+        {
+          "id": 16054,
+          "tl": "proktor",
+          "vi": "giám thị"
+        },
+        {
+          "id": 16055,
+          "tl": "guro",
+          "vi": "giáo viên"
+        },
+        {
+          "id": 16056,
+          "tl": "tagapangasiwa",
+          "vi": "người coi thi"
+        },
+        {
+          "id": 16057,
+          "tl": "mag-aaral",
+          "vi": "học sinh"
+        },
+        {
+          "id": 16058,
+          "tl": "estudyante",
+          "vi": "sinh viên"
+        },
+        {
+          "id": 16059,
+          "tl": "kaklase",
+          "vi": "bạn cùng lớp"
+        },
+        {
+          "id": 16060,
+          "tl": "magulang",
+          "vi": "cha mẹ"
+        },
+        {
+          "id": 16061,
+          "tl": "marka",
+          "vi": "điểm"
+        },
+        {
+          "id": 16062,
+          "tl": "grado",
+          "vi": "điểm số"
+        },
+        {
+          "id": 16063,
+          "tl": "pumasa",
+          "vi": "đỗ"
+        },
+        {
+          "id": 16064,
+          "tl": "bumagsak",
+          "vi": "trượt"
+        },
+        {
+          "id": 16065,
+          "tl": "pasado",
+          "vi": "đã đỗ"
+        },
+        {
+          "id": 16066,
+          "tl": "bagsak",
+          "vi": "trượt"
+        },
+        {
+          "id": 16067,
+          "tl": "pagbagsak",
+          "vi": "sự trượt"
+        },
+        {
+          "id": 16068,
+          "tl": "pagpasa",
+          "vi": "sự đỗ"
+        },
+        {
+          "id": 16069,
+          "tl": "pinakamataas na marka",
+          "vi": "điểm cao nhất"
+        },
+        {
+          "id": 16070,
+          "tl": "pinakamababang marka",
+          "vi": "điểm thấp nhất"
+        },
+        {
+          "id": 16071,
+          "tl": "average",
+          "vi": "điểm trung bình"
+        },
+        {
+          "id": 16072,
+          "tl": "porsyento",
+          "vi": "phần trăm"
+        },
+        {
+          "id": 16073,
+          "tl": "iskor",
+          "vi": "điểm số"
+        },
+        {
+          "id": 16074,
+          "tl": "ranggo",
+          "vi": "thứ hạng"
+        },
+        {
+          "id": 16075,
+          "tl": "listahan ng ranggo",
+          "vi": "bảng xếp hạng"
+        },
+        {
+          "id": 16076,
+          "tl": "sertipiko",
+          "vi": "chứng chỉ"
+        },
+        {
+          "id": 16077,
+          "tl": "diploma",
+          "vi": "bằng tốt nghiệp"
+        },
+        {
+          "id": 16078,
+          "tl": "medalya",
+          "vi": "huy chương"
+        },
+        {
+          "id": 16079,
+          "tl": "karangalan",
+          "vi": "danh dự"
+        },
+        {
+          "id": 16080,
+          "tl": "parangal",
+          "vi": "phần thưởng"
+        },
+        {
+          "id": 16081,
+          "tl": "gantimpala",
+          "vi": "phần thưởng"
+        },
+        {
+          "id": 16082,
+          "tl": "pagkilala",
+          "vi": "sự ghi nhận"
+        },
+        {
+          "id": 16083,
+          "tl": "panalo",
+          "vi": "thắng"
+        },
+        {
+          "id": 16084,
+          "tl": "talo",
+          "vi": "thua"
+        },
+        {
+          "id": 16085,
+          "tl": "paghahanda",
+          "vi": "sự chuẩn bị"
+        },
+        {
+          "id": 16086,
+          "tl": "pag-aaral",
+          "vi": "học"
+        },
+        {
+          "id": 16087,
+          "tl": "pagbabasa",
+          "vi": "đọc"
+        },
+        {
+          "id": 16088,
+          "tl": "pagsasaulo",
+          "vi": "học thuộc lòng"
+        },
+        {
+          "id": 16089,
+          "tl": "pagsusulat",
+          "vi": "viết"
+        },
+        {
+          "id": 16090,
+          "tl": "pag-uulit",
+          "vi": "ôn lại"
+        },
+        {
+          "id": 16091,
+          "tl": "pagsusuri",
+          "vi": "xem xét"
+        },
+        {
+          "id": 16092,
+          "tl": "pag-aalinlangan",
+          "vi": "sự phân vân"
+        },
+        {
+          "id": 16093,
+          "tl": "kaba",
+          "vi": "hồi hộp"
+        },
+        {
+          "id": 16094,
+          "tl": "nerbiyos",
+          "vi": "hồi hộp"
+        },
+        {
+          "id": 16095,
+          "tl": "takot",
+          "vi": "sợ"
+        },
+        {
+          "id": 16096,
+          "tl": "lakas ng loob",
+          "vi": "tự tin"
+        },
+        {
+          "id": 16097,
+          "tl": "pag-asa",
+          "vi": "hy vọng"
+        },
+        {
+          "id": 16098,
+          "tl": "pangarap",
+          "vi": "ước mơ"
+        },
+        {
+          "id": 16099,
+          "tl": "pagsisikap",
+          "vi": "cố gắng"
+        },
+        {
+          "id": 16100,
+          "tl": "tagumpay",
+          "vi": "thành công"
+        }
+      ]
     },
     {
       "id": 17,
@@ -7949,7 +8450,508 @@
       ],
       "dinh_nghia": "Ang kaibigan mo sa paaralan.",
       "bai_hoc": "Kaklase cũ là mạng lưới khách hàng và đối tác đầu tiên của bạn.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 17001,
+          "tl": "kaklase",
+          "vi": "bạn cùng lớp"
+        },
+        {
+          "id": 17002,
+          "tl": "kamag-aral",
+          "vi": "bạn cùng học"
+        },
+        {
+          "id": 17003,
+          "tl": "kaibigan",
+          "vi": "bạn bè"
+        },
+        {
+          "id": 17004,
+          "tl": "barkada",
+          "vi": "nhóm bạn"
+        },
+        {
+          "id": 17005,
+          "tl": "katropa",
+          "vi": "bạn thân (thân mật)"
+        },
+        {
+          "id": 17006,
+          "tl": "kumpare",
+          "vi": "bạn thân"
+        },
+        {
+          "id": 17007,
+          "tl": "kababata",
+          "vi": "bạn thuở nhỏ"
+        },
+        {
+          "id": 17008,
+          "tl": "kakilala",
+          "vi": "người quen"
+        },
+        {
+          "id": 17009,
+          "tl": "kasama",
+          "vi": "bạn đồng hành"
+        },
+        {
+          "id": 17010,
+          "tl": "kaklase sa elementarya",
+          "vi": "bạn cấp 1"
+        },
+        {
+          "id": 17011,
+          "tl": "kaklase sa hayskul",
+          "vi": "bạn cấp 3"
+        },
+        {
+          "id": 17012,
+          "tl": "kaklase sa kolehiyo",
+          "vi": "bạn đại học"
+        },
+        {
+          "id": 17013,
+          "tl": "grupo",
+          "vi": "nhóm"
+        },
+        {
+          "id": 17014,
+          "tl": "pangkat",
+          "vi": "nhóm"
+        },
+        {
+          "id": 17015,
+          "tl": "koponan",
+          "vi": "đội"
+        },
+        {
+          "id": 17016,
+          "tl": "pares",
+          "vi": "cặp"
+        },
+        {
+          "id": 17017,
+          "tl": "takdang-aralin",
+          "vi": "bài tập"
+        },
+        {
+          "id": 17018,
+          "tl": "proyekto",
+          "vi": "dự án"
+        },
+        {
+          "id": 17019,
+          "tl": "aralin",
+          "vi": "bài học"
+        },
+        {
+          "id": 17020,
+          "tl": "aklat",
+          "vi": "sách"
+        },
+        {
+          "id": 17021,
+          "tl": "kuwaderno",
+          "vi": "vở"
+        },
+        {
+          "id": 17022,
+          "tl": "lapis",
+          "vi": "bút chì"
+        },
+        {
+          "id": 17023,
+          "tl": "panulat",
+          "vi": "bút"
+        },
+        {
+          "id": 17024,
+          "tl": "papel",
+          "vi": "giấy"
+        },
+        {
+          "id": 17025,
+          "tl": "bag",
+          "vi": "cặp"
+        },
+        {
+          "id": 17026,
+          "tl": "baon",
+          "vi": "cơm hộp"
+        },
+        {
+          "id": 17027,
+          "tl": "uniporme",
+          "vi": "đồng phục"
+        },
+        {
+          "id": 17028,
+          "tl": "sapatos",
+          "vi": "giày"
+        },
+        {
+          "id": 17029,
+          "tl": "silid-aralan",
+          "vi": "phòng học"
+        },
+        {
+          "id": 17030,
+          "tl": "mesa",
+          "vi": "bàn"
+        },
+        {
+          "id": 17031,
+          "tl": "upuan",
+          "vi": "ghế"
+        },
+        {
+          "id": 17032,
+          "tl": "guro",
+          "vi": "giáo viên"
+        },
+        {
+          "id": 17033,
+          "tl": "titser",
+          "vi": "cô giáo"
+        },
+        {
+          "id": 17034,
+          "tl": "paaralan",
+          "vi": "trường học"
+        },
+        {
+          "id": 17035,
+          "tl": "palaruan",
+          "vi": "sân chơi"
+        },
+        {
+          "id": 17036,
+          "tl": "silid-aklatan",
+          "vi": "thư viện"
+        },
+        {
+          "id": 17037,
+          "tl": "canteen",
+          "vi": "căn tin"
+        },
+        {
+          "id": 17038,
+          "tl": "kantina",
+          "vi": "căn tin"
+        },
+        {
+          "id": 17039,
+          "tl": "palikuran",
+          "vi": "nhà vệ sinh"
+        },
+        {
+          "id": 17040,
+          "tl": "klasrum",
+          "vi": "phòng học"
+        },
+        {
+          "id": 17041,
+          "tl": "recess",
+          "vi": "giờ ra chơi"
+        },
+        {
+          "id": 17042,
+          "tl": "tanghalian",
+          "vi": "bữa trưa"
+        },
+        {
+          "id": 17043,
+          "tl": "meryenda",
+          "vi": "bữa xế"
+        },
+        {
+          "id": 17044,
+          "tl": "laro",
+          "vi": "trò chơi"
+        },
+        {
+          "id": 17045,
+          "tl": "palaro",
+          "vi": "trò chơi"
+        },
+        {
+          "id": 17046,
+          "tl": "isports",
+          "vi": "thể thao"
+        },
+        {
+          "id": 17047,
+          "tl": "basketbol",
+          "vi": "bóng rổ"
+        },
+        {
+          "id": 17048,
+          "tl": "volleyball",
+          "vi": "bóng chuyền"
+        },
+        {
+          "id": 17049,
+          "tl": "sipa",
+          "vi": "trò đá cầu"
+        },
+        {
+          "id": 17050,
+          "tl": "patintero",
+          "vi": "trò chơi dân gian"
+        },
+        {
+          "id": 17051,
+          "tl": "tumbang preso",
+          "vi": "trò đập lon"
+        },
+        {
+          "id": 17052,
+          "tl": "taguan",
+          "vi": "trò trốn tìm"
+        },
+        {
+          "id": 17053,
+          "tl": "habulan",
+          "vi": "trò đuổi bắt"
+        },
+        {
+          "id": 17054,
+          "tl": "luksong lubid",
+          "vi": "trò nhảy dây"
+        },
+        {
+          "id": 17055,
+          "tl": "laruan",
+          "vi": "đồ chơi"
+        },
+        {
+          "id": 17056,
+          "tl": "bola",
+          "vi": "quả bóng"
+        },
+        {
+          "id": 17057,
+          "tl": "paligsahan",
+          "vi": "cuộc thi"
+        },
+        {
+          "id": 17058,
+          "tl": "patimpalak",
+          "vi": "cuộc thi"
+        },
+        {
+          "id": 17059,
+          "tl": "pagtatanghal",
+          "vi": "buổi biểu diễn"
+        },
+        {
+          "id": 17060,
+          "tl": "programa",
+          "vi": "chương trình"
+        },
+        {
+          "id": 17061,
+          "tl": "koro",
+          "vi": "dàn hợp xướng"
+        },
+        {
+          "id": 17062,
+          "tl": "banda",
+          "vi": "ban nhạc"
+        },
+        {
+          "id": 17063,
+          "tl": "sayaw",
+          "vi": "điệu múa"
+        },
+        {
+          "id": 17064,
+          "tl": "pagsasanay",
+          "vi": "tập luyện"
+        },
+        {
+          "id": 17065,
+          "tl": "libangan",
+          "vi": "giải trí"
+        },
+        {
+          "id": 17066,
+          "tl": "pelikula",
+          "vi": "phim"
+        },
+        {
+          "id": 17067,
+          "tl": "musika",
+          "vi": "âm nhạc"
+        },
+        {
+          "id": 17068,
+          "tl": "larawan",
+          "vi": "ảnh"
+        },
+        {
+          "id": 17069,
+          "tl": "selfie",
+          "vi": "ảnh tự chụp"
+        },
+        {
+          "id": 17070,
+          "tl": "telepono",
+          "vi": "điện thoại"
+        },
+        {
+          "id": 17071,
+          "tl": "social media",
+          "vi": "mạng xã hội"
+        },
+        {
+          "id": 17072,
+          "tl": "chat",
+          "vi": "trò chuyện trực tuyến"
+        },
+        {
+          "id": 17073,
+          "tl": "mensahe",
+          "vi": "tin nhắn"
+        },
+        {
+          "id": 17074,
+          "tl": "tawag",
+          "vi": "cuộc gọi"
+        },
+        {
+          "id": 17075,
+          "tl": "usapan",
+          "vi": "trò chuyện"
+        },
+        {
+          "id": 17076,
+          "tl": "kuwentuhan",
+          "vi": "kể chuyện"
+        },
+        {
+          "id": 17077,
+          "tl": "biruan",
+          "vi": "đùa giỡn"
+        },
+        {
+          "id": 17078,
+          "tl": "tawanan",
+          "vi": "tiếng cười"
+        },
+        {
+          "id": 17079,
+          "tl": "asaran",
+          "vi": "trêu chọc"
+        },
+        {
+          "id": 17080,
+          "tl": "tampuhan",
+          "vi": "giận dỗi"
+        },
+        {
+          "id": 17081,
+          "tl": "away",
+          "vi": "cãi nhau"
+        },
+        {
+          "id": 17082,
+          "tl": "bangayan",
+          "vi": "cãi vã"
+        },
+        {
+          "id": 17083,
+          "tl": "pagkakasundo",
+          "vi": "hòa giải"
+        },
+        {
+          "id": 17084,
+          "tl": "pagpapatawad",
+          "vi": "tha thứ"
+        },
+        {
+          "id": 17085,
+          "tl": "pagtutulungan",
+          "vi": "giúp đỡ nhau"
+        },
+        {
+          "id": 17086,
+          "tl": "pagbabahagi",
+          "vi": "chia sẻ"
+        },
+        {
+          "id": 17087,
+          "tl": "pagtitiwala",
+          "vi": "tin tưởng"
+        },
+        {
+          "id": 17088,
+          "tl": "paggalang",
+          "vi": "tôn trọng"
+        },
+        {
+          "id": 17089,
+          "tl": "katapatan",
+          "vi": "trung thực"
+        },
+        {
+          "id": 17090,
+          "tl": "kabaitan",
+          "vi": "lòng tốt"
+        },
+        {
+          "id": 17091,
+          "tl": "kasiyahan",
+          "vi": "niềm vui"
+        },
+        {
+          "id": 17092,
+          "tl": "kalungkutan",
+          "vi": "nỗi buồn"
+        },
+        {
+          "id": 17093,
+          "tl": "alaala",
+          "vi": "kỷ niệm"
+        },
+        {
+          "id": 17094,
+          "tl": "larawan ng klase",
+          "vi": "ảnh lớp"
+        },
+        {
+          "id": 17095,
+          "tl": "taunang libro",
+          "vi": "kỷ yếu"
+        },
+        {
+          "id": 17096,
+          "tl": "pagtatapos",
+          "vi": "lễ tốt nghiệp"
+        },
+        {
+          "id": 17097,
+          "tl": "diploma",
+          "vi": "bằng"
+        },
+        {
+          "id": 17098,
+          "tl": "reunion",
+          "vi": "họp lớp"
+        },
+        {
+          "id": 17099,
+          "tl": "kaarawan",
+          "vi": "sinh nhật"
+        },
+        {
+          "id": 17100,
+          "tl": "regalo",
+          "vi": "quà"
+        }
+      ]
     },
     {
       "id": 18,
@@ -7972,7 +8974,508 @@
       ],
       "dinh_nghia": "Ang taong nagtuturo sa paaralan.",
       "bai_hoc": "Guro tốt là người nhân bản người giỏi; dạy lại là cách học sâu nhất.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 18001,
+          "tl": "guro",
+          "vi": "giáo viên"
+        },
+        {
+          "id": 18002,
+          "tl": "titser",
+          "vi": "cô giáo"
+        },
+        {
+          "id": 18003,
+          "tl": "propesor",
+          "vi": "giáo sư"
+        },
+        {
+          "id": 18004,
+          "tl": "punong-guro",
+          "vi": "hiệu trưởng"
+        },
+        {
+          "id": 18005,
+          "tl": "punong-guro na babae",
+          "vi": "nữ hiệu trưởng"
+        },
+        {
+          "id": 18006,
+          "tl": "tagapagturo",
+          "vi": "người dạy"
+        },
+        {
+          "id": 18007,
+          "tl": "tagapagpayo",
+          "vi": "người khuyên bảo"
+        },
+        {
+          "id": 18008,
+          "tl": "tagapayo",
+          "vi": "cố vấn"
+        },
+        {
+          "id": 18009,
+          "tl": "instruktor",
+          "vi": "giảng viên"
+        },
+        {
+          "id": 18010,
+          "tl": "mentor",
+          "vi": "người cố vấn"
+        },
+        {
+          "id": 18011,
+          "tl": "guro sa elementarya",
+          "vi": "giáo viên tiểu học"
+        },
+        {
+          "id": 18012,
+          "tl": "guro sa hayskul",
+          "vi": "giáo viên cấp 3"
+        },
+        {
+          "id": 18013,
+          "tl": "guro sa kolehiyo",
+          "vi": "giảng viên đại học"
+        },
+        {
+          "id": 18014,
+          "tl": "guro sa matematika",
+          "vi": "giáo viên toán"
+        },
+        {
+          "id": 18015,
+          "tl": "guro sa agham",
+          "vi": "giáo viên khoa học"
+        },
+        {
+          "id": 18016,
+          "tl": "guro sa wika",
+          "vi": "giáo viên ngôn ngữ"
+        },
+        {
+          "id": 18017,
+          "tl": "guro sa musika",
+          "vi": "giáo viên âm nhạc"
+        },
+        {
+          "id": 18018,
+          "tl": "guro sa sining",
+          "vi": "giáo viên mỹ thuật"
+        },
+        {
+          "id": 18019,
+          "tl": "guro sa isports",
+          "vi": "giáo viên thể dục"
+        },
+        {
+          "id": 18020,
+          "tl": "guro sa kasaysayan",
+          "vi": "giáo viên lịch sử"
+        },
+        {
+          "id": 18021,
+          "tl": "guro sa heograpiya",
+          "vi": "giáo viên địa lý"
+        },
+        {
+          "id": 18022,
+          "tl": "guro sa Ingles",
+          "vi": "giáo viên tiếng Anh"
+        },
+        {
+          "id": 18023,
+          "tl": "guro sa Filipino",
+          "vi": "giáo viên tiếng Filipino"
+        },
+        {
+          "id": 18024,
+          "tl": "guro sa computer",
+          "vi": "giáo viên tin học"
+        },
+        {
+          "id": 18025,
+          "tl": "tagapangasiwa ng paaralan",
+          "vi": "quản lý trường"
+        },
+        {
+          "id": 18026,
+          "tl": "kalihim ng paaralan",
+          "vi": "thư ký trường"
+        },
+        {
+          "id": 18027,
+          "tl": "laybraryan",
+          "vi": "thủ thư"
+        },
+        {
+          "id": 18028,
+          "tl": "tagapag-alaga ng paaralan",
+          "vi": "bảo vệ trường"
+        },
+        {
+          "id": 18029,
+          "tl": "dyanitor",
+          "vi": "nhân viên vệ sinh"
+        },
+        {
+          "id": 18030,
+          "tl": "mag-aaral",
+          "vi": "học sinh"
+        },
+        {
+          "id": 18031,
+          "tl": "estudyante",
+          "vi": "sinh viên"
+        },
+        {
+          "id": 18032,
+          "tl": "tinuturuan",
+          "vi": "học trò"
+        },
+        {
+          "id": 18033,
+          "tl": "kaklase",
+          "vi": "bạn cùng lớp"
+        },
+        {
+          "id": 18034,
+          "tl": "magulang",
+          "vi": "cha mẹ"
+        },
+        {
+          "id": 18035,
+          "tl": "paaralan",
+          "vi": "trường học"
+        },
+        {
+          "id": 18036,
+          "tl": "silid-aralan",
+          "vi": "phòng học"
+        },
+        {
+          "id": 18037,
+          "tl": "blackboard",
+          "vi": "bảng đen"
+        },
+        {
+          "id": 18038,
+          "tl": "whiteboard",
+          "vi": "bảng trắng"
+        },
+        {
+          "id": 18039,
+          "tl": "chalk",
+          "vi": "phấn"
+        },
+        {
+          "id": 18040,
+          "tl": "bura ng pisara",
+          "vi": "bảng lau"
+        },
+        {
+          "id": 18041,
+          "tl": "marker",
+          "vi": "bút lông"
+        },
+        {
+          "id": 18042,
+          "tl": "aklat",
+          "vi": "sách"
+        },
+        {
+          "id": 18043,
+          "tl": "kuwaderno",
+          "vi": "vở"
+        },
+        {
+          "id": 18044,
+          "tl": "libro ng guro",
+          "vi": "sổ giáo viên"
+        },
+        {
+          "id": 18045,
+          "tl": "lesson plan",
+          "vi": "giáo án"
+        },
+        {
+          "id": 18046,
+          "tl": "banghay-aralin",
+          "vi": "giáo án"
+        },
+        {
+          "id": 18047,
+          "tl": "aralin",
+          "vi": "bài học"
+        },
+        {
+          "id": 18048,
+          "tl": "paksa",
+          "vi": "chủ đề"
+        },
+        {
+          "id": 18049,
+          "tl": "kabanata",
+          "vi": "chương"
+        },
+        {
+          "id": 18050,
+          "tl": "takdang-aralin",
+          "vi": "bài tập"
+        },
+        {
+          "id": 18051,
+          "tl": "proyekto",
+          "vi": "dự án"
+        },
+        {
+          "id": 18052,
+          "tl": "pagsusulit",
+          "vi": "bài kiểm tra"
+        },
+        {
+          "id": 18053,
+          "tl": "eksamen",
+          "vi": "kỳ thi"
+        },
+        {
+          "id": 18054,
+          "tl": "marka",
+          "vi": "điểm"
+        },
+        {
+          "id": 18055,
+          "tl": "grado",
+          "vi": "điểm số"
+        },
+        {
+          "id": 18056,
+          "tl": "listahan ng marka",
+          "vi": "bảng điểm"
+        },
+        {
+          "id": 18057,
+          "tl": "ulat ng pag-aaral",
+          "vi": "học bạ"
+        },
+        {
+          "id": 18058,
+          "tl": "sertipiko",
+          "vi": "chứng chỉ"
+        },
+        {
+          "id": 18059,
+          "tl": "diploma",
+          "vi": "bằng"
+        },
+        {
+          "id": 18060,
+          "tl": "medalya",
+          "vi": "huy chương"
+        },
+        {
+          "id": 18061,
+          "tl": "pagtuturo",
+          "vi": "việc dạy"
+        },
+        {
+          "id": 18062,
+          "tl": "pag-aaral",
+          "vi": "việc học"
+        },
+        {
+          "id": 18063,
+          "tl": "pagpapaliwanag",
+          "vi": "giải thích"
+        },
+        {
+          "id": 18064,
+          "tl": "pagtuturo ng aralin",
+          "vi": "dạy bài"
+        },
+        {
+          "id": 18065,
+          "tl": "pagtatanong",
+          "vi": "đặt câu hỏi"
+        },
+        {
+          "id": 18066,
+          "tl": "pagsagot",
+          "vi": "trả lời"
+        },
+        {
+          "id": 18067,
+          "tl": "pag-uulit",
+          "vi": "ôn lại"
+        },
+        {
+          "id": 18068,
+          "tl": "pagsasanay",
+          "vi": "luyện tập"
+        },
+        {
+          "id": 18069,
+          "tl": "pagsubok",
+          "vi": "kiểm tra thử"
+        },
+        {
+          "id": 18070,
+          "tl": "pagtataya",
+          "vi": "đánh giá"
+        },
+        {
+          "id": 18071,
+          "tl": "pagtataya ng kakayahan",
+          "vi": "đánh giá năng lực"
+        },
+        {
+          "id": 18072,
+          "tl": "puna",
+          "vi": "góp ý"
+        },
+        {
+          "id": 18073,
+          "tl": "papuri",
+          "vi": "lời khen"
+        },
+        {
+          "id": 18074,
+          "tl": "payo",
+          "vi": "lời khuyên"
+        },
+        {
+          "id": 18075,
+          "tl": "pangaral",
+          "vi": "lời dạy"
+        },
+        {
+          "id": 18076,
+          "tl": "tagubilin",
+          "vi": "lời dặn"
+        },
+        {
+          "id": 18077,
+          "tl": "halimbawa",
+          "vi": "tấm gương"
+        },
+        {
+          "id": 18078,
+          "tl": "disiplina",
+          "vi": "kỷ luật"
+        },
+        {
+          "id": 18079,
+          "tl": "paggalang",
+          "vi": "sự kính trọng"
+        },
+        {
+          "id": 18080,
+          "tl": "pagmamahal",
+          "vi": "tình thương"
+        },
+        {
+          "id": 18081,
+          "tl": "pagtitiwala",
+          "vi": "tin tưởng"
+        },
+        {
+          "id": 18082,
+          "tl": "pagtutulungan",
+          "vi": "hợp tác"
+        },
+        {
+          "id": 18083,
+          "tl": "pakikisama",
+          "vi": "hòa đồng"
+        },
+        {
+          "id": 18084,
+          "tl": "pakikipag-usap",
+          "vi": "trò chuyện"
+        },
+        {
+          "id": 18085,
+          "tl": "pakikinig",
+          "vi": "lắng nghe"
+        },
+        {
+          "id": 18086,
+          "tl": "pasensya",
+          "vi": "kiên nhẫn"
+        },
+        {
+          "id": 18087,
+          "tl": "pagtitiyaga",
+          "vi": "sự bền bỉ"
+        },
+        {
+          "id": 18088,
+          "tl": "pagmamalasakit",
+          "vi": "sự quan tâm"
+        },
+        {
+          "id": 18089,
+          "tl": "sakripisyo",
+          "vi": "hy sinh"
+        },
+        {
+          "id": 18090,
+          "tl": "pag-aalay",
+          "vi": "cống hiến"
+        },
+        {
+          "id": 18091,
+          "tl": "paglilingkod",
+          "vi": "phục vụ"
+        },
+        {
+          "id": 18092,
+          "tl": "misyon",
+          "vi": "sứ mệnh"
+        },
+        {
+          "id": 18093,
+          "tl": "bokasyon",
+          "vi": "ơn gọi nghề nghiệp"
+        },
+        {
+          "id": 18094,
+          "tl": "propesyon",
+          "vi": "nghề nghiệp"
+        },
+        {
+          "id": 18095,
+          "tl": "karera",
+          "vi": "sự nghiệp"
+        },
+        {
+          "id": 18096,
+          "tl": "karanasan",
+          "vi": "kinh nghiệm"
+        },
+        {
+          "id": 18097,
+          "tl": "kaalaman",
+          "vi": "kiến thức"
+        },
+        {
+          "id": 18098,
+          "tl": "karunungan",
+          "vi": "trí tuệ"
+        },
+        {
+          "id": 18099,
+          "tl": "kasanayan",
+          "vi": "kỹ năng"
+        },
+        {
+          "id": 18100,
+          "tl": "inspirasyon",
+          "vi": "nguồn cảm hứng"
+        }
+      ]
     },
     {
       "id": 19,
@@ -7994,7 +9497,508 @@
       ],
       "dinh_nghia": "Ang kakayahang gawin ang isang bagay.",
       "bai_hoc": "Kasanayan bán được tiền; kỹ năng càng hiếm càng tạo lợi nhuận cao.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 19001,
+          "tl": "kasanayan",
+          "vi": "kỹ năng"
+        },
+        {
+          "id": 19002,
+          "tl": "kakayahan",
+          "vi": "khả năng"
+        },
+        {
+          "id": 19003,
+          "tl": "husay",
+          "vi": "sự khéo"
+        },
+        {
+          "id": 19004,
+          "tl": "kaalaman",
+          "vi": "kiến thức"
+        },
+        {
+          "id": 19005,
+          "tl": "karunungan",
+          "vi": "trí tuệ"
+        },
+        {
+          "id": 19006,
+          "tl": "talento",
+          "vi": "tài năng"
+        },
+        {
+          "id": 19007,
+          "tl": "kahusayan",
+          "vi": "sự thành thạo"
+        },
+        {
+          "id": 19008,
+          "tl": "kadalubhasaan",
+          "vi": "chuyên môn"
+        },
+        {
+          "id": 19009,
+          "tl": "karanasan",
+          "vi": "kinh nghiệm"
+        },
+        {
+          "id": 19010,
+          "tl": "pagsasanay",
+          "vi": "đào tạo"
+        },
+        {
+          "id": 19011,
+          "tl": "pag-aaral",
+          "vi": "học"
+        },
+        {
+          "id": 19012,
+          "tl": "pagkatuto",
+          "vi": "sự tiếp thu"
+        },
+        {
+          "id": 19013,
+          "tl": "pag-uulit",
+          "vi": "sự lặp lại"
+        },
+        {
+          "id": 19014,
+          "tl": "pagsasanay araw-araw",
+          "vi": "luyện tập hằng ngày"
+        },
+        {
+          "id": 19015,
+          "tl": "disiplina",
+          "vi": "kỷ luật"
+        },
+        {
+          "id": 19016,
+          "tl": "pagtitiyaga",
+          "vi": "sự kiên trì"
+        },
+        {
+          "id": 19017,
+          "tl": "pagsisikap",
+          "vi": "cố gắng"
+        },
+        {
+          "id": 19018,
+          "tl": "pagkamalikhain",
+          "vi": "sự sáng tạo"
+        },
+        {
+          "id": 19019,
+          "tl": "imahinasyon",
+          "vi": "trí tưởng tượng"
+        },
+        {
+          "id": 19020,
+          "tl": "pagpaplano",
+          "vi": "lập kế hoạch"
+        },
+        {
+          "id": 19021,
+          "tl": "pag-oorganisa",
+          "vi": "sắp xếp"
+        },
+        {
+          "id": 19022,
+          "tl": "pamamahala ng oras",
+          "vi": "quản lý thời gian"
+        },
+        {
+          "id": 19023,
+          "tl": "pagtatakda ng layunin",
+          "vi": "đặt mục tiêu"
+        },
+        {
+          "id": 19024,
+          "tl": "paglutas ng problema",
+          "vi": "giải quyết vấn đề"
+        },
+        {
+          "id": 19025,
+          "tl": "paggawa ng desisyon",
+          "vi": "ra quyết định"
+        },
+        {
+          "id": 19026,
+          "tl": "pagtitiis",
+          "vi": "chịu đựng"
+        },
+        {
+          "id": 19027,
+          "tl": "pag-unawa",
+          "vi": "thấu hiểu"
+        },
+        {
+          "id": 19028,
+          "tl": "pakikinig",
+          "vi": "lắng nghe"
+        },
+        {
+          "id": 19029,
+          "tl": "pagsasalita",
+          "vi": "nói"
+        },
+        {
+          "id": 19030,
+          "tl": "pagbabasa",
+          "vi": "đọc"
+        },
+        {
+          "id": 19031,
+          "tl": "pagsusulat",
+          "vi": "viết"
+        },
+        {
+          "id": 19032,
+          "tl": "pagbibilang",
+          "vi": "đếm"
+        },
+        {
+          "id": 19033,
+          "tl": "pagkukuwenta",
+          "vi": "tính toán"
+        },
+        {
+          "id": 19034,
+          "tl": "pagguhit",
+          "vi": "vẽ"
+        },
+        {
+          "id": 19035,
+          "tl": "pagdisenyo",
+          "vi": "thiết kế"
+        },
+        {
+          "id": 19036,
+          "tl": "pagpipinta",
+          "vi": "vẽ tranh"
+        },
+        {
+          "id": 19037,
+          "tl": "pagkanta",
+          "vi": "hát"
+        },
+        {
+          "id": 19038,
+          "tl": "pagsasayaw",
+          "vi": "nhảy múa"
+        },
+        {
+          "id": 19039,
+          "tl": "pagtugtog",
+          "vi": "chơi nhạc"
+        },
+        {
+          "id": 19040,
+          "tl": "pagluluto",
+          "vi": "nấu ăn"
+        },
+        {
+          "id": 19041,
+          "tl": "paglilinis",
+          "vi": "dọn dẹp"
+        },
+        {
+          "id": 19042,
+          "tl": "pag-aayos",
+          "vi": "sửa chữa"
+        },
+        {
+          "id": 19043,
+          "tl": "pagtatanim",
+          "vi": "trồng cây"
+        },
+        {
+          "id": 19044,
+          "tl": "pag-aalaga",
+          "vi": "chăm sóc"
+        },
+        {
+          "id": 19045,
+          "tl": "pagtuturo",
+          "vi": "dạy học"
+        },
+        {
+          "id": 19046,
+          "tl": "pagtuturo sa iba",
+          "vi": "dạy người khác"
+        },
+        {
+          "id": 19047,
+          "tl": "pakikipag-usap",
+          "vi": "giao tiếp"
+        },
+        {
+          "id": 19048,
+          "tl": "pakikisama",
+          "vi": "hòa đồng"
+        },
+        {
+          "id": 19049,
+          "tl": "pakikipagtulungan",
+          "vi": "hợp tác"
+        },
+        {
+          "id": 19050,
+          "tl": "pamumuno",
+          "vi": "lãnh đạo"
+        },
+        {
+          "id": 19051,
+          "tl": "pagsunod",
+          "vi": "tuân theo"
+        },
+        {
+          "id": 19052,
+          "tl": "pagbibigay ng utos",
+          "vi": "ra lệnh"
+        },
+        {
+          "id": 19053,
+          "tl": "pagtatrabaho sa koponan",
+          "vi": "làm việc nhóm"
+        },
+        {
+          "id": 19054,
+          "tl": "pagtanggap ng puna",
+          "vi": "nhận góp ý"
+        },
+        {
+          "id": 19055,
+          "tl": "pagbibigay ng puna",
+          "vi": "góp ý"
+        },
+        {
+          "id": 19056,
+          "tl": "pag-uulat",
+          "vi": "báo cáo"
+        },
+        {
+          "id": 19057,
+          "tl": "presentasyon",
+          "vi": "trình bày"
+        },
+        {
+          "id": 19058,
+          "tl": "pagtatanong",
+          "vi": "đặt câu hỏi"
+        },
+        {
+          "id": 19059,
+          "tl": "pagsagot",
+          "vi": "trả lời"
+        },
+        {
+          "id": 19060,
+          "tl": "pagtutol",
+          "vi": "phản biện"
+        },
+        {
+          "id": 19061,
+          "tl": "paghihikayat",
+          "vi": "thuyết phục"
+        },
+        {
+          "id": 19062,
+          "tl": "pagbebenta",
+          "vi": "bán hàng"
+        },
+        {
+          "id": 19063,
+          "tl": "pagtatangkilik",
+          "vi": "tiếp thị"
+        },
+        {
+          "id": 19064,
+          "tl": "paglilingkod sa kliyente",
+          "vi": "phục vụ khách hàng"
+        },
+        {
+          "id": 19065,
+          "tl": "paghawak ng pera",
+          "vi": "quản lý tiền"
+        },
+        {
+          "id": 19066,
+          "tl": "pagtitipid",
+          "vi": "tiết kiệm"
+        },
+        {
+          "id": 19067,
+          "tl": "pag-iipon",
+          "vi": "để dành"
+        },
+        {
+          "id": 19068,
+          "tl": "pamumuhunan",
+          "vi": "đầu tư"
+        },
+        {
+          "id": 19069,
+          "tl": "automasyon",
+          "vi": "tự động hóa"
+        },
+        {
+          "id": 19070,
+          "tl": "teknolohiya",
+          "vi": "công nghệ"
+        },
+        {
+          "id": 19071,
+          "tl": "kompyuter",
+          "vi": "máy tính"
+        },
+        {
+          "id": 19072,
+          "tl": "pagta-type",
+          "vi": "đánh máy"
+        },
+        {
+          "id": 19073,
+          "tl": "paggamit ng keyboard",
+          "vi": "dùng bàn phím"
+        },
+        {
+          "id": 19074,
+          "tl": "paggamit ng internet",
+          "vi": "dùng internet"
+        },
+        {
+          "id": 19075,
+          "tl": "paghahanap sa internet",
+          "vi": "tìm kiếm trực tuyến"
+        },
+        {
+          "id": 19076,
+          "tl": "paggamit ng email",
+          "vi": "dùng email"
+        },
+        {
+          "id": 19077,
+          "tl": "pakikipag-usap online",
+          "vi": "nói chuyện trực tuyến"
+        },
+        {
+          "id": 19078,
+          "tl": "paggawa ng video",
+          "vi": "làm video"
+        },
+        {
+          "id": 19079,
+          "tl": "pagkuha ng larawan",
+          "vi": "chụp ảnh"
+        },
+        {
+          "id": 19080,
+          "tl": "pag-edit ng larawan",
+          "vi": "chỉnh ảnh"
+        },
+        {
+          "id": 19081,
+          "tl": "paggamit ng social media",
+          "vi": "dùng mạng xã hội"
+        },
+        {
+          "id": 19082,
+          "tl": "paglikha ng website",
+          "vi": "làm website"
+        },
+        {
+          "id": 19083,
+          "tl": "programming",
+          "vi": "lập trình"
+        },
+        {
+          "id": 19084,
+          "tl": "pagbuo ng app",
+          "vi": "xây dựng ứng dụng"
+        },
+        {
+          "id": 19085,
+          "tl": "pagsusuri",
+          "vi": "phân tích"
+        },
+        {
+          "id": 19086,
+          "tl": "pananaliksik",
+          "vi": "nghiên cứu"
+        },
+        {
+          "id": 19087,
+          "tl": "paglutas ng math",
+          "vi": "giải toán"
+        },
+        {
+          "id": 19088,
+          "tl": "lohika",
+          "vi": "tư duy logic"
+        },
+        {
+          "id": 19089,
+          "tl": "pag-iisip",
+          "vi": "suy nghĩ"
+        },
+        {
+          "id": 19090,
+          "tl": "pagmumuni",
+          "vi": "suy ngẫm"
+        },
+        {
+          "id": 19091,
+          "tl": "pagbuo ng ideya",
+          "vi": "tạo ý tưởng"
+        },
+        {
+          "id": 19092,
+          "tl": "ideya",
+          "vi": "ý tưởng"
+        },
+        {
+          "id": 19093,
+          "tl": "inobasyon",
+          "vi": "đổi mới sáng tạo"
+        },
+        {
+          "id": 19094,
+          "tl": "pagbabago",
+          "vi": "sự thay đổi"
+        },
+        {
+          "id": 19095,
+          "tl": "pag-unlad",
+          "vi": "sự phát triển"
+        },
+        {
+          "id": 19096,
+          "tl": "paglago",
+          "vi": "sự tăng trưởng"
+        },
+        {
+          "id": 19097,
+          "tl": "tagumpay",
+          "vi": "thành công"
+        },
+        {
+          "id": 19098,
+          "tl": "kabiguan",
+          "vi": "thất bại"
+        },
+        {
+          "id": 19099,
+          "tl": "aral",
+          "vi": "bài học"
+        },
+        {
+          "id": 19100,
+          "tl": "pagpapatuloy",
+          "vi": "sự tiếp tục"
+        }
+      ]
     },
     {
       "id": 20,
@@ -8017,7 +10021,508 @@
       ],
       "dinh_nghia": "Ang plano o hangarin sa pag-aaral.",
       "bai_hoc": "Layunin rõ thì mới biết khi nào dừng, khi nào tăng tốc.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 20001,
+          "tl": "layunin",
+          "vi": "mục tiêu"
+        },
+        {
+          "id": 20002,
+          "tl": "hangarin",
+          "vi": "nguyện vọng"
+        },
+        {
+          "id": 20003,
+          "tl": "pangarap",
+          "vi": "ước mơ"
+        },
+        {
+          "id": 20004,
+          "tl": "mithiin",
+          "vi": "khát vọng"
+        },
+        {
+          "id": 20005,
+          "tl": "plano",
+          "vi": "kế hoạch"
+        },
+        {
+          "id": 20006,
+          "tl": "plano sa pag-aaral",
+          "vi": "kế hoạch học tập"
+        },
+        {
+          "id": 20007,
+          "tl": "target",
+          "vi": "chỉ tiêu"
+        },
+        {
+          "id": 20008,
+          "tl": "tunguhin",
+          "vi": "định hướng"
+        },
+        {
+          "id": 20009,
+          "tl": "direksyon",
+          "vi": "phương hướng"
+        },
+        {
+          "id": 20010,
+          "tl": "landas",
+          "vi": "con đường"
+        },
+        {
+          "id": 20011,
+          "tl": "daan",
+          "vi": "đường đi"
+        },
+        {
+          "id": 20012,
+          "tl": "hakbang",
+          "vi": "bước"
+        },
+        {
+          "id": 20013,
+          "tl": "proseso",
+          "vi": "quy trình"
+        },
+        {
+          "id": 20014,
+          "tl": "paraan",
+          "vi": "cách thức"
+        },
+        {
+          "id": 20015,
+          "tl": "sistema",
+          "vi": "hệ thống"
+        },
+        {
+          "id": 20016,
+          "tl": "iskedyul",
+          "vi": "lịch"
+        },
+        {
+          "id": 20017,
+          "tl": "takdang oras",
+          "vi": "thời hạn"
+        },
+        {
+          "id": 20018,
+          "tl": "deadline",
+          "vi": "hạn chót"
+        },
+        {
+          "id": 20019,
+          "tl": "oras",
+          "vi": "giờ"
+        },
+        {
+          "id": 20020,
+          "tl": "araw",
+          "vi": "ngày"
+        },
+        {
+          "id": 20021,
+          "tl": "linggo",
+          "vi": "tuần"
+        },
+        {
+          "id": 20022,
+          "tl": "buwan",
+          "vi": "tháng"
+        },
+        {
+          "id": 20023,
+          "tl": "taon",
+          "vi": "năm"
+        },
+        {
+          "id": 20024,
+          "tl": "semestre",
+          "vi": "học kỳ"
+        },
+        {
+          "id": 20025,
+          "tl": "markahan",
+          "vi": "học kỳ"
+        },
+        {
+          "id": 20026,
+          "tl": "baitang",
+          "vi": "cấp lớp"
+        },
+        {
+          "id": 20027,
+          "tl": "antas",
+          "vi": "cấp độ"
+        },
+        {
+          "id": 20028,
+          "tl": "paaralan",
+          "vi": "trường học"
+        },
+        {
+          "id": 20029,
+          "tl": "kurso",
+          "vi": "khóa học"
+        },
+        {
+          "id": 20030,
+          "tl": "asignatura",
+          "vi": "môn học"
+        },
+        {
+          "id": 20031,
+          "tl": "paksa",
+          "vi": "chủ đề"
+        },
+        {
+          "id": 20032,
+          "tl": "aralin",
+          "vi": "bài học"
+        },
+        {
+          "id": 20033,
+          "tl": "aklat",
+          "vi": "sách"
+        },
+        {
+          "id": 20034,
+          "tl": "babasahin",
+          "vi": "tài liệu đọc"
+        },
+        {
+          "id": 20035,
+          "tl": "takdang-aralin",
+          "vi": "bài tập"
+        },
+        {
+          "id": 20036,
+          "tl": "proyekto",
+          "vi": "dự án"
+        },
+        {
+          "id": 20037,
+          "tl": "pagsusulit",
+          "vi": "bài kiểm tra"
+        },
+        {
+          "id": 20038,
+          "tl": "eksamen",
+          "vi": "kỳ thi"
+        },
+        {
+          "id": 20039,
+          "tl": "marka",
+          "vi": "điểm"
+        },
+        {
+          "id": 20040,
+          "tl": "grado",
+          "vi": "điểm số"
+        },
+        {
+          "id": 20041,
+          "tl": "pinakamataas",
+          "vi": "cao nhất"
+        },
+        {
+          "id": 20042,
+          "tl": "pinakamababa",
+          "vi": "thấp nhất"
+        },
+        {
+          "id": 20043,
+          "tl": "average",
+          "vi": "trung bình"
+        },
+        {
+          "id": 20044,
+          "tl": "pumasa",
+          "vi": "đỗ"
+        },
+        {
+          "id": 20045,
+          "tl": "bumagsak",
+          "vi": "trượt"
+        },
+        {
+          "id": 20046,
+          "tl": "sertipiko",
+          "vi": "chứng chỉ"
+        },
+        {
+          "id": 20047,
+          "tl": "diploma",
+          "vi": "bằng tốt nghiệp"
+        },
+        {
+          "id": 20048,
+          "tl": "medalya",
+          "vi": "huy chương"
+        },
+        {
+          "id": 20049,
+          "tl": "karangalan",
+          "vi": "danh dự"
+        },
+        {
+          "id": 20050,
+          "tl": "gradwasyon",
+          "vi": "lễ tốt nghiệp"
+        },
+        {
+          "id": 20051,
+          "tl": "iskolarship",
+          "vi": "học bổng"
+        },
+        {
+          "id": 20052,
+          "tl": "iskolar",
+          "vi": "sinh viên học bổng"
+        },
+        {
+          "id": 20053,
+          "tl": "tulong pinansyal",
+          "vi": "hỗ trợ tài chính"
+        },
+        {
+          "id": 20054,
+          "tl": "matrikula",
+          "vi": "học phí"
+        },
+        {
+          "id": 20055,
+          "tl": "badyet",
+          "vi": "ngân sách"
+        },
+        {
+          "id": 20056,
+          "tl": "pagtitipid",
+          "vi": "tiết kiệm"
+        },
+        {
+          "id": 20057,
+          "tl": "pag-iipon",
+          "vi": "để dành"
+        },
+        {
+          "id": 20058,
+          "tl": "sweldo",
+          "vi": "lương"
+        },
+        {
+          "id": 20059,
+          "tl": "trabaho",
+          "vi": "việc làm"
+        },
+        {
+          "id": 20060,
+          "tl": "part-time",
+          "vi": "bán thời gian"
+        },
+        {
+          "id": 20061,
+          "tl": "panahon ng pag-aaral",
+          "vi": "thời gian học"
+        },
+        {
+          "id": 20062,
+          "tl": "oras ng pag-aaral",
+          "vi": "giờ học"
+        },
+        {
+          "id": 20063,
+          "tl": "lugar ng pag-aaral",
+          "vi": "nơi học"
+        },
+        {
+          "id": 20064,
+          "tl": "silid-aklatan",
+          "vi": "thư viện"
+        },
+        {
+          "id": 20065,
+          "tl": "silid-aralan",
+          "vi": "phòng học"
+        },
+        {
+          "id": 20066,
+          "tl": "online class",
+          "vi": "lớp trực tuyến"
+        },
+        {
+          "id": 20067,
+          "tl": "pag-aaral sa bahay",
+          "vi": "học ở nhà"
+        },
+        {
+          "id": 20068,
+          "tl": "pag-aaral na may pangkat",
+          "vi": "học nhóm"
+        },
+        {
+          "id": 20069,
+          "tl": "partner sa pag-aaral",
+          "vi": "bạn học cùng"
+        },
+        {
+          "id": 20070,
+          "tl": "guro",
+          "vi": "giáo viên"
+        },
+        {
+          "id": 20071,
+          "tl": "tagapayo",
+          "vi": "cố vấn"
+        },
+        {
+          "id": 20072,
+          "tl": "magulang",
+          "vi": "cha mẹ"
+        },
+        {
+          "id": 20073,
+          "tl": "kaibigan",
+          "vi": "bạn bè"
+        },
+        {
+          "id": 20074,
+          "tl": "suporta",
+          "vi": "sự ủng hộ"
+        },
+        {
+          "id": 20075,
+          "tl": "tulong",
+          "vi": "sự giúp đỡ"
+        },
+        {
+          "id": 20076,
+          "tl": "paghihikayat",
+          "vi": "sự động viên"
+        },
+        {
+          "id": 20077,
+          "tl": "inspirasyon",
+          "vi": "nguồn cảm hứng"
+        },
+        {
+          "id": 20078,
+          "tl": "motibasyon",
+          "vi": "động lực"
+        },
+        {
+          "id": 20079,
+          "tl": "pagsisikap",
+          "vi": "sự cố gắng"
+        },
+        {
+          "id": 20080,
+          "tl": "pagtitiyaga",
+          "vi": "sự kiên trì"
+        },
+        {
+          "id": 20081,
+          "tl": "disiplina",
+          "vi": "kỷ luật"
+        },
+        {
+          "id": 20082,
+          "tl": "tiwala sa sarili",
+          "vi": "tự tin"
+        },
+        {
+          "id": 20083,
+          "tl": "lakas ng loob",
+          "vi": "can đảm"
+        },
+        {
+          "id": 20084,
+          "tl": "pag-asa",
+          "vi": "hy vọng"
+        },
+        {
+          "id": 20085,
+          "tl": "pag-aalinlangan",
+          "vi": "do dự"
+        },
+        {
+          "id": 20086,
+          "tl": "takot",
+          "vi": "sợ hãi"
+        },
+        {
+          "id": 20087,
+          "tl": "pagsubok",
+          "vi": "thử thách"
+        },
+        {
+          "id": 20088,
+          "tl": "hamon",
+          "vi": "thách thức"
+        },
+        {
+          "id": 20089,
+          "tl": "problema",
+          "vi": "vấn đề"
+        },
+        {
+          "id": 20090,
+          "tl": "solusyon",
+          "vi": "giải pháp"
+        },
+        {
+          "id": 20091,
+          "tl": "desisyon",
+          "vi": "quyết định"
+        },
+        {
+          "id": 20092,
+          "tl": "aksyon",
+          "vi": "hành động"
+        },
+        {
+          "id": 20093,
+          "tl": "pagsisimula",
+          "vi": "bắt đầu"
+        },
+        {
+          "id": 20094,
+          "tl": "pagpapatuloy",
+          "vi": "tiếp tục"
+        },
+        {
+          "id": 20095,
+          "tl": "pagtatapos",
+          "vi": "kết thúc"
+        },
+        {
+          "id": 20096,
+          "tl": "pagsusuri",
+          "vi": "đánh giá lại"
+        },
+        {
+          "id": 20097,
+          "tl": "tagumpay",
+          "vi": "thành công"
+        },
+        {
+          "id": 20098,
+          "tl": "kabiguan",
+          "vi": "thất bại"
+        },
+        {
+          "id": 20099,
+          "tl": "pag-unlad",
+          "vi": "sự tiến bộ"
+        },
+        {
+          "id": 20100,
+          "tl": "kinabukasan",
+          "vi": "tương lai"
+        }
+      ]
     },
     {
       "id": 21,
