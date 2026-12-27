@@ -43130,5 +43130,2492 @@
       "vi": "sergei",
       "freq": 1
     }
+  ],
+  "thanh_ngu": [
+    {
+      "id": 9600001,
+      "tl": "kayod-kalabaw",
+      "vi": "trâu kayod"
+    },
+    {
+      "id": 9600002,
+      "tl": "kapit-bisig",
+      "vi": "tay trong tay"
+    },
+    {
+      "id": 9600003,
+      "tl": "magsunog ng kilay",
+      "vi": "đốt lông mày"
+    },
+    {
+      "id": 9600004,
+      "tl": "malambot ang puso",
+      "vi": "mềm lòng"
+    },
+    {
+      "id": 9600005,
+      "tl": "balat-sibuyas",
+      "vi": "vỏ hành tây"
+    },
+    {
+      "id": 9600006,
+      "tl": "bukas-palad",
+      "vi": "hào phóng"
+    },
+    {
+      "id": 9600007,
+      "tl": "mababa ang loob",
+      "vi": "chán nản"
+    },
+    {
+      "id": 9600008,
+      "tl": "magbigay-galang",
+      "vi": "tôn trọng"
+    },
+    {
+      "id": 9600009,
+      "tl": "malakas ang loob",
+      "vi": "trái tim mạnh mẽ"
+    },
+    {
+      "id": 9600011,
+      "tl": "nakabase",
+      "vi": "dựa trên"
+    },
+    {
+      "id": 9600014,
+      "tl": "nakasandal",
+      "vi": "nghiêng"
+    },
+    {
+      "id": 9600015,
+      "tl": "nakapila",
+      "vi": "xếp hàng"
+    },
+    {
+      "id": 9600017,
+      "tl": "nakaluhod",
+      "vi": "quỳ gối"
+    },
+    {
+      "id": 9600018,
+      "tl": "nakadapa",
+      "vi": "nghiêng"
+    },
+    {
+      "id": 9600019,
+      "tl": "nakabukas",
+      "vi": "mở"
+    },
+    {
+      "id": 9600020,
+      "tl": "ipinagbibili",
+      "vi": "để bán"
+    },
+    {
+      "id": 9600021,
+      "tl": "ipinagdiriwang",
+      "vi": "ăn mừng"
+    },
+    {
+      "id": 9600022,
+      "tl": "ipagmalaki",
+      "vi": "hãy tự hào"
+    },
+    {
+      "id": 9600023,
+      "tl": "ipinagpapatuloy",
+      "vi": "tiếp tục"
+    },
+    {
+      "id": 9600024,
+      "tl": "ipinagkaloob",
+      "vi": "được cấp"
+    },
+    {
+      "id": 9600025,
+      "tl": "ipinagpapaliban",
+      "vi": "hoãn lại"
+    },
+    {
+      "id": 9600026,
+      "tl": "ipinagmamalaki",
+      "vi": "tự hào về"
+    },
+    {
+      "id": 9600027,
+      "tl": "ipagbibili",
+      "vi": "để bán"
+    },
+    {
+      "id": 9600028,
+      "tl": "ipagdiriwang",
+      "vi": "sẽ được tổ chức"
+    },
+    {
+      "id": 9600029,
+      "tl": "ipagpaliban",
+      "vi": "trì hoãn"
+    },
+    {
+      "id": 9600031,
+      "tl": "ipagtanggol",
+      "vi": "bảo vệ"
+    },
+    {
+      "id": 9600032,
+      "tl": "ipagpapatuloy",
+      "vi": "được tiếp tục"
+    },
+    {
+      "id": 9600033,
+      "tl": "ipinagbili",
+      "vi": "đã bán"
+    },
+    {
+      "id": 9600034,
+      "tl": "ipinagpaliban",
+      "vi": "hoãn lại"
+    },
+    {
+      "id": 9600036,
+      "tl": "ipinagtanggol",
+      "vi": "bảo vệ"
+    },
+    {
+      "id": 9600038,
+      "tl": "ipaglalaban",
+      "vi": "đấu tranh cho"
+    },
+    {
+      "id": 9600039,
+      "tl": "ipagdiwang",
+      "vi": "ăn mừng"
+    },
+    {
+      "id": 9600040,
+      "tl": "ipagkaloob",
+      "vi": "cấp"
+    },
+    {
+      "id": 9600041,
+      "tl": "ipagbili",
+      "vi": "bán"
+    },
+    {
+      "id": 9600042,
+      "tl": "nakipagkamay",
+      "vi": "bắt tay"
+    },
+    {
+      "id": 9600043,
+      "tl": "makipagkaibigan",
+      "vi": "kết bạn"
+    },
+    {
+      "id": 9600044,
+      "tl": "makipagtalo",
+      "vi": "tranh luận"
+    },
+    {
+      "id": 9600046,
+      "tl": "makipag-usap",
+      "vi": "nói chuyện"
+    },
+    {
+      "id": 9600048,
+      "tl": "nakipagkita",
+      "vi": "đã gặp"
+    },
+    {
+      "id": 9600049,
+      "tl": "nakipag-usap",
+      "vi": "đã nói chuyện với"
+    },
+    {
+      "id": 9600050,
+      "tl": "nakikipag-usap",
+      "vi": "đang nói chuyện"
+    },
+    {
+      "id": 9600051,
+      "tl": "nakipagkasundo",
+      "vi": "đã đi đến thỏa thuận"
+    },
+    {
+      "id": 9600052,
+      "tl": "makipagkamay",
+      "vi": "bắt tay"
+    },
+    {
+      "id": 9600055,
+      "tl": "nakikipagtalo",
+      "vi": "tranh cãi"
+    },
+    {
+      "id": 9600056,
+      "tl": "makipagkasundo",
+      "vi": "đi đến thỏa thuận"
+    },
+    {
+      "id": 9600057,
+      "tl": "Pag umaga",
+      "vi": "Vào buổi sáng"
+    },
+    {
+      "id": 9600058,
+      "tl": "Pag Semana Santa",
+      "vi": "Trong Tuần Thánh"
+    },
+    {
+      "id": 9600059,
+      "tl": "Pag tag-ani",
+      "vi": "thời điểm thu hoạch"
+    },
+    {
+      "id": 9600060,
+      "tl": "Pag Pasko",
+      "vi": "Vào dịp Giáng sinh"
+    },
+    {
+      "id": 9600061,
+      "tl": "Pag alas dose",
+      "vi": "Vào lúc mười hai giờ"
+    },
+    {
+      "id": 9600062,
+      "tl": "Pag hapon",
+      "vi": "Vào buổi chiều"
+    },
+    {
+      "id": 9600063,
+      "tl": "Pag gabi",
+      "vi": "Vào ban đêm"
+    },
+    {
+      "id": 9600064,
+      "tl": "Pag piyesta",
+      "vi": "Khi đó là một bữa tiệc"
+    },
+    {
+      "id": 9600065,
+      "tl": "Pag tag-ulan",
+      "vi": "Khi trời mưa"
+    },
+    {
+      "id": 9600066,
+      "tl": "Pag tag-init",
+      "vi": "Khi đang là mùa hè"
+    },
+    {
+      "id": 9600067,
+      "tl": "Pag weekend",
+      "vi": "Vào cuối tuần"
+    },
+    {
+      "id": 9600068,
+      "tl": "Pag alas sais",
+      "vi": "Vào lúc sáu giờ"
+    },
+    {
+      "id": 9600069,
+      "tl": "Pag kaarawan",
+      "vi": "Sinh nhật"
+    },
+    {
+      "id": 9600070,
+      "tl": "Pag Linggo",
+      "vi": "vào chủ nhật"
+    },
+    {
+      "id": 9600071,
+      "tl": "Pag meryenda",
+      "vi": "Khi ăn vặt"
+    },
+    {
+      "id": 9600072,
+      "tl": "Pag madaling-araw",
+      "vi": "Lúc bình minh"
+    },
+    {
+      "id": 9600073,
+      "tl": "Pag Bagong Taon",
+      "vi": "Đêm giao thừa"
+    },
+    {
+      "id": 9600074,
+      "tl": "Pag tanghalian",
+      "vi": "Vào giờ ăn trưa"
+    },
+    {
+      "id": 9600075,
+      "tl": "Pag hapunan",
+      "vi": "Vào bữa tối"
+    },
+    {
+      "id": 9600076,
+      "tl": "Pag taglamig",
+      "vi": "Vào mùa đông"
+    },
+    {
+      "id": 9600077,
+      "tl": "Pag Biyernes",
+      "vi": "vào thứ sáu"
+    },
+    {
+      "id": 9600078,
+      "tl": "Pag hatinggabi",
+      "vi": "Vào lúc nửa đêm"
+    },
+    {
+      "id": 9600079,
+      "tl": "Pag holiday",
+      "vi": "Vào ngày lễ"
+    },
+    {
+      "id": 9600080,
+      "tl": "Pag uwian",
+      "vi": "Khi về nhà"
+    },
+    {
+      "id": 9600081,
+      "tl": "Pag Sabado",
+      "vi": "vào thứ bảy"
+    },
+    {
+      "id": 9600082,
+      "tl": "Pag bakasyon",
+      "vi": "Đang trong kỳ nghỉ"
+    },
+    {
+      "id": 9600083,
+      "tl": "Pag alas tres",
+      "vi": "Lúc ba giờ"
+    },
+    {
+      "id": 9600084,
+      "tl": "Pag kasal",
+      "vi": "Khi kết hôn"
+    },
+    {
+      "id": 9600085,
+      "tl": "Pag tag-araro",
+      "vi": "Mùa cày"
+    },
+    {
+      "id": 9600086,
+      "tl": "Pag weekdays",
+      "vi": "Vào các ngày trong tuần"
+    },
+    {
+      "id": 9600087,
+      "tl": "Pag almusal",
+      "vi": "Vào bữa sáng"
+    },
+    {
+      "id": 9600088,
+      "tl": "Pag day-off",
+      "vi": "Ngày nghỉ"
+    },
+    {
+      "id": 9600089,
+      "tl": "Pag sunrise",
+      "vi": "Lúc mặt trời mọc"
+    },
+    {
+      "id": 9600090,
+      "tl": "Pag alas otso",
+      "vi": "Vào lúc tám giờ"
+    },
+    {
+      "id": 9600091,
+      "tl": "Pag Undas",
+      "vi": "Trang Undas"
+    },
+    {
+      "id": 9600092,
+      "tl": "Pag sunset",
+      "vi": "Lúc hoàng hôn"
+    },
+    {
+      "id": 9600093,
+      "tl": "Pag may libreng oras",
+      "vi": "Khi nào có thời gian rảnh"
+    },
+    {
+      "id": 9600094,
+      "tl": "ipanghugas",
+      "vi": "rửa sạch"
+    },
+    {
+      "id": 9600095,
+      "tl": "ipanggamot",
+      "vi": "được đối xử"
+    },
+    {
+      "id": 9600096,
+      "tl": "ipambayad",
+      "vi": "trả tiền"
+    },
+    {
+      "id": 9600097,
+      "tl": "ipansulat",
+      "vi": "viết ra"
+    },
+    {
+      "id": 9600098,
+      "tl": "ipambili",
+      "vi": "mua"
+    },
+    {
+      "id": 9600099,
+      "tl": "ipanlinis",
+      "vi": "dọn dẹp"
+    },
+    {
+      "id": 9600100,
+      "tl": "ipangdekorasyon",
+      "vi": "trang trí"
+    },
+    {
+      "id": 9600101,
+      "tl": "ipamunas",
+      "vi": "lau sạch"
+    },
+    {
+      "id": 9600102,
+      "tl": "ipanghalo",
+      "vi": "trộn"
+    },
+    {
+      "id": 9600103,
+      "tl": "ipanputol",
+      "vi": "bị cắt"
+    },
+    {
+      "id": 9600104,
+      "tl": "ipanbalat",
+      "vi": "da"
+    },
+    {
+      "id": 9600105,
+      "tl": "ipangmamatrikula",
+      "vi": "trúng tuyển"
+    },
+    {
+      "id": 9600106,
+      "tl": "ipanlaba",
+      "vi": "rửa"
+    },
+    {
+      "id": 9600107,
+      "tl": "ipangpukpok",
+      "vi": "bị đánh"
+    },
+    {
+      "id": 9600108,
+      "tl": "ipanbukas",
+      "vi": "mở"
+    },
+    {
+      "id": 9600109,
+      "tl": "ipanglarawan",
+      "vi": "mô tả"
+    },
+    {
+      "id": 9600110,
+      "tl": "ipangprito",
+      "vi": "chiên"
+    },
+    {
+      "id": 9600111,
+      "tl": "ipangpinta",
+      "vi": "vẽ"
+    },
+    {
+      "id": 9600112,
+      "tl": "ipansuklay",
+      "vi": "lược"
+    },
+    {
+      "id": 9600113,
+      "tl": "ipangsilip",
+      "vi": "nhìn trộm"
+    },
+    {
+      "id": 9600114,
+      "tl": "ipansilong",
+      "vi": "trú ẩn"
+    },
+    {
+      "id": 9600115,
+      "tl": "ipambiyahe",
+      "vi": "được vận chuyển"
+    },
+    {
+      "id": 9600116,
+      "tl": "ipang-gupit",
+      "vi": "đi cắt tóc"
+    },
+    {
+      "id": 9600117,
+      "tl": "ipang-ilaw",
+      "vi": "sáng lên"
+    },
+    {
+      "id": 9600118,
+      "tl": "ipansipilyo",
+      "vi": "đánh răng"
+    },
+    {
+      "id": 9600119,
+      "tl": "ipang-init",
+      "vi": "nóng lên"
+    },
+    {
+      "id": 9600120,
+      "tl": "ipantungod",
+      "vi": "đứng lên"
+    },
+    {
+      "id": 9600121,
+      "tl": "ipanghanap",
+      "vi": "tìm kiếm"
+    },
+    {
+      "id": 9600122,
+      "tl": "ipantahi",
+      "vi": "may"
+    },
+    {
+      "id": 9600123,
+      "tl": "ipangmasid",
+      "vi": "quan sát"
+    },
+    {
+      "id": 9600124,
+      "tl": "ipang-araro",
+      "vi": "được cày"
+    },
+    {
+      "id": 9600125,
+      "tl": "ipang-guhit",
+      "vi": "vẽ"
+    },
+    {
+      "id": 9600126,
+      "tl": "ipansampa",
+      "vi": "nộp đơn"
+    },
+    {
+      "id": 9600127,
+      "tl": "ipangmalakaya",
+      "vi": "hãy tự hào"
+    },
+    {
+      "id": 9600128,
+      "tl": "ipanggiling",
+      "vi": "xay"
+    },
+    {
+      "id": 9600129,
+      "tl": "ipambalot",
+      "vi": "gói lại"
+    },
+    {
+      "id": 9600130,
+      "tl": "ipang-alaga",
+      "vi": "chăm sóc"
+    },
+    {
+      "id": 9600131,
+      "tl": "ipansanggalang",
+      "vi": "bảo vệ"
+    },
+    {
+      "id": 9600132,
+      "tl": "ipapakinig",
+      "vi": "sẽ lắng nghe"
+    },
+    {
+      "id": 9600133,
+      "tl": "ipangluto",
+      "vi": "nấu ăn"
+    },
+    {
+      "id": 9600134,
+      "tl": "ipanlinya",
+      "vi": "xếp hàng"
+    },
+    {
+      "id": 9600135,
+      "tl": "ipanghukay",
+      "vi": "đào lên"
+    },
+    {
+      "id": 9600136,
+      "tl": "ipanghakot",
+      "vi": "được kéo đi"
+    },
+    {
+      "id": 9600137,
+      "tl": "ipagtrabaho",
+      "vi": "đưa vào làm việc"
+    },
+    {
+      "id": 9600138,
+      "tl": "lungkot",
+      "vi": "nỗi buồn"
+    },
+    {
+      "id": 9600139,
+      "tl": "gulat",
+      "vi": "ngạc nhiên"
+    },
+    {
+      "id": 9600141,
+      "tl": "tuwa",
+      "vi": "niềm vui"
+    },
+    {
+      "id": 9600148,
+      "tl": "hina",
+      "vi": "điểm yếu"
+    },
+    {
+      "id": 9600151,
+      "tl": "ipagluto",
+      "vi": "nấu ăn"
+    },
+    {
+      "id": 9600152,
+      "tl": "ipagreserba",
+      "vi": "dự trữ"
+    },
+    {
+      "id": 9600154,
+      "tl": "ibili",
+      "vi": "mua"
+    },
+    {
+      "id": 9600155,
+      "tl": "ipili",
+      "vi": "chọn"
+    },
+    {
+      "id": 9600157,
+      "tl": "ipaghanda",
+      "vi": "chuẩn bị"
+    },
+    {
+      "id": 9600158,
+      "tl": "ipagdasal",
+      "vi": "cầu nguyện"
+    },
+    {
+      "id": 9600159,
+      "tl": "ipagmaneho",
+      "vi": "lái xe"
+    },
+    {
+      "id": 9600161,
+      "tl": "ipagbukas",
+      "vi": "mở"
+    },
+    {
+      "id": 9600163,
+      "tl": "itahi",
+      "vi": "khâu"
+    },
+    {
+      "id": 9600164,
+      "tl": "ibasa",
+      "vi": "đọc"
+    },
+    {
+      "id": 9600165,
+      "tl": "ihanap",
+      "vi": "tìm thấy"
+    },
+    {
+      "id": 9600166,
+      "tl": "ipagtimpla",
+      "vi": "mùa"
+    },
+    {
+      "id": 9600167,
+      "tl": "idala",
+      "vi": "mang theo"
+    },
+    {
+      "id": 9600168,
+      "tl": "ipagkanta",
+      "vi": "hát"
+    },
+    {
+      "id": 9600169,
+      "tl": "ipaglilinis",
+      "vi": "dọn dẹp"
+    },
+    {
+      "id": 9600171,
+      "tl": "ipagkuwento",
+      "vi": "kể một câu chuyện"
+    },
+    {
+      "id": 9600172,
+      "tl": "ipag-ayos",
+      "vi": "sửa nó"
+    },
+    {
+      "id": 9600173,
+      "tl": "pagupitan",
+      "vi": "cắt"
+    },
+    {
+      "id": 9600176,
+      "tl": "pagamutan",
+      "vi": "bệnh viện"
+    },
+    {
+      "id": 9600179,
+      "tl": "patahian",
+      "vi": "may"
+    },
+    {
+      "id": 9600180,
+      "tl": "pag-isipan",
+      "vi": "nghĩ về nó"
+    },
+    {
+      "id": 9600181,
+      "tl": "pag-aralan",
+      "vi": "học tập"
+    },
+    {
+      "id": 9600182,
+      "tl": "pag-usapan",
+      "vi": "thảo luận"
+    },
+    {
+      "id": 9600184,
+      "tl": "pagkasunduan",
+      "vi": "thỏa thuận"
+    },
+    {
+      "id": 9600185,
+      "tl": "pagtiwalaan",
+      "vi": "tin tưởng"
+    },
+    {
+      "id": 9600186,
+      "tl": "pagsabihan",
+      "vi": "khiển trách"
+    },
+    {
+      "id": 9600188,
+      "tl": "paupuin",
+      "vi": "ngồi xuống"
+    },
+    {
+      "id": 9600189,
+      "tl": "pinaghintay",
+      "vi": "chờ đợi"
+    },
+    {
+      "id": 9600190,
+      "tl": "pinagdadala",
+      "vi": "mang theo"
+    },
+    {
+      "id": 9600191,
+      "tl": "pinababalik",
+      "vi": "gửi lại"
+    },
+    {
+      "id": 9600192,
+      "tl": "painumin",
+      "vi": "uống"
+    },
+    {
+      "id": 9600193,
+      "tl": "pakakainin",
+      "vi": "ăn"
+    },
+    {
+      "id": 9600194,
+      "tl": "pinakakanta",
+      "vi": "được hát nhiều nhất"
+    },
+    {
+      "id": 9600195,
+      "tl": "pinatatawa",
+      "vi": "cười nhạo"
+    },
+    {
+      "id": 9600196,
+      "tl": "pagsasalitain",
+      "vi": "nói"
+    },
+    {
+      "id": 9600197,
+      "tl": "pinag-register",
+      "vi": "đã đăng ký"
+    },
+    {
+      "id": 9600198,
+      "tl": "patutulugin",
+      "vi": "đưa vào giấc ngủ"
+    },
+    {
+      "id": 9600199,
+      "tl": "pinagwawalis",
+      "vi": "quét dọn"
+    },
+    {
+      "id": 9600200,
+      "tl": "pasusuin",
+      "vi": "cho con bú"
+    },
+    {
+      "id": 9600201,
+      "tl": "pinaiiyak",
+      "vi": "làm để khóc"
+    },
+    {
+      "id": 9600202,
+      "tl": "pinag-aaral",
+      "vi": "đang được nghiên cứu"
+    },
+    {
+      "id": 9600203,
+      "tl": "paghintayin",
+      "vi": "chờ đã"
+    },
+    {
+      "id": 9600204,
+      "tl": "paliligayahin",
+      "vi": "hãy hạnh phúc"
+    },
+    {
+      "id": 9600205,
+      "tl": "pinagsusulat",
+      "vi": "viết"
+    },
+    {
+      "id": 9600206,
+      "tl": "patakutin",
+      "vi": "sợ hãi"
+    },
+    {
+      "id": 9600207,
+      "tl": "pinapaghugas",
+      "vi": "rửa sạch"
+    },
+    {
+      "id": 9600209,
+      "tl": "pinababasa",
+      "vi": "đang được đọc"
+    },
+    {
+      "id": 9600210,
+      "tl": "pababalikin",
+      "vi": "sẽ được trả lại"
+    },
+    {
+      "id": 9600211,
+      "tl": "pinagugulat",
+      "vi": "ngạc nhiên"
+    },
+    {
+      "id": 9600212,
+      "tl": "pinagtatrabaho",
+      "vi": "có việc làm"
+    },
+    {
+      "id": 9600213,
+      "tl": "pakantahin",
+      "vi": "hát"
+    },
+    {
+      "id": 9600214,
+      "tl": "palungkotin",
+      "vi": "làm buồn"
+    },
+    {
+      "id": 9600215,
+      "tl": "pinapapila",
+      "vi": "xếp hàng"
+    },
+    {
+      "id": 9600216,
+      "tl": "paglaruin",
+      "vi": "chơi"
+    },
+    {
+      "id": 9600217,
+      "tl": "pagpapaliwanagin",
+      "vi": "giải thích"
+    },
+    {
+      "id": 9600218,
+      "tl": "pinakakain",
+      "vi": "cho ăn"
+    },
+    {
+      "id": 9600219,
+      "tl": "pinagsasalita",
+      "vi": "nói"
+    },
+    {
+      "id": 9600220,
+      "tl": "patawagan",
+      "vi": "gọi"
+    },
+    {
+      "id": 9600221,
+      "tl": "pinagagalit",
+      "vi": "tức giận"
+    },
+    {
+      "id": 9600222,
+      "tl": "pinaglilinis",
+      "vi": "làm sạch"
+    },
+    {
+      "id": 9600223,
+      "tl": "pinapakikinig",
+      "vi": "nghe"
+    },
+    {
+      "id": 9600224,
+      "tl": "pinapahinga",
+      "vi": "nghỉ ngơi"
+    },
+    {
+      "id": 9600225,
+      "tl": "panuorin",
+      "vi": "xem"
+    },
+    {
+      "id": 9600226,
+      "tl": "pabayarin",
+      "vi": "được trả tiền"
+    },
+    {
+      "id": 9600227,
+      "tl": "pinabubuti",
+      "vi": "được cải thiện"
+    },
+    {
+      "id": 9600228,
+      "tl": "paghandain",
+      "vi": "chuẩn bị"
+    },
+    {
+      "id": 9600229,
+      "tl": "pinadadala",
+      "vi": "đã gửi"
+    },
+    {
+      "id": 9600230,
+      "tl": "pagisingin",
+      "vi": "thức dậy"
+    },
+    {
+      "id": 9600231,
+      "tl": "pinapapunta",
+      "vi": "đã gửi"
+    },
+    {
+      "id": 9600232,
+      "tl": "papiliin",
+      "vi": "chọn"
+    },
+    {
+      "id": 9600233,
+      "tl": "patitiwalain",
+      "vi": "tin tưởng"
+    },
+    {
+      "id": 9600234,
+      "tl": "ipatahi",
+      "vi": "may"
+    },
+    {
+      "id": 9600235,
+      "tl": "ipinabili",
+      "vi": "đã mua"
+    },
+    {
+      "id": 9600236,
+      "tl": "ipinareserba",
+      "vi": "dành riêng"
+    },
+    {
+      "id": 9600237,
+      "tl": "ipaaayos",
+      "vi": "sẽ được sửa"
+    },
+    {
+      "id": 9600238,
+      "tl": "ipinagawa",
+      "vi": "xong"
+    },
+    {
+      "id": 9600239,
+      "tl": "ipinahanda",
+      "vi": "chuẩn bị sẵn sàng"
+    },
+    {
+      "id": 9600240,
+      "tl": "ipaluluto",
+      "vi": "nấu ăn"
+    },
+    {
+      "id": 9600241,
+      "tl": "ipabasa",
+      "vi": "đọc"
+    },
+    {
+      "id": 9600242,
+      "tl": "ipinahanap",
+      "vi": "được yêu cầu tìm"
+    },
+    {
+      "id": 9600243,
+      "tl": "ipinasara",
+      "vi": "tắt"
+    },
+    {
+      "id": 9600244,
+      "tl": "ipinasasagot",
+      "vi": "đã trả lời"
+    },
+    {
+      "id": 9600245,
+      "tl": "ipaayos",
+      "vi": "sửa chữa"
+    },
+    {
+      "id": 9600246,
+      "tl": "ipinalilinis",
+      "vi": "làm sạch"
+    },
+    {
+      "id": 9600247,
+      "tl": "ipahatid",
+      "vi": "giao hàng"
+    },
+    {
+      "id": 9600248,
+      "tl": "ipasundo",
+      "vi": "nhặt lên"
+    },
+    {
+      "id": 9600249,
+      "tl": "ipinadadala",
+      "vi": "đã gửi"
+    },
+    {
+      "id": 9600250,
+      "tl": "ipaluto",
+      "vi": "nấu ăn"
+    },
+    {
+      "id": 9600251,
+      "tl": "ipalalaba",
+      "vi": "rửa"
+    },
+    {
+      "id": 9600252,
+      "tl": "ipawalis",
+      "vi": "quét"
+    },
+    {
+      "id": 9600253,
+      "tl": "ipabukas",
+      "vi": "mở"
+    },
+    {
+      "id": 9600254,
+      "tl": "ipinasulat",
+      "vi": "bằng văn bản"
+    },
+    {
+      "id": 9600255,
+      "tl": "ipatingin",
+      "vi": "hãy nhìn"
+    },
+    {
+      "id": 9600256,
+      "tl": "ipinalagay",
+      "vi": "giả định"
+    },
+    {
+      "id": 9600257,
+      "tl": "ipaprint",
+      "vi": "in"
+    },
+    {
+      "id": 9600258,
+      "tl": "ipinalagda",
+      "vi": "đã ký"
+    },
+    {
+      "id": 9600259,
+      "tl": "ipapatay",
+      "vi": "sẽ bị giết"
+    },
+    {
+      "id": 9600260,
+      "tl": "ipinaalaga",
+      "vi": "chăm sóc"
+    },
+    {
+      "id": 9600261,
+      "tl": "ipacheck",
+      "vi": "kiểm tra"
+    },
+    {
+      "id": 9600262,
+      "tl": "ipinahugas",
+      "vi": "rửa sạch"
+    },
+    {
+      "id": 9600263,
+      "tl": "ipahanda",
+      "vi": "chuẩn bị"
+    },
+    {
+      "id": 9600264,
+      "tl": "ipalabas",
+      "vi": "phát hành"
+    },
+    {
+      "id": 9600265,
+      "tl": "ipinapintura",
+      "vi": "sơn"
+    },
+    {
+      "id": 9600266,
+      "tl": "ipakain",
+      "vi": "thức ăn"
+    },
+    {
+      "id": 9600267,
+      "tl": "ipinakuha",
+      "vi": "lấy"
+    },
+    {
+      "id": 9600268,
+      "tl": "ipinabalot",
+      "vi": "bọc"
+    },
+    {
+      "id": 9600269,
+      "tl": "ipadilig",
+      "vi": "tưới nước cho nó"
+    },
+    {
+      "id": 9600270,
+      "tl": "ipapasa",
+      "vi": "sẽ vượt qua"
+    },
+    {
+      "id": 9600271,
+      "tl": "ipinabukas",
+      "vi": "đã mở"
+    },
+    {
+      "id": 9600272,
+      "tl": "ipaitabi",
+      "vi": "đặt sang một bên"
+    },
+    {
+      "id": 9600273,
+      "tl": "ipinapili",
+      "vi": "đã chọn"
+    },
+    {
+      "id": 9600274,
+      "tl": "ipanpasok",
+      "vi": "nhập"
+    },
+    {
+      "id": 9600276,
+      "tl": "ipagupit",
+      "vi": "đi cắt tóc"
+    },
+    {
+      "id": 9600277,
+      "tl": "ipabilang",
+      "vi": "bao gồm"
+    },
+    {
+      "id": 9600278,
+      "tl": "ipinasabit",
+      "vi": "gác máy"
+    },
+    {
+      "id": 9600279,
+      "tl": "nagpapa-check up",
+      "vi": "kiểm tra"
+    },
+    {
+      "id": 9600280,
+      "tl": "magpapaturo",
+      "vi": "sẽ dạy"
+    },
+    {
+      "id": 9600281,
+      "tl": "nagpapaturo",
+      "vi": "giảng dạy"
+    },
+    {
+      "id": 9600282,
+      "tl": "nagpaluto",
+      "vi": "nấu chín"
+    },
+    {
+      "id": 9600283,
+      "tl": "nagpapatayo",
+      "vi": "dựng lên"
+    },
+    {
+      "id": 9600284,
+      "tl": "nagpagupit",
+      "vi": "đã cắt tóc"
+    },
+    {
+      "id": 9600285,
+      "tl": "magpapatulong",
+      "vi": "sẽ giúp"
+    },
+    {
+      "id": 9600286,
+      "tl": "nagpamasahe",
+      "vi": "đi mát-xa"
+    },
+    {
+      "id": 9600287,
+      "tl": "nagpabili",
+      "vi": "đã mua hàng"
+    },
+    {
+      "id": 9600289,
+      "tl": "magpapacheck-up",
+      "vi": "sẽ kiểm tra"
+    },
+    {
+      "id": 9600290,
+      "tl": "magpatulong",
+      "vi": "nhận trợ giúp"
+    },
+    {
+      "id": 9600291,
+      "tl": "nagpatahi",
+      "vi": "khâu vá"
+    },
+    {
+      "id": 9600292,
+      "tl": "nagpapaayos",
+      "vi": "sửa chữa"
+    },
+    {
+      "id": 9600293,
+      "tl": "magpapagawa",
+      "vi": "sẽ làm"
+    },
+    {
+      "id": 9600294,
+      "tl": "magpakanta",
+      "vi": "hát"
+    },
+    {
+      "id": 9600295,
+      "tl": "nagpahanda",
+      "vi": "chuẩn bị sẵn sàng"
+    },
+    {
+      "id": 9600296,
+      "tl": "magpaggawa",
+      "vi": "làm việc"
+    },
+    {
+      "id": 9600297,
+      "tl": "nagpapaliwanag",
+      "vi": "giải thích"
+    },
+    {
+      "id": 9600298,
+      "tl": "nagpababantay",
+      "vi": "canh chừng"
+    },
+    {
+      "id": 9600299,
+      "tl": "nagpatawag",
+      "vi": "được triệu tập"
+    },
+    {
+      "id": 9600300,
+      "tl": "nagpapunta",
+      "vi": "đang đi"
+    },
+    {
+      "id": 9600301,
+      "tl": "nagpaayos",
+      "vi": "đã sửa chữa"
+    },
+    {
+      "id": 9600302,
+      "tl": "nagpareserba",
+      "vi": "đã đặt chỗ"
+    },
+    {
+      "id": 9600303,
+      "tl": "nagpapakuha",
+      "vi": "chụp ảnh"
+    },
+    {
+      "id": 9600304,
+      "tl": "magpayo",
+      "vi": "đưa ra lời khuyên"
+    },
+    {
+      "id": 9600305,
+      "tl": "nagpapintura",
+      "vi": "bức tranh"
+    },
+    {
+      "id": 9600306,
+      "tl": "nagpalinis",
+      "vi": "dọn dẹp"
+    },
+    {
+      "id": 9600307,
+      "tl": "magpapadala",
+      "vi": "sẽ gửi"
+    },
+    {
+      "id": 9600308,
+      "tl": "nagpapasagawa",
+      "vi": "tiến hành"
+    },
+    {
+      "id": 9600309,
+      "tl": "nagpapaalala",
+      "vi": "nhắc nhở"
+    },
+    {
+      "id": 9600310,
+      "tl": "nagpatulong",
+      "vi": "đã giúp"
+    },
+    {
+      "id": 9600311,
+      "tl": "magpacheck",
+      "vi": "được kiểm tra"
+    },
+    {
+      "id": 9600312,
+      "tl": "nagpadeliver",
+      "vi": "giao hàng"
+    },
+    {
+      "id": 9600313,
+      "tl": "nagpalaba",
+      "vi": "đã giặt đồ"
+    },
+    {
+      "id": 9600314,
+      "tl": "nagpapaalaga",
+      "vi": "quan tâm"
+    },
+    {
+      "id": 9600315,
+      "tl": "magpapabukas",
+      "vi": "sẽ mở"
+    },
+    {
+      "id": 9600316,
+      "tl": "nagpabalot",
+      "vi": "gói lại"
+    },
+    {
+      "id": 9600317,
+      "tl": "magpasulat",
+      "vi": "viết"
+    },
+    {
+      "id": 9600318,
+      "tl": "nagpakulay",
+      "vi": "tô màu"
+    },
+    {
+      "id": 9600319,
+      "tl": "magpapagising",
+      "vi": "thức dậy"
+    },
+    {
+      "id": 9600320,
+      "tl": "patingnan",
+      "vi": "để tôi xem"
+    },
+    {
+      "id": 9600321,
+      "tl": "papalitan",
+      "vi": "sẽ được thay thế"
+    },
+    {
+      "id": 9600322,
+      "tl": "papipirmahan",
+      "vi": "được ký kết"
+    },
+    {
+      "id": 9600323,
+      "tl": "patatatakan",
+      "vi": "sẽ được niêm phong"
+    },
+    {
+      "id": 9600324,
+      "tl": "patulungan",
+      "vi": "giúp đỡ"
+    },
+    {
+      "id": 9600325,
+      "tl": "pabantayan",
+      "vi": "trông chừng"
+    },
+    {
+      "id": 9600326,
+      "tl": "papunasan",
+      "vi": "lau"
+    },
+    {
+      "id": 9600327,
+      "tl": "pahugasan",
+      "vi": "rửa"
+    },
+    {
+      "id": 9600328,
+      "tl": "pabuksan",
+      "vi": "mở"
+    },
+    {
+      "id": 9600329,
+      "tl": "patikman",
+      "vi": "nếm thử nó"
+    },
+    {
+      "id": 9600330,
+      "tl": "pinapirmahan",
+      "vi": "đã ký"
+    },
+    {
+      "id": 9600331,
+      "tl": "pinapagasulinahan",
+      "vi": "diễn tập"
+    },
+    {
+      "id": 9600332,
+      "tl": "patutulungan",
+      "vi": "để giúp đỡ"
+    },
+    {
+      "id": 9600333,
+      "tl": "pinapasamahan",
+      "vi": "đi kèm"
+    },
+    {
+      "id": 9600334,
+      "tl": "pinababuksan",
+      "vi": "đang được mở"
+    },
+    {
+      "id": 9600335,
+      "tl": "patignan",
+      "vi": "nhìn"
+    },
+    {
+      "id": 9600336,
+      "tl": "pawawalisan",
+      "vi": "quét"
+    },
+    {
+      "id": 9600337,
+      "tl": "pinabantayan",
+      "vi": "canh gác"
+    },
+    {
+      "id": 9600338,
+      "tl": "papinturahan",
+      "vi": "bức tranh"
+    },
+    {
+      "id": 9600339,
+      "tl": "palilinis",
+      "vi": "dọn dẹp"
+    },
+    {
+      "id": 9600340,
+      "tl": "paggasulinahan",
+      "vi": "thư từ"
+    },
+    {
+      "id": 9600341,
+      "tl": "pinatulungan",
+      "vi": "đã giúp"
+    },
+    {
+      "id": 9600342,
+      "tl": "paayusan",
+      "vi": "sửa chữa"
+    },
+    {
+      "id": 9600343,
+      "tl": "pinabubuksan",
+      "vi": "đang được mở"
+    },
+    {
+      "id": 9600345,
+      "tl": "pinababantayan",
+      "vi": "đã theo dõi"
+    },
+    {
+      "id": 9600346,
+      "tl": "pinapaayusan",
+      "vi": "đã sửa"
+    },
+    {
+      "id": 9600347,
+      "tl": "pinatatatakan",
+      "vi": "niêm phong"
+    },
+    {
+      "id": 9600348,
+      "tl": "pasamahan",
+      "vi": "hộ tống"
+    },
+    {
+      "id": 9600358,
+      "tl": "pagsalubong",
+      "vi": "chào mừng"
+    },
+    {
+      "id": 9600361,
+      "tl": "pagbubuntis",
+      "vi": "mang thai"
+    },
+    {
+      "id": 9600366,
+      "tl": "pagdedekorasyon",
+      "vi": "trang trí"
+    },
+    {
+      "id": 9600370,
+      "tl": "pagtulong",
+      "vi": "giúp đỡ"
+    },
+    {
+      "id": 9600374,
+      "tl": "pagbabayad",
+      "vi": "thanh toán"
+    },
+    {
+      "id": 9600376,
+      "tl": "pagbubukas",
+      "vi": "khai mạc"
+    },
+    {
+      "id": 9600377,
+      "tl": "pagsasara",
+      "vi": "đóng cửa"
+    },
+    {
+      "id": 9600378,
+      "tl": "pamimili",
+      "vi": "mua sắm"
+    },
+    {
+      "id": 9600379,
+      "tl": "pagtitinda",
+      "vi": "bán"
+    },
+    {
+      "id": 9600382,
+      "tl": "pagsasagot",
+      "vi": "trả lời"
+    },
+    {
+      "id": 9600384,
+      "tl": "pag-upo",
+      "vi": "ngồi xuống"
+    },
+    {
+      "id": 9600385,
+      "tl": "pagluhod",
+      "vi": "quỳ gối"
+    },
+    {
+      "id": 9600387,
+      "tl": "pagpila",
+      "vi": "xếp hàng"
+    },
+    {
+      "id": 9600388,
+      "tl": "pagsandal",
+      "vi": "nạc"
+    },
+    {
+      "id": 9600389,
+      "tl": "pagtalon",
+      "vi": "nhảy"
+    },
+    {
+      "id": 9600390,
+      "tl": "pagtawa",
+      "vi": "tiếng cười"
+    },
+    {
+      "id": 9600391,
+      "tl": "pag-iyak",
+      "vi": "khóc"
+    },
+    {
+      "id": 9600393,
+      "tl": "pagliligo",
+      "vi": "tắm rửa"
+    },
+    {
+      "id": 9600395,
+      "tl": "paghikab",
+      "vi": "ngáp"
+    },
+    {
+      "id": 9600396,
+      "tl": "pag-ubo",
+      "vi": "ho"
+    },
+    {
+      "id": 9600397,
+      "tl": "pagbahing",
+      "vi": "hắt hơi"
+    },
+    {
+      "id": 9600399,
+      "tl": "tagalaba",
+      "vi": "người thợ giặt"
+    },
+    {
+      "id": 9600400,
+      "tl": "tagakuha",
+      "vi": "người nhận"
+    },
+    {
+      "id": 9600402,
+      "tl": "tagabantay",
+      "vi": "thủ môn"
+    },
+    {
+      "id": 9600403,
+      "tl": "tagabili",
+      "vi": "người mua"
+    },
+    {
+      "id": 9600405,
+      "tl": "tagasagot",
+      "vi": "bị đơn"
+    },
+    {
+      "id": 9600406,
+      "tl": "tagapakinig",
+      "vi": "khán giả"
+    },
+    {
+      "id": 9600408,
+      "tl": "tagapagtanggol",
+      "vi": "người bảo vệ"
+    },
+    {
+      "id": 9600409,
+      "tl": "tagapagsalita",
+      "vi": "loa"
+    },
+    {
+      "id": 9600411,
+      "tl": "tagapagligtas",
+      "vi": "vị cứu tinh"
+    },
+    {
+      "id": 9600412,
+      "tl": "tagakolekta",
+      "vi": "người sưu tầm"
+    },
+    {
+      "id": 9600413,
+      "tl": "tagaturo",
+      "vi": "giáo viên"
+    },
+    {
+      "id": 9600414,
+      "tl": "tagapahanda",
+      "vi": "người chuẩn bị"
+    },
+    {
+      "id": 9600415,
+      "tl": "tagapagmaneho",
+      "vi": "người lái xe"
+    },
+    {
+      "id": 9600416,
+      "tl": "tagasubaybay",
+      "vi": "người theo sau"
+    },
+    {
+      "id": 9600419,
+      "tl": "tagatanggap",
+      "vi": "người nhận"
+    },
+    {
+      "id": 9600420,
+      "tl": "tagapag-deliver",
+      "vi": "người giao hàng"
+    },
+    {
+      "id": 9600421,
+      "tl": "tagalinis",
+      "vi": "sạch hơn"
+    },
+    {
+      "id": 9600422,
+      "tl": "tagapangalaga",
+      "vi": "người giám hộ"
+    },
+    {
+      "id": 9600423,
+      "tl": "tagapamahagi",
+      "vi": "nhà phân phối"
+    },
+    {
+      "id": 9600424,
+      "tl": "tagatahi",
+      "vi": "thợ may"
+    },
+    {
+      "id": 9600426,
+      "tl": "tagasuporta",
+      "vi": "người ủng hộ"
+    },
+    {
+      "id": 9600427,
+      "tl": "tagahugas",
+      "vi": "máy giặt"
+    },
+    {
+      "id": 9600428,
+      "tl": "tagasulat",
+      "vi": "nhà văn"
+    },
+    {
+      "id": 9600429,
+      "tl": "tagasuri",
+      "vi": "giám khảo"
+    },
+    {
+      "id": 9600430,
+      "tl": "tagapagtanim",
+      "vi": "người trồng trọt"
+    },
+    {
+      "id": 9600431,
+      "tl": "tagahakot",
+      "vi": "người vận chuyển"
+    },
+    {
+      "id": 9600432,
+      "tl": "tagabukas",
+      "vi": "cái mở đầu"
+    },
+    {
+      "id": 9600434,
+      "tl": "tagapangatawan",
+      "vi": "đại diện"
+    },
+    {
+      "id": 9600435,
+      "tl": "tagapatahan",
+      "vi": "kẻ sát nhân"
+    },
+    {
+      "id": 9600436,
+      "tl": "tagabilang",
+      "vi": "nhân viên kế toán"
+    },
+    {
+      "id": 9600437,
+      "tl": "tagatimpla",
+      "vi": "người nấu bia"
+    },
+    {
+      "id": 9600438,
+      "tl": "tagapulot",
+      "vi": "người nhặt đồ"
+    },
+    {
+      "id": 9600439,
+      "tl": "tagapatay",
+      "vi": "kẻ sát nhân"
+    },
+    {
+      "id": 9600440,
+      "tl": "tagapaalala",
+      "vi": "nhắc nhở"
+    },
+    {
+      "id": 9600441,
+      "tl": "hiram",
+      "vi": "mượn"
+    },
+    {
+      "id": 9600445,
+      "tl": "basa",
+      "vi": "ướt"
+    },
+    {
+      "id": 9600448,
+      "tl": "pakinig",
+      "vi": "lắng nghe"
+    },
+    {
+      "id": 9600449,
+      "tl": "panood",
+      "vi": "xem"
+    },
+    {
+      "id": 9600452,
+      "tl": "tikim",
+      "vi": "hương vị"
+    },
+    {
+      "id": 9600456,
+      "tl": "abot",
+      "vi": "đạt"
+    },
+    {
+      "id": 9600460,
+      "tl": "kahirapan, katamaran",
+      "vi": "nghèo đói, lười biếng"
+    },
+    {
+      "id": 9600461,
+      "tl": "karunungan, kayamanan",
+      "vi": "trí tuệ, sự giàu có"
+    },
+    {
+      "id": 9600463,
+      "tl": "kalusugan, kayamanan",
+      "vi": "sức khỏe, sự giàu có"
+    },
+    {
+      "id": 9600464,
+      "tl": "kagalingan",
+      "vi": "hạnh phúc"
+    },
+    {
+      "id": 9600465,
+      "tl": "kalinisan",
+      "vi": "sự sạch sẽ"
+    },
+    {
+      "id": 9600468,
+      "tl": "kaunlaran",
+      "vi": "phát triển"
+    },
+    {
+      "id": 9600470,
+      "tl": "katotohanan, kalayaan",
+      "vi": "sự thật, tự do"
+    },
+    {
+      "id": 9600473,
+      "tl": "kapasyensiyahan",
+      "vi": "công suất"
+    },
+    {
+      "id": 9600477,
+      "tl": "katahimikan",
+      "vi": "im lặng"
+    },
+    {
+      "id": 9600478,
+      "tl": "kababaang-loob",
+      "vi": "khiêm tốn"
+    },
+    {
+      "id": 9600480,
+      "tl": "kaligtasan",
+      "vi": "an toàn"
+    },
+    {
+      "id": 9600484,
+      "tl": "katamisan",
+      "vi": "vị ngọt"
+    },
+    {
+      "id": 9600485,
+      "tl": "kapaitan",
+      "vi": "sự cay đắng"
+    },
+    {
+      "id": 9600486,
+      "tl": "kaalatan",
+      "vi": "độ mặn"
+    },
+    {
+      "id": 9600487,
+      "tl": "kagutuman",
+      "vi": "đói"
+    },
+    {
+      "id": 9600488,
+      "tl": "kauhawan, karunungan",
+      "vi": "khát, trí tuệ"
+    },
+    {
+      "id": 9600489,
+      "tl": "kalayuan",
+      "vi": "khoảng cách"
+    },
+    {
+      "id": 9600490,
+      "tl": "kalapitan",
+      "vi": "sự gần gũi"
+    },
+    {
+      "id": 9600491,
+      "tl": "kaitaasan",
+      "vi": "chiều cao"
+    },
+    {
+      "id": 9600492,
+      "tl": "kalaliman",
+      "vi": "độ sâu"
+    },
+    {
+      "id": 9600494,
+      "tl": "kaliitan",
+      "vi": "sự nhỏ bé"
+    },
+    {
+      "id": 9600496,
+      "tl": "kaliwanagan",
+      "vi": "sự rõ ràng"
+    },
+    {
+      "id": 9600497,
+      "tl": "kainitan",
+      "vi": "nhiệt"
+    },
+    {
+      "id": 9600498,
+      "tl": "kalumaan",
+      "vi": "cổ xưa"
+    },
+    {
+      "id": 9600499,
+      "tl": "kabaguhan",
+      "vi": "sự mới mẻ"
+    },
+    {
+      "id": 9600501,
+      "tl": "kadalian",
+      "vi": "dễ dàng"
+    },
+    {
+      "id": 9600502,
+      "tl": "kaiklian",
+      "vi": "ngắn gọn"
+    },
+    {
+      "id": 9600503,
+      "tl": "kahabaan",
+      "vi": "chiều dài"
+    },
+    {
+      "id": 9600505,
+      "tl": "malinis na malinis",
+      "vi": "sạch sẽ"
+    },
+    {
+      "id": 9600506,
+      "tl": "sariwang-sariwa",
+      "vi": "tươi"
+    },
+    {
+      "id": 9600507,
+      "tl": "murang-mura",
+      "vi": "rẻ-rẻ"
+    },
+    {
+      "id": 9600508,
+      "tl": "masipag na masipag",
+      "vi": "chăm chỉ làm việc chăm chỉ"
+    },
+    {
+      "id": 9600509,
+      "tl": "tahimik na tahimik",
+      "vi": "yên tĩnh yên tĩnh"
+    },
+    {
+      "id": 9600510,
+      "tl": "simpleng-simple",
+      "vi": "đơn giản-đơn giản"
+    },
+    {
+      "id": 9600511,
+      "tl": "sikat na sikat",
+      "vi": "rất nổi tiếng"
+    },
+    {
+      "id": 9600512,
+      "tl": "angkop na angkop",
+      "vi": "phù hợp phù hợp"
+    },
+    {
+      "id": 9600513,
+      "tl": "madaling-madali",
+      "vi": "dễ dàng"
+    },
+    {
+      "id": 9600514,
+      "tl": "maagang-maaga",
+      "vi": "sớm"
+    },
+    {
+      "id": 9600515,
+      "tl": "bagung-bago",
+      "vi": "hoàn toàn mới"
+    },
+    {
+      "id": 9600516,
+      "tl": "maunlad na maunlad",
+      "vi": "thịnh vượng thịnh vượng"
+    },
+    {
+      "id": 9600517,
+      "tl": "matamis na matamis",
+      "vi": "ngọt ngào ngọt ngào"
+    },
+    {
+      "id": 9600518,
+      "tl": "matapang na matapang",
+      "vi": "dũng cảm dũng cảm"
+    },
+    {
+      "id": 9600519,
+      "tl": "mainit na mainit",
+      "vi": "nóng nóng"
+    },
+    {
+      "id": 9600520,
+      "tl": "malamig na malamig",
+      "vi": "lạnh lạnh"
+    },
+    {
+      "id": 9600521,
+      "tl": "lumang-luma",
+      "vi": "rất cũ"
+    },
+    {
+      "id": 9600522,
+      "tl": "mabuting-mabuti",
+      "vi": "tốt-tốt"
+    },
+    {
+      "id": 9600523,
+      "tl": "masiglang-masigla",
+      "vi": "một cách hăng hái"
+    },
+    {
+      "id": 9600524,
+      "tl": "makulay na makulay",
+      "vi": "Đầy màu sắc"
+    },
+    {
+      "id": 9600525,
+      "tl": "mahabang-mahaba",
+      "vi": "lâu dài"
+    },
+    {
+      "id": 9600526,
+      "tl": "maliit na maliit",
+      "vi": "nhỏ xíu"
+    },
+    {
+      "id": 9600527,
+      "tl": "mataas na mataas",
+      "vi": "cao cao"
+    },
+    {
+      "id": 9600528,
+      "tl": "malalim na malalim",
+      "vi": "sâu sâu"
+    },
+    {
+      "id": 9600529,
+      "tl": "basang-basa",
+      "vi": "ướt sũng"
+    },
+    {
+      "id": 9600530,
+      "tl": "tuyung-tuyo",
+      "vi": "rất khô"
+    },
+    {
+      "id": 9600531,
+      "tl": "malawak na malawak",
+      "vi": "rộng rộng"
+    },
+    {
+      "id": 9600532,
+      "tl": "matabang-mataba",
+      "vi": "béo"
+    },
+    {
+      "id": 9600533,
+      "tl": "payat na payat",
+      "vi": "gầy gầy"
+    },
+    {
+      "id": 9600534,
+      "tl": "matalinong-matalino",
+      "vi": "thông minh-thông minh"
+    },
+    {
+      "id": 9600535,
+      "tl": "tamad na tamad",
+      "vi": "lười biếng lười biếng"
+    },
+    {
+      "id": 9600536,
+      "tl": "abalang-abala",
+      "vi": "bận rộn"
+    },
+    {
+      "id": 9600537,
+      "tl": "masayang-masaya",
+      "vi": "rất hạnh phúc"
+    },
+    {
+      "id": 9600538,
+      "tl": "malungkot na malungkot",
+      "vi": "buồn buồn"
+    },
+    {
+      "id": 9600539,
+      "tl": "maasim na maasim",
+      "vi": "chua chua"
+    },
+    {
+      "id": 9600540,
+      "tl": "maalat na maalat",
+      "vi": "mặn mặn"
+    },
+    {
+      "id": 9600541,
+      "tl": "maanghang na maanghang",
+      "vi": "cay cay"
+    },
+    {
+      "id": 9600542,
+      "tl": "mabangong-mabango",
+      "vi": "thơm"
+    },
+    {
+      "id": 9600543,
+      "tl": "mahal na mahal",
+      "vi": "rất thân yêu"
+    },
+    {
+      "id": 9600544,
+      "tl": "puting-puti",
+      "vi": "trắng-trắng"
+    },
+    {
+      "id": 9600545,
+      "tl": "madilim na madilim",
+      "vi": "bóng tối tối tăm"
+    },
+    {
+      "id": 9600546,
+      "tl": "malambot na malambot",
+      "vi": "mềm mềm"
+    },
+    {
+      "id": 9600547,
+      "tl": "matigas na matigas",
+      "vi": "cứng cứng"
+    },
+    {
+      "id": 9600548,
+      "tl": "parehung-pareho",
+      "vi": "giống hệt nhau"
+    },
+    {
+      "id": 9600549,
+      "tl": "ibang-iba",
+      "vi": "rất khác"
+    },
+    {
+      "id": 9600550,
+      "tl": "matalas na matalas",
+      "vi": "sắc nét"
+    },
+    {
+      "id": 9600551,
+      "tl": "malapit na malapit",
+      "vi": "rất gần"
+    },
+    {
+      "id": 9600552,
+      "tl": "malayung-malayo",
+      "vi": "rất xa"
+    },
+    {
+      "id": 9600553,
+      "tl": "maikling-maikli",
+      "vi": "ngắn-ngắn"
+    },
+    {
+      "id": 9600554,
+      "tl": "magandang-maganda",
+      "vi": "đẹp"
+    },
+    {
+      "id": 9600555,
+      "tl": "Makipagkamay ka sa kasosyo mo.",
+      "vi": "Bắt tay với đối tác của bạn."
+    },
+    {
+      "id": 9600556,
+      "tl": "Gusto niyang makipagkaibigan sa mga bagong katrabaho.",
+      "vi": "Anh ấy muốn kết bạn với những đồng nghiệp mới."
+    },
+    {
+      "id": 9600557,
+      "tl": "Nakikipag-usap ang direktor sa mga empleyado.",
+      "vi": "Giám đốc nói chuyện với nhân viên."
+    },
+    {
+      "id": 9600558,
+      "tl": "Makipagkita ako sa boss para mag-leave.",
+      "vi": "Tôi sẽ gặp ông chủ để nghỉ phép."
+    },
+    {
+      "id": 9600559,
+      "tl": "Nakikipag-usap kami tungkol sa biyahe sa hinaharap.",
+      "vi": "Chúng ta đang nói về chuyến đi trong tương lai."
+    },
+    {
+      "id": 9600560,
+      "tl": "Nakipagkamay siya sa lahat ng miyembro ng koponan.",
+      "vi": "Anh ấy bắt tay tất cả các thành viên trong nhóm."
+    },
+    {
+      "id": 9600561,
+      "tl": "Ipinaglulaba ng nanay ang buong pamilya.",
+      "vi": "Mẹ giặt đồ cho cả nhà."
+    },
+    {
+      "id": 9600562,
+      "tl": "Nagpapatahi ang nanay ko ng áo dài sa patahian.",
+      "vi": "Mẹ tôi may áo dài trong phòng may."
+    },
+    {
+      "id": 9600563,
+      "tl": "Magpapaturo ako sa nanay kong mag-alaga ng bata.",
+      "vi": "Tôi sẽ dạy mẹ cách chăm sóc con."
+    },
+    {
+      "id": 9600564,
+      "tl": "Nagpabili ang ate sa kanya ng kakanin.",
+      "vi": "Em gái anh ấy đã mua cho anh ấy thứ gì đó để ăn."
+    },
+    {
+      "id": 9600565,
+      "tl": "Nagpadala si Anita ng pasalubong.",
+      "vi": "Anita đã gửi lời chào."
+    },
+    {
+      "id": 9600566,
+      "tl": "Magpapacheck-up ako ng mata sa doktor.",
+      "vi": "Tôi sẽ đi khám mắt với bác sĩ."
+    },
+    {
+      "id": 9600567,
+      "tl": "Nagpatahi siya ng damit sa modista.",
+      "vi": "Cô ấy may quần áo ở tiệm may."
+    },
+    {
+      "id": 9600568,
+      "tl": "Nagpapaayos kami ng kotse.",
+      "vi": "Chúng tôi đang sửa một chiếc ô tô."
+    },
+    {
+      "id": 9600569,
+      "tl": "Magpapagawa ng mesa ang tatay sa karpintero.",
+      "vi": "Cha sẽ nhờ thợ mộc đóng một cái bàn."
+    },
+    {
+      "id": 9600570,
+      "tl": "Magpakanta ka sa kanya ng isang kanta.",
+      "vi": "Hát cho anh nghe một bài hát."
+    },
+    {
+      "id": 9600571,
+      "tl": "Nagpahanda sila sa amin ng pagkain.",
+      "vi": "Họ chuẩn bị thức ăn cho chúng tôi."
+    },
+    {
+      "id": 9600572,
+      "tl": "Huwag mo siyang paggawin ng bagay na iyon.",
+      "vi": "Đừng bắt anh ấy làm thế."
+    },
+    {
+      "id": 9600573,
+      "tl": "Nagpabili ako ng diyaryo sa bunsong kapatid ko.",
+      "vi": "Tôi đã mua một tờ báo từ em trai út của tôi."
+    },
+    {
+      "id": 9600574,
+      "tl": "Nagpapaliwanag siya ng leksyon sa guro.",
+      "vi": "Anh ấy đang giải thích một bài học cho giáo viên."
+    },
+    {
+      "id": 9600575,
+      "tl": "Nagpababantay kami ng bahay sa kapitbahay.",
+      "vi": "Chúng tôi trông nhà hàng xóm."
+    },
+    {
+      "id": 9600576,
+      "tl": "Nagpatawag siya ng taksi sa receptionist.",
+      "vi": "Anh gọi nhân viên tiếp tân gọi taxi."
+    },
+    {
+      "id": 9600577,
+      "tl": "Pinapunta ako ng nanay sa palengke.",
+      "vi": "Mẹ đưa tôi đi chợ."
+    },
+    {
+      "id": 9600578,
+      "tl": "Nagpaayos ako ng ilaw sa elektrisyan.",
+      "vi": "Tôi đã nhờ thợ điện sửa đèn."
+    },
+    {
+      "id": 9600579,
+      "tl": "Nagpareserba sila sa amin ng upuan.",
+      "vi": "Họ đã dành chỗ cho chúng tôi."
+    },
+    {
+      "id": 9600580,
+      "tl": "Nagpapakuha siya ng litrato.",
+      "vi": "Anh ấy đang chụp ảnh."
+    },
+    {
+      "id": 9600581,
+      "tl": "Nagpabili ako ng tiket sa sine sa kaibigan ko.",
+      "vi": "Tôi đã mua vé xem phim từ bạn tôi."
+    },
+    {
+      "id": 9600582,
+      "tl": "Nagpapintura kami ng bahay.",
+      "vi": "Chúng tôi đang sơn một ngôi nhà."
+    },
+    {
+      "id": 9600583,
+      "tl": "Nagpalinis siya ng kuwarto sa bunsong kapatid niyang babae.",
+      "vi": "Anh dọn dẹp phòng của em gái út."
+    },
+    {
+      "id": 9600584,
+      "tl": "Magpapadala ako ng bagahe.",
+      "vi": "Tôi sẽ gửi hành lý."
+    },
+    {
+      "id": 9600585,
+      "tl": "Pinahuhugasan ng nanay sa amin ang mga plato.",
+      "vi": "Mẹ rửa bát cho chúng tôi."
+    },
+    {
+      "id": 9600586,
+      "tl": "Nagpabili siya ng mga gamit sa kasambahay.",
+      "vi": "Anh ấy mua đồ từ người giúp việc."
+    },
+    {
+      "id": 9600587,
+      "tl": "Magpacheck ka ng assignment sa guro.",
+      "vi": "Kiểm tra bài tập với giáo viên."
+    },
+    {
+      "id": 9600588,
+      "tl": "Nagpaayos kami ng gripo sa tubero.",
+      "vi": "Chúng tôi nhờ thợ sửa ống nước sửa vòi nước."
+    },
+    {
+      "id": 9600589,
+      "tl": "Nagpaluto siya ng espesyal na ulam sa chef.",
+      "vi": "Anh ấy đã nấu một món ăn đặc biệt cho đầu bếp."
+    },
+    {
+      "id": 9600590,
+      "tl": "Nagpadeliver ako ng pagkain.",
+      "vi": "Tôi giao đồ ăn."
+    },
+    {
+      "id": 9600591,
+      "tl": "Nagpalaba ang nanay ng kurtina sa labandera.",
+      "vi": "Mẹ giặt rèm ở tiệm giặt."
+    },
+    {
+      "id": 9600592,
+      "tl": "Nagpapaalaga siya ng anak sa yaya.",
+      "vi": "Cô chăm sóc con mình với một bảo mẫu."
+    },
+    {
+      "id": 9600593,
+      "tl": "Magpapabukas ako ng pinto sa locksmith.",
+      "vi": "Tôi sẽ bảo thợ khóa mở cửa."
+    },
+    {
+      "id": 9600594,
+      "tl": "Nagpabalot sila sa amin ng mga gamit.",
+      "vi": "Họ đóng gói mọi thứ cho chúng tôi."
+    },
+    {
+      "id": 9600595,
+      "tl": "Nagpakulay kami ng buhok.",
+      "vi": "Chúng tôi đã nhuộm tóc."
+    },
+    {
+      "id": 9600596,
+      "tl": "Nagpahanda siya ng party sa mga kaibigan.",
+      "vi": "Anh ấy đã chuẩn bị một bữa tiệc với bạn bè."
+    },
+    {
+      "id": 9600597,
+      "tl": "Magpapagising ako sa nanay bukas ng umaga.",
+      "vi": "Sáng mai con sẽ đánh thức mẹ dậy."
+    },
+    {
+      "id": 9600598,
+      "tl": "Pagamit ng CR.",
+      "vi": "Sử dụng CR."
+    },
+    {
+      "id": 9600599,
+      "tl": "Wastong Salin sa Filipino",
+      "vi": "Bản dịch tiếng Philipin chính xác"
+    }
   ]
 }
