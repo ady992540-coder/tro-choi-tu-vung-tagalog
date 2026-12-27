@@ -173,6 +173,19 @@ main { padding: 1.2rem 0 2rem; }
   cursor: default;
   opacity: .95;
 }
+
+/* Màu nền riêng cho từng cặp khi ghép đúng để dễ nhìn */
+.card.matched.pair-0 { background: #dbeafe; border-color: #2563eb; }
+.card.matched.pair-1 { background: #dcfce7; border-color: #16a34a; }
+.card.matched.pair-2 { background: #fef3c7; border-color: #ca8a04; }
+.card.matched.pair-3 { background: #ede9fe; border-color: #7c3aed; }
+.card.matched.pair-4 { background: #ffedd5; border-color: #ea580c; }
+.card.matched.pair-5 { background: #fce7f3; border-color: #db2777; }
+
+.card .tag.syn { background: var(--green); }
+.card .tag.ant { background: var(--red); }
+.card .text.syn-word { color: var(--green); font-weight: 700; }
+.card .text.ant-word { color: var(--red); font-weight: 700; }
 .card.matched::after {
   content: "✅";
   position: absolute;
