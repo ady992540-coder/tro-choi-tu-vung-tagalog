@@ -20,7 +20,8 @@
     learned: {},
     cursor: 0,
     deck: [],
-    sound: true
+    sound: true,
+    cau: []
   };
 
   var el = {
@@ -173,11 +174,25 @@
     return a;
   }
 
+  function pairsPerRound() {
+    return state.mode === "cau_ngu" ? 4 : PAIRS_PER_ROUND;
+  }
+
   function itemsForCurrentGroup() {
     if (!state.data) return [];
     if (state.mode === "tan_suat") {
       return (state.data.tan_suat || []).map(function (w) {
         return { id: w.id, tl: w.tl, vi: w.vi };
+      });
+    }
+    if (state.mode === "thanh_ngu") {
+      return (state.data.thanh_ngu || []).map(function (w) {
+        return { id: w.id, tl: w.tl, vi: w.vi };
+      });
+    }
+    if (state.mode === "cau_ngu") {
+      return (state.cau || []).map(function (c) {
+        return { id: c[0], vi: c[1], tl: c[2] };
       });
     }
     var list = state.data.tu.slice();
@@ -226,7 +241,7 @@
 
     var picked = [];
     var guard = 0;
-    while (picked.length < PAIRS_PER_ROUND && guard < state.deck.length * 3) {
+    while (picked.length < pairsPerRound() && guard < state.deck.length * 3) {
       if (state.cursor >= state.deck.length) {
         state.deck = shuffle(pool.map(function (it) { return it.id; }));
         state.cursor = 0;
@@ -251,6 +266,12 @@
       } else if (state.mode === "tu_vung" || state.mode === "tan_suat") {
         cards.push({ key: item.id + "-wvi", itemId: item.id, kind: "vvi", text: item.vi, tag: "NGHĨA VIỆT", pair: idx });
         cards.push({ key: item.id + "-wtl", itemId: item.id, kind: "vtl", text: item.tl, tag: "TAGALOG", pair: idx });
+      } else if (state.mode === "thanh_ngu") {
+        cards.push({ key: item.id + "-wvi", itemId: item.id, kind: "vvi", text: item.vi, tag: "NGHĨA VIỆT", pair: idx });
+        cards.push({ key: item.id + "-wtl", itemId: item.id, kind: "vtl", text: item.tl, tag: "THÀNH NGỮ", pair: idx });
+      } else if (state.mode === "cau_ngu") {
+        cards.push({ key: item.id + "-svi", itemId: item.id, kind: "svi", text: item.vi, tag: "CÂU VIỆT", pair: idx });
+        cards.push({ key: item.id + "-stl", itemId: item.id, kind: "stl", text: item.tl, tag: "CÂU TAGALOG", pair: idx });
       } else {
         // Chế độ 3: Tagalog ↔ Tagalog (đồng nghĩa / trái nghĩa)
         var syn = item.dong_nghia_tl || [];
@@ -273,8 +294,8 @@
 
   function cardClass(c) {
     var cls = "card";
-    if (c.kind === "vi" || c.kind === "vvi") cls += " vi";
-    else if (c.kind === "tl" || c.kind === "vtl") cls += " tl";
+    if (c.kind === "vi" || c.kind === "vvi" || c.kind === "svi") cls += " vi";
+    else if (c.kind === "tl" || c.kind === "vtl" || c.kind === "stl") cls += " tl";
     else if (c.kind === "ndef") cls += " ndef";
     else if (c.kind === "syn") cls += " syn";
     else if (c.kind === "ant") cls += " ant";
@@ -282,8 +303,8 @@
   }
 
   function tagClass(kind) {
-    if (kind === "vi" || kind === "vvi") return "vi";
-    if (kind === "tl" || kind === "vtl") return "tl";
+    if (kind === "vi" || kind === "vvi" || kind === "svi") return "vi";
+    if (kind === "tl" || kind === "vtl" || kind === "stl") return "tl";
     if (kind === "ndef") return "def";
     if (kind === "syn") return "syn";
     if (kind === "ant") return "ant";
@@ -291,6 +312,8 @@
   }
 
   function textClass(kind) {
+    if (kind === "svi") return "text sent-text";
+    if (kind === "stl") return "text sent-text tl-word";
     if (kind === "tl" || kind === "vtl") return "text tl-word";
     if (kind === "ndef") return "text def-text";
     if (kind === "syn") return "text syn-word";
@@ -362,7 +385,7 @@
         el.hint.textContent = "🟢 Đúng! " + (item ? item.tl + " = " + item.vi : "Ghép đúng");
       }
 
-      if (state.matched >= PAIRS_PER_ROUND) {
+      if (state.matched >= pairsPerRound()) {
         finishRound();
       }
     } else {
@@ -396,6 +419,14 @@
     for (var k = 0; k < ts.length; k++) {
       if (ts[k].id === id) return { tl: ts[k].tl, vi: ts[k].vi, is_word: true };
     }
+    var tn = state.data.thanh_ngu || [];
+    for (var m = 0; m < tn.length; m++) {
+      if (tn[m].id === id) return { tl: tn[m].tl, vi: tn[m].vi, is_word: true };
+    }
+    var cau = state.cau || [];
+    for (var n = 0; n < cau.length; n++) {
+      if (cau[n][0] === id) return { tl: cau[n][2], vi: cau[n][1], is_word: true };
+    }
     return null;
   }
 
@@ -416,7 +447,7 @@
     state.first = null;
     state.lock = false;
     el.winPanel.classList.add("hidden");
-    el.hint.textContent = "Chọn 2 thẻ tương ứng. Ghép xong 6 cặp là thắng ván.";
+    el.hint.textContent = "Chọn 2 thẻ tương ứng. Ghép xong " + pairsPerRound() + " cặp là thắng ván.";
     updateStats();
 
     var pairs = pickPairs();
@@ -513,10 +544,13 @@
 
   function init() {
     state.learned = loadLearned();
-    fetch("data.json")
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        state.data = data;
+    Promise.all([
+      fetch("data.json").then(function (r) { return r.json(); }),
+      fetch("cau.json").then(function (r) { return r.json(); }).catch(function () { return { cau: [] }; })
+    ])
+      .then(function (res) {
+        state.data = res[0];
+        state.cau = (res[1] && res[1].cau) || [];
         fillGroups();
         bindEvents();
         updateSoundBtn();
