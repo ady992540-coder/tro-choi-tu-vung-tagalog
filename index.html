@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Trò chơi từ vựng Tagalog: ghép cặp Việt - Tagalog hoặc Tagalog - giải thích bằng Tagalog, theo 95 chủ đề đời sống.">
-  <title>Trò ch</title>ơi từ vựng Tagalog</title>
+  <meta name="description" content="Trò chơi từ vựng Tagalog: 100 chủ đề, ghép cặp Việt - Tagalog, Tagalog - giải thích, đồng/trái nghĩa, câu song ngữ, thành ngữ. Chấm điểm thang 10.">
+  <title>Trò chơi từ vựng Tagalog</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="hero">
     <div class="wrap">
       <div class="eyebrow">🟢 HỌC TAGALOG BẰNG TRÒ CHƠI</div>
-      <h1>🎮 Trò chơi từ vựng Tagalog</h1></h1>
-      <p class="subtitle">95 chủ đề đời sống · ghép cặp Việt ↔ Tagalog hoặc Tagalog ↔ giải thích bằng Tagalog</p>
+      <h1>🎮 Trò chơi từ vựng Tagalog</h1>
+      <p class="subtitle">100 chủ đề đời sống · 7 chế độ chơi · chấm điểm thang 10</p>
       <div class="stats" aria-label="Thống kê">
-        <div class="stat"><span class="label">Điểm</span><span id="statScore" class="value">0</span></div>
+        <div class="stat"><span class="label">Điểm ván (thang 10)</span><span id="statScore" class="value">10.0</span></div>
+        <div class="stat"><span class="label">Điểm TB</span><span id="statAvg" class="value">–</span></div>
         <div class="stat"><span class="label">Đã ghép</span><span id="statMatched" class="value">0</span></div>
-        <div class="stat"><span class="label">Chuỗi đúng</span><span id="statStreak" class="value">0</span></div>
         <div class="stat"><span class="label">Thời gian</span><span id="statTime" class="value">00:00</span></div>
       </div>
     </div>
@@ -26,41 +26,49 @@
     <section class="panel" aria-label="Điều khiển">
       <div class="row">
         <label class="field">
-          <span>🔵 Chọn nhóm ch</span>ủ đề</span>
+          <span>🔵 Bước 1 · Chọn nhóm</span>
           <select id="groupSelect"></select>
         </label>
+        <label class="field">
+          <span>🟢 Bước 2 · Chọn chủ đề</span>
+          <select id="topicSelect"></select>
+        </label>
         <div class="field">
-          <span></span>🟣 Chế độ chơi</span>
+          <span>🟣 Bước 3 · Chế độ chơi</span>
           <div class="modes" role="group" aria-label="Chế độ chơi">
             <button class="mode-btn active" data-mode="vi_tl" type="button">Việt ↔ Tagalog</button>
             <button class="mode-btn" data-mode="tl_ndef" type="button">Tagalog ↔ Giải thích</button>
             <button class="mode-btn" data-mode="tl_dn_tn" type="button">Tagalog ↔ Đồng/Trái nghĩa</button>
-            <button class="mode-btn" data-mode="tu_vung" type="button">Từ vựng (100 từ)</button>
-            <button class="mode-btn" data-mode="tan_suat" type="button">Từ vựng tần suất (5.702 từ)</button>
-            <button class="mode-btn" data-mode="thanh_ngu" type="button">Thành ngữ (599)</button>
-            <button class="mode-btn" data-mode="cau_ngu" type="button">Câu song ngữ</button>
+            <button class="mode-btn" data-mode="tu_vung" type="button">Từ vựng chi tiết</button>
+            <button class="mode-btn" data-mode="tan_suat" type="button">Từ vựng tần suất (5.702)</button>
+            <button class="mode-btn" data-mode="thanh_ngu" type="button">Thành ngữ (497)</button>
+            <button class="mode-btn" data-mode="cau_ngu" type="button">Câu song ngữ (8.244)</button>
           </div>
         </div>
+      </div>
+      <div class="row nav-row">
+        <button id="prevTopicBtn" class="btn ghost" type="button">◀ Chủ đề trước</button>
         <button id="newRoundBtn" class="btn primary" type="button">🔄 Ván mới</button>
+        <button id="nextTopicBtn" class="btn ghost" type="button">Chủ đề sau ▶</button>
         <button id="soundBtn" class="btn ghost" type="button" aria-pressed="true">🔊 Âm thanh: Bật</button>
       </div>
-      <div id="hint" class="hint" role="status" aria-live="polite">Chọn 2 thẻ tương ứng. Ghép xong 6 cặp là thắng ván.</div>
+      <div id="hint" class="hint" role="status" aria-live="polite">Chọn Bước 1 và Bước 2, rồi chọn chế độ chơi. Ghép xong 6 cặp là thắng ván.</div>
       <div class="progress" aria-label="Tiến độ học">
         <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
-        <span id="progressText" class="progress-text">Đã học 0 / 95 từ</span>
+        <span id="progressText" class="progress-text">Đã luyện 0 / 100 chủ đề</span>
       </div>
     </section>
 
     <section id="board" class="board" aria-live="polite" aria-label="Bàn chơi"></section>
 
     <section id="winPanel" class="win hidden" aria-live="assertive">
-      <h2>🎉 Ghép xong</h2> 6 cặp!</h2>
+      <h2>🎉 Ghép xong!</h2>
       <p id="winText"></p>
       <button id="nextRoundBtn" class="btn primary" type="button">▶️ Ván tiếp</button>
     </section>
 
     <footer class="foot">
-      <p>🟤 D</p>ữ liệu: 95 chủ đề Tagalog · 95 định nghĩa tiếng Tagalog · nguồn <code>data</code>.json</code></p>
+      <p>🟤 Dữ liệu: 100 chủ đề Tagalog · 1.329 từ vựng chủ đề · 5.702 từ tần suất · 497 thành ngữ · 8.244 câu song ngữ</p>
       <p class="foot-actions">
         <button id="resetBtn" class="btn ghost" type="button">🗑️ Xóa tiến độ học</button>
       </p>
