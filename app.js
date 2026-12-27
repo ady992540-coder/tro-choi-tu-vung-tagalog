@@ -182,8 +182,17 @@
     }
     var list = state.data.tu.slice();
     if (state.group !== "all") {
-      var gid = Number(state.group);
-      list = list.filter(function (it) { return it.nhom === gid; });
+      var g = String(state.group);
+      if (g.indexOf("t:") === 0) {
+        var tid = Number(g.slice(2));
+        list = list.filter(function (it) { return it.id === tid; });
+      } else if (g.indexOf("g:") === 0) {
+        var gid = Number(g.slice(2));
+        list = list.filter(function (it) { return it.nhom === gid; });
+      } else {
+        var gid2 = Number(g);
+        list = list.filter(function (it) { return it.nhom === gid2; });
+      }
     }
     if (state.mode === "tl_dn_tn") {
       list = list.filter(function (it) {
@@ -429,11 +438,25 @@
     optAll.value = "all";
     optAll.textContent = "Tất cả (" + state.data.tu.length + " chủ đề)";
     sel.appendChild(optAll);
+
     state.data.nhom.forEach(function (g) {
-      var opt = document.createElement("option");
-      opt.value = String(g.id);
-      opt.textContent = g.id + ". " + g.ten;
-      sel.appendChild(opt);
+      var og = document.createElement("optgroup");
+      og.label = g.id + ". " + g.ten;
+
+      var optNhom = document.createElement("option");
+      optNhom.value = "g:" + g.id;
+      optNhom.textContent = "— Cả nhóm " + g.id + ": " + g.ten + " —";
+      og.appendChild(optNhom);
+
+      state.data.tu.forEach(function (t) {
+        if (t.nhom !== g.id) return;
+        var opt = document.createElement("option");
+        opt.value = "t:" + t.id;
+        opt.textContent = t.khoa + " " + t.vi + " · " + t.tl;
+        og.appendChild(opt);
+      });
+
+      sel.appendChild(og);
     });
   }
 
