@@ -175,6 +175,11 @@
 
   function itemsForCurrentGroup() {
     if (!state.data) return [];
+    if (state.mode === "tan_suat") {
+      return (state.data.tan_suat || []).map(function (w) {
+        return { id: w.id, tl: w.tl, vi: w.vi };
+      });
+    }
     var list = state.data.tu.slice();
     if (state.group !== "all") {
       var gid = Number(state.group);
@@ -234,7 +239,7 @@
       } else if (state.mode === "tl_ndef") {
         cards.push({ key: item.id + "-tl", itemId: item.id, kind: "tl", text: item.tl, tag: "TAGALOG", pair: idx });
         cards.push({ key: item.id + "-ndef", itemId: item.id, kind: "ndef", text: item.dinh_nghia, tag: "GIẢI THÍCH", pair: idx });
-      } else if (state.mode === "tu_vung") {
+      } else if (state.mode === "tu_vung" || state.mode === "tan_suat") {
         cards.push({ key: item.id + "-wvi", itemId: item.id, kind: "vvi", text: item.vi, tag: "NGHĨA VIỆT", pair: idx });
         cards.push({ key: item.id + "-wtl", itemId: item.id, kind: "vtl", text: item.tl, tag: "TAGALOG", pair: idx });
       } else {
@@ -377,6 +382,10 @@
       for (var j = 0; j < tv.length; j++) {
         if (tv[j].id === id) return { tl: tv[j].tl, vi: tv[j].vi, is_word: true };
       }
+    }
+    var ts = state.data.tan_suat || [];
+    for (var k = 0; k < ts.length; k++) {
+      if (ts[k].id === id) return { tl: ts[k].tl, vi: ts[k].vi, is_word: true };
     }
     return null;
   }
