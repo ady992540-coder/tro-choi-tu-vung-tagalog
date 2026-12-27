@@ -239,6 +239,11 @@
         return { id: w.id, tl: w.tl, vi: w.vi };
       });
     }
+    if (state.mode === "tu_telegram") {
+      return (state.data.tu_vung_tu_telegram || []).map(function (w) {
+        return { id: w.id, tl: w.tl, vi: w.vi };
+      });
+    }
     if (state.mode === "cau_ngu") {
       return (state.cau || []).map(function (c) {
         return { id: c[0], vi: c[1], tl: c[2] };
@@ -329,6 +334,9 @@
       } else if (state.mode === "thanh_ngu") {
         cards.push({ key: item.id + "-wvi", itemId: item.id, kind: "vvi", text: item.vi, tag: "NGHĨA VIỆT", pair: idx });
         cards.push({ key: item.id + "-wtl", itemId: item.id, kind: "vtl", text: item.tl, tag: "THÀNH NGỮ", pair: idx });
+      } else if (state.mode === "tu_telegram") {
+        cards.push({ key: item.id + "-wvi", itemId: item.id, kind: "vvi", text: item.vi, tag: "NGHĨA VIỆT", pair: idx });
+        cards.push({ key: item.id + "-wtl", itemId: item.id, kind: "vtl", text: item.tl, tag: "SÁCH TAGALOG", pair: idx });
       } else if (state.mode === "cau_ngu") {
         cards.push({ key: item.id + "-svi", itemId: item.id, kind: "svi", text: item.vi, tag: "CÂU VIỆT", pair: idx });
         cards.push({ key: item.id + "-stl", itemId: item.id, kind: "stl", text: item.tl, tag: "CÂU TAGALOG", pair: idx });
@@ -485,6 +493,10 @@
     var tn = state.data.thanh_ngu || [];
     for (var m = 0; m < tn.length; m++) {
       if (tn[m].id === id) return { tl: tn[m].tl, vi: tn[m].vi, is_word: true };
+    }
+    var tg = state.data.tu_vung_tu_telegram || [];
+    for (var q = 0; q < tg.length; q++) {
+      if (tg[q].id === id) return { tl: tg[q].tl, vi: tg[q].vi, is_word: true };
     }
     var cau = state.cau || [];
     for (var n = 0; n < cau.length; n++) {
