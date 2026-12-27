@@ -2695,7 +2695,508 @@
       ],
       "dinh_nghia": "Ang ugali at katangian ng isang tao.",
       "bai_hoc": "Pagkatao của người chủ chính là văn hóa công ty; muốn nhân viên tốt thì chủ phải làm gương.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 6001,
+          "tl": "pagkatao",
+          "vi": "tính cách"
+        },
+        {
+          "id": 6002,
+          "tl": "pag-uugali",
+          "vi": "thái độ"
+        },
+        {
+          "id": 6003,
+          "tl": "ugali",
+          "vi": "tính, thói quen"
+        },
+        {
+          "id": 6004,
+          "tl": "katangian",
+          "vi": "đặc điểm"
+        },
+        {
+          "id": 6005,
+          "tl": "mabait",
+          "vi": "tốt bụng"
+        },
+        {
+          "id": 6006,
+          "tl": "masama",
+          "vi": "xấu"
+        },
+        {
+          "id": 6007,
+          "tl": "matapat",
+          "vi": "trung thực"
+        },
+        {
+          "id": 6008,
+          "tl": "sinungaling",
+          "vi": "dối trá"
+        },
+        {
+          "id": 6009,
+          "tl": "tapat",
+          "vi": "chân thành"
+        },
+        {
+          "id": 6010,
+          "tl": "taksil",
+          "vi": "phản bội"
+        },
+        {
+          "id": 6011,
+          "tl": "masipag",
+          "vi": "siêng năng"
+        },
+        {
+          "id": 6012,
+          "tl": "tamad",
+          "vi": "lười"
+        },
+        {
+          "id": 6013,
+          "tl": "matiyaga",
+          "vi": "kiên nhẫn"
+        },
+        {
+          "id": 6014,
+          "tl": "mainipin",
+          "vi": "nóng vội"
+        },
+        {
+          "id": 6015,
+          "tl": "matalino",
+          "vi": "thông minh"
+        },
+        {
+          "id": 6016,
+          "tl": "hangal",
+          "vi": "ngu ngốc"
+        },
+        {
+          "id": 6017,
+          "tl": "mapagbigay",
+          "vi": "hào phóng"
+        },
+        {
+          "id": 6018,
+          "tl": "maramot",
+          "vi": "keo kiệt"
+        },
+        {
+          "id": 6019,
+          "tl": "makasarili",
+          "vi": "ích kỷ"
+        },
+        {
+          "id": 6020,
+          "tl": "mapagmahal",
+          "vi": "giàu tình thương"
+        },
+        {
+          "id": 6021,
+          "tl": "mabangis",
+          "vi": "dữ tợn"
+        },
+        {
+          "id": 6022,
+          "tl": "malumanay",
+          "vi": "dịu dàng"
+        },
+        {
+          "id": 6023,
+          "tl": "mahinahon",
+          "vi": "điềm đạm"
+        },
+        {
+          "id": 6024,
+          "tl": "magagalitin",
+          "vi": "dễ nổi nóng"
+        },
+        {
+          "id": 6025,
+          "tl": "masayahin",
+          "vi": "vui vẻ"
+        },
+        {
+          "id": 6026,
+          "tl": "malungkutin",
+          "vi": "hay buồn"
+        },
+        {
+          "id": 6027,
+          "tl": "madaldal",
+          "vi": "nói nhiều"
+        },
+        {
+          "id": 6028,
+          "tl": "tahimik",
+          "vi": "ít nói, yên lặng"
+        },
+        {
+          "id": 6029,
+          "tl": "mahiyain",
+          "vi": "nhút nhát"
+        },
+        {
+          "id": 6030,
+          "tl": "matapang",
+          "vi": "dũng cảm"
+        },
+        {
+          "id": 6031,
+          "tl": "duwag",
+          "vi": "hèn nhát"
+        },
+        {
+          "id": 6032,
+          "tl": "mapagmatyag",
+          "vi": "cảnh giác"
+        },
+        {
+          "id": 6033,
+          "tl": "mapagkakatiwalaan",
+          "vi": "đáng tin"
+        },
+        {
+          "id": 6034,
+          "tl": "magalang",
+          "vi": "lễ phép"
+        },
+        {
+          "id": 6035,
+          "tl": "bastos",
+          "vi": "hỗn láo"
+        },
+        {
+          "id": 6036,
+          "tl": "matulungin",
+          "vi": "hay giúp đỡ"
+        },
+        {
+          "id": 6037,
+          "tl": "mapagpatawad",
+          "vi": "biết tha thứ"
+        },
+        {
+          "id": 6038,
+          "tl": "mainggitin",
+          "vi": "hay ghen tị"
+        },
+        {
+          "id": 6039,
+          "tl": "sakim",
+          "vi": "tham lam"
+        },
+        {
+          "id": 6040,
+          "tl": "mapagmataas",
+          "vi": "kiêu căng"
+        },
+        {
+          "id": 6041,
+          "tl": "mapagkumbaba",
+          "vi": "khiêm tốn"
+        },
+        {
+          "id": 6042,
+          "tl": "maginoo",
+          "vi": "tử tế, lịch sự"
+        },
+        {
+          "id": 6043,
+          "tl": "maayos",
+          "vi": "gọn gàng"
+        },
+        {
+          "id": 6044,
+          "tl": "burara",
+          "vi": "cẩu thả"
+        },
+        {
+          "id": 6045,
+          "tl": "malinis",
+          "vi": "sạch sẽ"
+        },
+        {
+          "id": 6046,
+          "tl": "maalaga",
+          "vi": "chu đáo"
+        },
+        {
+          "id": 6047,
+          "tl": "pabaya",
+          "vi": "bỏ bê"
+        },
+        {
+          "id": 6048,
+          "tl": "matigas ang ulo",
+          "vi": "bướng bỉnh"
+        },
+        {
+          "id": 6049,
+          "tl": "malambot ang loob",
+          "vi": "mềm lòng"
+        },
+        {
+          "id": 6050,
+          "tl": "mapagbiro",
+          "vi": "hay đùa"
+        },
+        {
+          "id": 6051,
+          "tl": "seryoso",
+          "vi": "nghiêm túc"
+        },
+        {
+          "id": 6052,
+          "tl": "masunurin",
+          "vi": "vâng lời"
+        },
+        {
+          "id": 6053,
+          "tl": "suwail",
+          "vi": "không vâng lời"
+        },
+        {
+          "id": 6054,
+          "tl": "masigla",
+          "vi": "năng động"
+        },
+        {
+          "id": 6055,
+          "tl": "mapurol",
+          "vi": "chậm chạp"
+        },
+        {
+          "id": 6056,
+          "tl": "maalalahanin",
+          "vi": "ân cần"
+        },
+        {
+          "id": 6057,
+          "tl": "matiisin",
+          "vi": "chịu đựng giỏi"
+        },
+        {
+          "id": 6058,
+          "tl": "mahinhin",
+          "vi": "dịu dàng, kín đáo"
+        },
+        {
+          "id": 6059,
+          "tl": "mapang-asar",
+          "vi": "hay trêu chọc"
+        },
+        {
+          "id": 6060,
+          "tl": "mapang-away",
+          "vi": "hay gây gổ"
+        },
+        {
+          "id": 6061,
+          "tl": "mapagkaibigan",
+          "vi": "dễ kết bạn"
+        },
+        {
+          "id": 6062,
+          "tl": "mapanuri",
+          "vi": "hay xét nét"
+        },
+        {
+          "id": 6063,
+          "tl": "mapaniwala",
+          "vi": "dễ tin"
+        },
+        {
+          "id": 6064,
+          "tl": "mapag-alinlangan",
+          "vi": "hay nghi ngờ"
+        },
+        {
+          "id": 6065,
+          "tl": "matuwid",
+          "vi": "ngay thẳng"
+        },
+        {
+          "id": 6066,
+          "tl": "baluktot",
+          "vi": "quanh co"
+        },
+        {
+          "id": 6067,
+          "tl": "masayahing tao",
+          "vi": "người vui tính"
+        },
+        {
+          "id": 6068,
+          "tl": "malungkuting tao",
+          "vi": "người hay buồn"
+        },
+        {
+          "id": 6069,
+          "tl": "mabuting kaibigan",
+          "vi": "bạn tốt"
+        },
+        {
+          "id": 6070,
+          "tl": "mabuting anak",
+          "vi": "đứa con ngoan"
+        },
+        {
+          "id": 6071,
+          "tl": "mabuting magulang",
+          "vi": "cha mẹ tốt"
+        },
+        {
+          "id": 6072,
+          "tl": "mabuting kapitbahay",
+          "vi": "hàng xóm tốt"
+        },
+        {
+          "id": 6073,
+          "tl": "mabait na amo",
+          "vi": "người chủ tốt"
+        },
+        {
+          "id": 6074,
+          "tl": "matapat na empleyado",
+          "vi": "nhân viên trung thực"
+        },
+        {
+          "id": 6075,
+          "tl": "paggalang",
+          "vi": "sự kính trọng"
+        },
+        {
+          "id": 6076,
+          "tl": "pagmamalasakit",
+          "vi": "sự quan tâm"
+        },
+        {
+          "id": 6077,
+          "tl": "pagmamahal sa pamilya",
+          "vi": "thương gia đình"
+        },
+        {
+          "id": 6078,
+          "tl": "pagmamahal sa kapwa",
+          "vi": "thương mọi người"
+        },
+        {
+          "id": 6079,
+          "tl": "pagmamahal sa bayan",
+          "vi": "yêu quê hương"
+        },
+        {
+          "id": 6080,
+          "tl": "pagkakaisa",
+          "vi": "đoàn kết"
+        },
+        {
+          "id": 6081,
+          "tl": "pagkakawatak-watak",
+          "vi": "chia rẽ"
+        },
+        {
+          "id": 6082,
+          "tl": "katapatan",
+          "vi": "lòng trung thực"
+        },
+        {
+          "id": 6083,
+          "tl": "katapangan",
+          "vi": "lòng dũng cảm"
+        },
+        {
+          "id": 6084,
+          "tl": "kabaitan",
+          "vi": "lòng tốt"
+        },
+        {
+          "id": 6085,
+          "tl": "kasipagan",
+          "vi": "sự chăm chỉ"
+        },
+        {
+          "id": 6086,
+          "tl": "katamaran",
+          "vi": "sự lười biếng"
+        },
+        {
+          "id": 6087,
+          "tl": "katalinuhan",
+          "vi": "sự thông minh"
+        },
+        {
+          "id": 6088,
+          "tl": "kagandahang-loob",
+          "vi": "lòng tốt bụng"
+        },
+        {
+          "id": 6089,
+          "tl": "kagalang-galang",
+          "vi": "đáng kính"
+        },
+        {
+          "id": 6090,
+          "tl": "pagkamatapat",
+          "vi": "tính chân thật"
+        },
+        {
+          "id": 6091,
+          "tl": "pagkamasipag",
+          "vi": "tính siêng năng"
+        },
+        {
+          "id": 6092,
+          "tl": "pagkamahiyain",
+          "vi": "tính nhút nhát"
+        },
+        {
+          "id": 6093,
+          "tl": "pagkamahinahon",
+          "vi": "tính điềm đạm"
+        },
+        {
+          "id": 6094,
+          "tl": "pagkamasayahin",
+          "vi": "tính vui vẻ"
+        },
+        {
+          "id": 6095,
+          "tl": "pagkamapagbigay",
+          "vi": "tính hào phóng"
+        },
+        {
+          "id": 6096,
+          "tl": "pagkamahinahon ng loob",
+          "vi": "sự bình tĩnh"
+        },
+        {
+          "id": 6097,
+          "tl": "puso",
+          "vi": "trái tim"
+        },
+        {
+          "id": 6098,
+          "tl": "budhi",
+          "vi": "lương tâm"
+        },
+        {
+          "id": 6099,
+          "tl": "dangal",
+          "vi": "phẩm giá"
+        },
+        {
+          "id": 6100,
+          "tl": "karangalan",
+          "vi": "danh dự"
+        }
+      ]
     },
     {
       "id": 7,
@@ -2718,7 +3219,508 @@
       ],
       "dinh_nghia": "Ang bagay na lagi mong ginagawa.",
       "bai_hoc": "Nakasanayan tốt tạo lợi thế mỗi ngày; thói quen xấu thì âm thầm tạo lỗ.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 7001,
+          "tl": "nakasanayan",
+          "vi": "thói quen"
+        },
+        {
+          "id": 7002,
+          "tl": "kaugalian",
+          "vi": "phong tục, thói quen"
+        },
+        {
+          "id": 7003,
+          "tl": "ugali",
+          "vi": "tính, thói quen"
+        },
+        {
+          "id": 7004,
+          "tl": "gawi",
+          "vi": "thói quen"
+        },
+        {
+          "id": 7005,
+          "tl": "araw-araw",
+          "vi": "hằng ngày"
+        },
+        {
+          "id": 7006,
+          "tl": "gabi-gabi",
+          "vi": "mỗi đêm"
+        },
+        {
+          "id": 7007,
+          "tl": "tuwing umaga",
+          "vi": "mỗi sáng"
+        },
+        {
+          "id": 7008,
+          "tl": "tuwing hapon",
+          "vi": "mỗi chiều"
+        },
+        {
+          "id": 7009,
+          "tl": "paggising",
+          "vi": "thức dậy"
+        },
+        {
+          "id": 7010,
+          "tl": "pagbangon",
+          "vi": "ngồi dậy"
+        },
+        {
+          "id": 7011,
+          "tl": "paghiga",
+          "vi": "nằm"
+        },
+        {
+          "id": 7012,
+          "tl": "pagtulog",
+          "vi": "ngủ"
+        },
+        {
+          "id": 7013,
+          "tl": "pagtayo",
+          "vi": "đứng"
+        },
+        {
+          "id": 7014,
+          "tl": "pagupo",
+          "vi": "ngồi"
+        },
+        {
+          "id": 7015,
+          "tl": "paglalakad",
+          "vi": "đi bộ"
+        },
+        {
+          "id": 7016,
+          "tl": "pagtakbo",
+          "vi": "chạy"
+        },
+        {
+          "id": 7017,
+          "tl": "pagligo",
+          "vi": "tắm"
+        },
+        {
+          "id": 7018,
+          "tl": "paghilamos",
+          "vi": "rửa mặt"
+        },
+        {
+          "id": 7019,
+          "tl": "pagsisipilyo",
+          "vi": "đánh răng"
+        },
+        {
+          "id": 7020,
+          "tl": "pagsusuklay",
+          "vi": "chải tóc"
+        },
+        {
+          "id": 7021,
+          "tl": "pagbibihis",
+          "vi": "thay đồ"
+        },
+        {
+          "id": 7022,
+          "tl": "pagsusuot ng sapatos",
+          "vi": "mang giày"
+        },
+        {
+          "id": 7023,
+          "tl": "pagluluto ng almusal",
+          "vi": "nấu bữa sáng"
+        },
+        {
+          "id": 7024,
+          "tl": "almusal",
+          "vi": "bữa sáng"
+        },
+        {
+          "id": 7025,
+          "tl": "tanghalian",
+          "vi": "bữa trưa"
+        },
+        {
+          "id": 7026,
+          "tl": "hapunan",
+          "vi": "bữa tối"
+        },
+        {
+          "id": 7027,
+          "tl": "meryenda",
+          "vi": "bữa xế"
+        },
+        {
+          "id": 7028,
+          "tl": "pag-uwi",
+          "vi": "đi về nhà"
+        },
+        {
+          "id": 7029,
+          "tl": "pagpasok",
+          "vi": "đi vào lớp, đi làm"
+        },
+        {
+          "id": 7030,
+          "tl": "pagtatrabaho",
+          "vi": "làm việc"
+        },
+        {
+          "id": 7031,
+          "tl": "pag-aaral",
+          "vi": "học"
+        },
+        {
+          "id": 7032,
+          "tl": "pagbabasa",
+          "vi": "đọc"
+        },
+        {
+          "id": 7033,
+          "tl": "pagsusulat",
+          "vi": "viết"
+        },
+        {
+          "id": 7034,
+          "tl": "pagguhit",
+          "vi": "vẽ"
+        },
+        {
+          "id": 7035,
+          "tl": "paglilinis ng bahay",
+          "vi": "dọn nhà"
+        },
+        {
+          "id": 7036,
+          "tl": "pagwawalis",
+          "vi": "quét nhà"
+        },
+        {
+          "id": 7037,
+          "tl": "paglalampaso",
+          "vi": "lau nhà"
+        },
+        {
+          "id": 7038,
+          "tl": "paghuhugas ng pinggan",
+          "vi": "rửa chén"
+        },
+        {
+          "id": 7039,
+          "tl": "paglalaba",
+          "vi": "giặt đồ"
+        },
+        {
+          "id": 7040,
+          "tl": "pamamalantsa",
+          "vi": "ủi đồ"
+        },
+        {
+          "id": 7041,
+          "tl": "pagtitiklop",
+          "vi": "gấp quần áo"
+        },
+        {
+          "id": 7042,
+          "tl": "pagliligpit ng kwarto",
+          "vi": "thu dọn phòng"
+        },
+        {
+          "id": 7043,
+          "tl": "pag-aayos ng kama",
+          "vi": "xếp giường"
+        },
+        {
+          "id": 7044,
+          "tl": "pagbubukas ng bintana",
+          "vi": "mở cửa sổ"
+        },
+        {
+          "id": 7045,
+          "tl": "pagpupunas ng mesa",
+          "vi": "lau bàn"
+        },
+        {
+          "id": 7046,
+          "tl": "pagtatanim",
+          "vi": "trồng cây"
+        },
+        {
+          "id": 7047,
+          "tl": "pagdidilig ng halaman",
+          "vi": "tưới cây"
+        },
+        {
+          "id": 7048,
+          "tl": "pagpapakain ng alaga",
+          "vi": "cho thú nuôi ăn"
+        },
+        {
+          "id": 7049,
+          "tl": "paglalakad ng aso",
+          "vi": "dắt chó đi dạo"
+        },
+        {
+          "id": 7050,
+          "tl": "pagbibisikleta",
+          "vi": "đạp xe"
+        },
+        {
+          "id": 7051,
+          "tl": "pag-eehersisyo",
+          "vi": "tập thể dục"
+        },
+        {
+          "id": 7052,
+          "tl": "pagyoyoga",
+          "vi": "tập yoga"
+        },
+        {
+          "id": 7053,
+          "tl": "paglangoy",
+          "vi": "bơi"
+        },
+        {
+          "id": 7054,
+          "tl": "pagbabasa ng balita",
+          "vi": "đọc tin tức"
+        },
+        {
+          "id": 7055,
+          "tl": "panonood ng TV",
+          "vi": "xem tivi"
+        },
+        {
+          "id": 7056,
+          "tl": "pakikinig ng musika",
+          "vi": "nghe nhạc"
+        },
+        {
+          "id": 7057,
+          "tl": "paggamit ng telepono",
+          "vi": "dùng điện thoại"
+        },
+        {
+          "id": 7058,
+          "tl": "paglalaro ng video game",
+          "vi": "chơi game"
+        },
+        {
+          "id": 7059,
+          "tl": "pagtsa-tsaa",
+          "vi": "uống trà"
+        },
+        {
+          "id": 7060,
+          "tl": "pagkakape",
+          "vi": "uống cà phê"
+        },
+        {
+          "id": 7061,
+          "tl": "paninigarilyo",
+          "vi": "hút thuốc"
+        },
+        {
+          "id": 7062,
+          "tl": "pag-inom ng alak",
+          "vi": "uống rượu"
+        },
+        {
+          "id": 7063,
+          "tl": "pagtitipid",
+          "vi": "tiết kiệm"
+        },
+        {
+          "id": 7064,
+          "tl": "pag-iipon",
+          "vi": "để dành"
+        },
+        {
+          "id": 7065,
+          "tl": "pagbabayad ng bayarin",
+          "vi": "trả hóa đơn"
+        },
+        {
+          "id": 7066,
+          "tl": "pagtatago ng pera",
+          "vi": "để dành tiền"
+        },
+        {
+          "id": 7067,
+          "tl": "pagko-compute ng gastos",
+          "vi": "tính chi tiêu"
+        },
+        {
+          "id": 7068,
+          "tl": "pagpaplano",
+          "vi": "lập kế hoạch"
+        },
+        {
+          "id": 7069,
+          "tl": "paggawa ng listahan",
+          "vi": "lập danh sách"
+        },
+        {
+          "id": 7070,
+          "tl": "pag-oorganisa",
+          "vi": "sắp xếp"
+        },
+        {
+          "id": 7071,
+          "tl": "pagtatakda ng oras",
+          "vi": "đặt giờ"
+        },
+        {
+          "id": 7072,
+          "tl": "paghintay",
+          "vi": "chờ đợi"
+        },
+        {
+          "id": 7073,
+          "tl": "pagdalo sa simbahan",
+          "vi": "đi nhà thờ"
+        },
+        {
+          "id": 7074,
+          "tl": "pagdarasal",
+          "vi": "cầu nguyện"
+        },
+        {
+          "id": 7075,
+          "tl": "pagbisita sa kamag-anak",
+          "vi": "thăm họ hàng"
+        },
+        {
+          "id": 7076,
+          "tl": "pagtawag sa magulang",
+          "vi": "gọi cho cha mẹ"
+        },
+        {
+          "id": 7077,
+          "tl": "pagmumusta sa kapitbahay",
+          "vi": "chào hàng xóm"
+        },
+        {
+          "id": 7078,
+          "tl": "pagtulong sa gawaing bahay",
+          "vi": "giúp việc nhà"
+        },
+        {
+          "id": 7079,
+          "tl": "pag-aalaga ng kapatid",
+          "vi": "trông em"
+        },
+        {
+          "id": 7080,
+          "tl": "pagtuturo sa bata",
+          "vi": "dạy trẻ"
+        },
+        {
+          "id": 7081,
+          "tl": "paglalaro sa labas",
+          "vi": "chơi ngoài trời"
+        },
+        {
+          "id": 7082,
+          "tl": "pagpapahinga",
+          "vi": "nghỉ ngơi"
+        },
+        {
+          "id": 7083,
+          "tl": "pagtulog ng maaga",
+          "vi": "ngủ sớm"
+        },
+        {
+          "id": 7084,
+          "tl": "paggising ng maaga",
+          "vi": "dậy sớm"
+        },
+        {
+          "id": 7085,
+          "tl": "paghahanda ng bag",
+          "vi": "soạn cặp"
+        },
+        {
+          "id": 7086,
+          "tl": "pagtatsek ng gamit",
+          "vi": "kiểm tra đồ"
+        },
+        {
+          "id": 7087,
+          "tl": "pagsakay ng dyip",
+          "vi": "đi xe jeepney"
+        },
+        {
+          "id": 7088,
+          "tl": "pagsakay ng bus",
+          "vi": "đi xe buýt"
+        },
+        {
+          "id": 7089,
+          "tl": "pagmamaneho",
+          "vi": "lái xe"
+        },
+        {
+          "id": 7090,
+          "tl": "pagparada",
+          "vi": "đỗ xe"
+        },
+        {
+          "id": 7091,
+          "tl": "pagtatawid",
+          "vi": "sang đường"
+        },
+        {
+          "id": 7092,
+          "tl": "pagbili ng pagkain",
+          "vi": "mua đồ ăn"
+        },
+        {
+          "id": 7093,
+          "tl": "pagluluto ng hapunan",
+          "vi": "nấu bữa tối"
+        },
+        {
+          "id": 7094,
+          "tl": "paghahain ng pagkain",
+          "vi": "dọn cơm"
+        },
+        {
+          "id": 7095,
+          "tl": "pagliligpit ng pinggan",
+          "vi": "dọn chén"
+        },
+        {
+          "id": 7096,
+          "tl": "pagpapahinga pagkatapos ng trabaho",
+          "vi": "nghỉ sau giờ làm"
+        },
+        {
+          "id": 7097,
+          "tl": "pagba-badyet",
+          "vi": "lập ngân sách"
+        },
+        {
+          "id": 7098,
+          "tl": "pagninilay",
+          "vi": "suy ngẫm"
+        },
+        {
+          "id": 7099,
+          "tl": "pagtataya ng gagawin bukas",
+          "vi": "lên kế hoạch ngày mai"
+        },
+        {
+          "id": 7100,
+          "tl": "pagtatapon ng basura",
+          "vi": "vứt rác"
+        }
+      ]
     },
     {
       "id": 8,
@@ -2741,7 +3743,508 @@
       ],
       "dinh_nghia": "Ang mga magulang, anak at kamag-anak.",
       "bai_hoc": "Pamilya là đội ngũ đầu tiên, nhưng phải có vai trò và trách nhiệm rõ ràng.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 8001,
+          "tl": "pamilya",
+          "vi": "gia đình"
+        },
+        {
+          "id": 8002,
+          "tl": "angkan",
+          "vi": "dòng họ"
+        },
+        {
+          "id": 8003,
+          "tl": "kamag-anak",
+          "vi": "họ hàng"
+        },
+        {
+          "id": 8004,
+          "tl": "magulang",
+          "vi": "cha mẹ"
+        },
+        {
+          "id": 8005,
+          "tl": "ama",
+          "vi": "cha"
+        },
+        {
+          "id": 8006,
+          "tl": "tatay",
+          "vi": "bố"
+        },
+        {
+          "id": 8007,
+          "tl": "itay",
+          "vi": "bố (thân mật)"
+        },
+        {
+          "id": 8008,
+          "tl": "ina",
+          "vi": "mẹ"
+        },
+        {
+          "id": 8009,
+          "tl": "nanay",
+          "vi": "mẹ"
+        },
+        {
+          "id": 8010,
+          "tl": "inay",
+          "vi": "mẹ (thân mật)"
+        },
+        {
+          "id": 8011,
+          "tl": "anak",
+          "vi": "con"
+        },
+        {
+          "id": 8012,
+          "tl": "anak na lalaki",
+          "vi": "con trai"
+        },
+        {
+          "id": 8013,
+          "tl": "anak na babae",
+          "vi": "con gái"
+        },
+        {
+          "id": 8014,
+          "tl": "panganay",
+          "vi": "con cả"
+        },
+        {
+          "id": 8015,
+          "tl": "bunso",
+          "vi": "con út"
+        },
+        {
+          "id": 8016,
+          "tl": "gitnang anak",
+          "vi": "con giữa"
+        },
+        {
+          "id": 8017,
+          "tl": "kapatid",
+          "vi": "anh chị em"
+        },
+        {
+          "id": 8018,
+          "tl": "kuya",
+          "vi": "anh trai"
+        },
+        {
+          "id": 8019,
+          "tl": "ate",
+          "vi": "chị gái"
+        },
+        {
+          "id": 8020,
+          "tl": "diko",
+          "vi": "anh trai (thân mật)"
+        },
+        {
+          "id": 8021,
+          "tl": "ditse",
+          "vi": "chị gái (thân mật)"
+        },
+        {
+          "id": 8022,
+          "tl": "sangko",
+          "vi": "anh cả"
+        },
+        {
+          "id": 8023,
+          "tl": "lolo",
+          "vi": "ông"
+        },
+        {
+          "id": 8024,
+          "tl": "lola",
+          "vi": "bà"
+        },
+        {
+          "id": 8025,
+          "tl": "apo",
+          "vi": "cháu"
+        },
+        {
+          "id": 8026,
+          "tl": "apo sa tuhod",
+          "vi": "chắt"
+        },
+        {
+          "id": 8027,
+          "tl": "apo sa talampakan",
+          "vi": "chít"
+        },
+        {
+          "id": 8028,
+          "tl": "tiyo",
+          "vi": "chú, cậu"
+        },
+        {
+          "id": 8029,
+          "tl": "tiya",
+          "vi": "cô, dì"
+        },
+        {
+          "id": 8030,
+          "tl": "pinsan",
+          "vi": "anh chị em họ"
+        },
+        {
+          "id": 8031,
+          "tl": "pinsang buo",
+          "vi": "anh em họ ruột"
+        },
+        {
+          "id": 8032,
+          "tl": "pamangkin",
+          "vi": "cháu (gọi bằng cô, chú)"
+        },
+        {
+          "id": 8033,
+          "tl": "asawa",
+          "vi": "vợ, chồng"
+        },
+        {
+          "id": 8034,
+          "tl": "bana",
+          "vi": "chồng"
+        },
+        {
+          "id": 8035,
+          "tl": "maybahay",
+          "vi": "vợ"
+        },
+        {
+          "id": 8036,
+          "tl": "nobyo",
+          "vi": "bạn trai"
+        },
+        {
+          "id": 8037,
+          "tl": "nobya",
+          "vi": "bạn gái"
+        },
+        {
+          "id": 8038,
+          "tl": "kasintahan",
+          "vi": "người yêu"
+        },
+        {
+          "id": 8039,
+          "tl": "bagong kasal",
+          "vi": "người mới cưới"
+        },
+        {
+          "id": 8040,
+          "tl": "ikinasal",
+          "vi": "kết hôn"
+        },
+        {
+          "id": 8041,
+          "tl": "kasal",
+          "vi": "đám cưới"
+        },
+        {
+          "id": 8042,
+          "tl": "pamamanhikan",
+          "vi": "lễ hỏi"
+        },
+        {
+          "id": 8043,
+          "tl": "manugang",
+          "vi": "con rể, con dâu"
+        },
+        {
+          "id": 8044,
+          "tl": "biyenan",
+          "vi": "bố mẹ vợ, chồng"
+        },
+        {
+          "id": 8045,
+          "tl": "hipag",
+          "vi": "chị dâu"
+        },
+        {
+          "id": 8046,
+          "tl": "bayaw",
+          "vi": "anh rể"
+        },
+        {
+          "id": 8047,
+          "tl": "balae",
+          "vi": "thông gia"
+        },
+        {
+          "id": 8048,
+          "tl": "inaanak",
+          "vi": "con đỡ đầu"
+        },
+        {
+          "id": 8049,
+          "tl": "ninong",
+          "vi": "cha đỡ đầu"
+        },
+        {
+          "id": 8050,
+          "tl": "ninang",
+          "vi": "mẹ đỡ đầu"
+        },
+        {
+          "id": 8051,
+          "tl": "kumare",
+          "vi": "bạn đỡ đầu (nữ)"
+        },
+        {
+          "id": 8052,
+          "tl": "kumpare",
+          "vi": "bạn đỡ đầu (nam)"
+        },
+        {
+          "id": 8053,
+          "tl": "magkakapatid",
+          "vi": "anh chị em ruột"
+        },
+        {
+          "id": 8054,
+          "tl": "kambal",
+          "vi": "cặp sinh đôi"
+        },
+        {
+          "id": 8055,
+          "tl": "ampon",
+          "vi": "con nuôi"
+        },
+        {
+          "id": 8056,
+          "tl": "inaampon",
+          "vi": "người được nhận nuôi"
+        },
+        {
+          "id": 8057,
+          "tl": "ulila",
+          "vi": "trẻ mồ côi"
+        },
+        {
+          "id": 8058,
+          "tl": "balo",
+          "vi": "người góa"
+        },
+        {
+          "id": 8059,
+          "tl": "biyudo",
+          "vi": "người góa vợ"
+        },
+        {
+          "id": 8060,
+          "tl": "biyuda",
+          "vi": "người góa chồng"
+        },
+        {
+          "id": 8061,
+          "tl": "solo parent",
+          "vi": "cha, mẹ đơn thân"
+        },
+        {
+          "id": 8062,
+          "tl": "tahanan",
+          "vi": "tổ ấm"
+        },
+        {
+          "id": 8063,
+          "tl": "bahay",
+          "vi": "nhà"
+        },
+        {
+          "id": 8064,
+          "tl": "sambahayan",
+          "vi": "hộ gia đình"
+        },
+        {
+          "id": 8065,
+          "tl": "kasambahay",
+          "vi": "người giúp việc"
+        },
+        {
+          "id": 8066,
+          "tl": "pamilyang malaki",
+          "vi": "gia đình đông người"
+        },
+        {
+          "id": 8067,
+          "tl": "maliit na pamilya",
+          "vi": "gia đình ít người"
+        },
+        {
+          "id": 8068,
+          "tl": "pamilyang OFW",
+          "vi": "gia đình có người đi làm xa"
+        },
+        {
+          "id": 8069,
+          "tl": "pamilyang mahirap",
+          "vi": "gia đình nghèo"
+        },
+        {
+          "id": 8070,
+          "tl": "pamilyang mayaman",
+          "vi": "gia đình giàu"
+        },
+        {
+          "id": 8071,
+          "tl": "pagmamahalan",
+          "vi": "sự yêu thương"
+        },
+        {
+          "id": 8072,
+          "tl": "pagtutulungan",
+          "vi": "sự giúp đỡ nhau"
+        },
+        {
+          "id": 8073,
+          "tl": "pagsasama",
+          "vi": "sự chung sống"
+        },
+        {
+          "id": 8074,
+          "tl": "pagtitiwala",
+          "vi": "niềm tin"
+        },
+        {
+          "id": 8075,
+          "tl": "paggalang",
+          "vi": "sự kính trọng"
+        },
+        {
+          "id": 8076,
+          "tl": "pag-aalaga",
+          "vi": "sự chăm sóc"
+        },
+        {
+          "id": 8077,
+          "tl": "pagpapalaki ng anak",
+          "vi": "việc nuôi con"
+        },
+        {
+          "id": 8078,
+          "tl": "edukasyon",
+          "vi": "giáo dục"
+        },
+        {
+          "id": 8079,
+          "tl": "pamana",
+          "vi": "tài sản thừa kế"
+        },
+        {
+          "id": 8080,
+          "tl": "mana",
+          "vi": "di sản"
+        },
+        {
+          "id": 8081,
+          "tl": "alaala ng pamilya",
+          "vi": "ký ức gia đình"
+        },
+        {
+          "id": 8082,
+          "tl": "larawan ng pamilya",
+          "vi": "ảnh gia đình"
+        },
+        {
+          "id": 8083,
+          "tl": "reunion ng pamilya",
+          "vi": "họp mặt gia đình"
+        },
+        {
+          "id": 8084,
+          "tl": "hapunan ng pamilya",
+          "vi": "bữa tối gia đình"
+        },
+        {
+          "id": 8085,
+          "tl": "pagdiriwang ng pamilya",
+          "vi": "lễ gia đình"
+        },
+        {
+          "id": 8086,
+          "tl": "Pasko",
+          "vi": "Giáng sinh"
+        },
+        {
+          "id": 8087,
+          "tl": "Bagong Taon",
+          "vi": "Năm mới"
+        },
+        {
+          "id": 8088,
+          "tl": "kaarawan",
+          "vi": "sinh nhật"
+        },
+        {
+          "id": 8089,
+          "tl": "binyag",
+          "vi": "lễ rửa tội"
+        },
+        {
+          "id": 8090,
+          "tl": "kumpil",
+          "vi": "lễ thêm sức"
+        },
+        {
+          "id": 8091,
+          "tl": "unang komunyon",
+          "vi": "lần rước lễ đầu"
+        },
+        {
+          "id": 8092,
+          "tl": "libing",
+          "vi": "đám tang"
+        },
+        {
+          "id": 8093,
+          "tl": "pagluluksa",
+          "vi": "sự để tang"
+        },
+        {
+          "id": 8094,
+          "tl": "salo-salo",
+          "vi": "bữa tiệc chung"
+        },
+        {
+          "id": 8095,
+          "tl": "handaan",
+          "vi": "tiệc"
+        },
+        {
+          "id": 8096,
+          "tl": "regalo",
+          "vi": "quà"
+        },
+        {
+          "id": 8097,
+          "tl": "pagdiriwang",
+          "vi": "lễ kỷ niệm"
+        },
+        {
+          "id": 8098,
+          "tl": "kuwento ng pamilya",
+          "vi": "chuyện gia đình"
+        },
+        {
+          "id": 8099,
+          "tl": "tahanan ng magulang",
+          "vi": "nhà cha mẹ"
+        },
+        {
+          "id": 8100,
+          "tl": "kapatid na lalaki",
+          "vi": "anh, em trai"
+        }
+      ]
     },
     {
       "id": 9,
@@ -2763,7 +4266,508 @@
       ],
       "dinh_nghia": "Ang anak ng iyong magulang na kasama mo.",
       "bai_hoc": "Đối tác như kapatid: tin nhau thật, nhưng vẫn ký hợp đồng rõ ràng.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 9001,
+          "tl": "kapatid",
+          "vi": "anh chị em"
+        },
+        {
+          "id": 9002,
+          "tl": "kuya",
+          "vi": "anh trai"
+        },
+        {
+          "id": 9003,
+          "tl": "ate",
+          "vi": "chị gái"
+        },
+        {
+          "id": 9004,
+          "tl": "diko",
+          "vi": "anh trai (thân mật)"
+        },
+        {
+          "id": 9005,
+          "tl": "ditse",
+          "vi": "chị gái (thân mật)"
+        },
+        {
+          "id": 9006,
+          "tl": "sangko",
+          "vi": "anh cả"
+        },
+        {
+          "id": 9007,
+          "tl": "panganay",
+          "vi": "con cả"
+        },
+        {
+          "id": 9008,
+          "tl": "bunso",
+          "vi": "con út"
+        },
+        {
+          "id": 9009,
+          "tl": "gitnang anak",
+          "vi": "con giữa"
+        },
+        {
+          "id": 9010,
+          "tl": "kadugo",
+          "vi": "cùng máu mủ"
+        },
+        {
+          "id": 9011,
+          "tl": "dugo",
+          "vi": "máu"
+        },
+        {
+          "id": 9012,
+          "tl": "kambal",
+          "vi": "sinh đôi"
+        },
+        {
+          "id": 9013,
+          "tl": "ampon",
+          "vi": "con nuôi"
+        },
+        {
+          "id": 9014,
+          "tl": "kapatid sa ama",
+          "vi": "anh em cùng cha"
+        },
+        {
+          "id": 9015,
+          "tl": "kapatid sa ina",
+          "vi": "anh em cùng mẹ"
+        },
+        {
+          "id": 9016,
+          "tl": "kapatid sa tiyan",
+          "vi": "anh em cùng mẹ"
+        },
+        {
+          "id": 9017,
+          "tl": "magkakapatid",
+          "vi": "anh chị em ruột"
+        },
+        {
+          "id": 9018,
+          "tl": "magkakamag-anak",
+          "vi": "họ hàng"
+        },
+        {
+          "id": 9019,
+          "tl": "kamag-anak",
+          "vi": "họ hàng"
+        },
+        {
+          "id": 9020,
+          "tl": "pinsan",
+          "vi": "anh chị em họ"
+        },
+        {
+          "id": 9021,
+          "tl": "pinsang buo",
+          "vi": "anh em họ ruột"
+        },
+        {
+          "id": 9022,
+          "tl": "pamangkin",
+          "vi": "cháu"
+        },
+        {
+          "id": 9023,
+          "tl": "tiyo",
+          "vi": "chú, cậu"
+        },
+        {
+          "id": 9024,
+          "tl": "tiya",
+          "vi": "cô, dì"
+        },
+        {
+          "id": 9025,
+          "tl": "lolo",
+          "vi": "ông"
+        },
+        {
+          "id": 9026,
+          "tl": "lola",
+          "vi": "bà"
+        },
+        {
+          "id": 9027,
+          "tl": "apo",
+          "vi": "cháu"
+        },
+        {
+          "id": 9028,
+          "tl": "magulang",
+          "vi": "cha mẹ"
+        },
+        {
+          "id": 9029,
+          "tl": "ama",
+          "vi": "cha"
+        },
+        {
+          "id": 9030,
+          "tl": "ina",
+          "vi": "mẹ"
+        },
+        {
+          "id": 9031,
+          "tl": "anak",
+          "vi": "con"
+        },
+        {
+          "id": 9032,
+          "tl": "pamilya",
+          "vi": "gia đình"
+        },
+        {
+          "id": 9033,
+          "tl": "angkan",
+          "vi": "dòng họ"
+        },
+        {
+          "id": 9034,
+          "tl": "lahi",
+          "vi": "dòng giống"
+        },
+        {
+          "id": 9035,
+          "tl": "ninuno",
+          "vi": "tổ tiên"
+        },
+        {
+          "id": 9036,
+          "tl": "henerasyon",
+          "vi": "thế hệ"
+        },
+        {
+          "id": 9037,
+          "tl": "magkapatid na lalaki",
+          "vi": "anh em trai"
+        },
+        {
+          "id": 9038,
+          "tl": "magkapatid na babae",
+          "vi": "chị em gái"
+        },
+        {
+          "id": 9039,
+          "tl": "panganay na kapatid",
+          "vi": "anh, chị cả"
+        },
+        {
+          "id": 9040,
+          "tl": "nakababatang kapatid",
+          "vi": "em"
+        },
+        {
+          "id": 9041,
+          "tl": "nakatatandang kapatid",
+          "vi": "anh, chị"
+        },
+        {
+          "id": 9042,
+          "tl": "kapatid na lalaki",
+          "vi": "anh, em trai"
+        },
+        {
+          "id": 9043,
+          "tl": "kapatid na babae",
+          "vi": "chị, em gái"
+        },
+        {
+          "id": 9044,
+          "tl": "magkasing-edad",
+          "vi": "cùng tuổi"
+        },
+        {
+          "id": 9045,
+          "tl": "magkalapit ang edad",
+          "vi": "gần tuổi nhau"
+        },
+        {
+          "id": 9046,
+          "tl": "magkalayo ang edad",
+          "vi": "cách tuổi nhau"
+        },
+        {
+          "id": 9047,
+          "tl": "pagkakaiba ng edad",
+          "vi": "chênh lệch tuổi"
+        },
+        {
+          "id": 9048,
+          "tl": "tagapag-alaga",
+          "vi": "người chăm sóc"
+        },
+        {
+          "id": 9049,
+          "tl": "pag-aalaga ng kapatid",
+          "vi": "trông em"
+        },
+        {
+          "id": 9050,
+          "tl": "pagtuturo sa kapatid",
+          "vi": "dạy em"
+        },
+        {
+          "id": 9051,
+          "tl": "paglalaro ng magkapatid",
+          "vi": "chơi cùng anh chị em"
+        },
+        {
+          "id": 9052,
+          "tl": "pagtatalo",
+          "vi": "cãi nhau"
+        },
+        {
+          "id": 9053,
+          "tl": "pag-aaway",
+          "vi": "đánh nhau"
+        },
+        {
+          "id": 9054,
+          "tl": "pagkakasundo",
+          "vi": "hòa giải"
+        },
+        {
+          "id": 9055,
+          "tl": "pagpapatawad",
+          "vi": "sự tha thứ"
+        },
+        {
+          "id": 9056,
+          "tl": "pagtutulungan",
+          "vi": "giúp đỡ nhau"
+        },
+        {
+          "id": 9057,
+          "tl": "pagmamahalan",
+          "vi": "yêu thương nhau"
+        },
+        {
+          "id": 9058,
+          "tl": "pagtitiwala",
+          "vi": "tin tưởng"
+        },
+        {
+          "id": 9059,
+          "tl": "paghihingi ng pahintulot",
+          "vi": "xin phép"
+        },
+        {
+          "id": 9060,
+          "tl": "pagtulong sa gawaing bahay",
+          "vi": "giúp việc nhà"
+        },
+        {
+          "id": 9061,
+          "tl": "pagsalo sa pagkain",
+          "vi": "chia phần ăn"
+        },
+        {
+          "id": 9062,
+          "tl": "pagbabahagi ng laruan",
+          "vi": "chia đồ chơi"
+        },
+        {
+          "id": 9063,
+          "tl": "pagtanggap",
+          "vi": "sự đón nhận"
+        },
+        {
+          "id": 9064,
+          "tl": "paggalang sa nakatatanda",
+          "vi": "kính trọng người lớn"
+        },
+        {
+          "id": 9065,
+          "tl": "pagmamalasakit",
+          "vi": "quan tâm"
+        },
+        {
+          "id": 9066,
+          "tl": "pag-aaruga",
+          "vi": "sự chăm sóc"
+        },
+        {
+          "id": 9067,
+          "tl": "pagpapasaya",
+          "vi": "làm vui"
+        },
+        {
+          "id": 9068,
+          "tl": "pagpapatawa",
+          "vi": "làm cười"
+        },
+        {
+          "id": 9069,
+          "tl": "pag-aliw",
+          "vi": "an ủi"
+        },
+        {
+          "id": 9070,
+          "tl": "pagpapayo",
+          "vi": "khuyên bảo"
+        },
+        {
+          "id": 9071,
+          "tl": "pangaral",
+          "vi": "lời khuyên"
+        },
+        {
+          "id": 9072,
+          "tl": "tagubilin",
+          "vi": "lời dặn dò"
+        },
+        {
+          "id": 9073,
+          "tl": "halimbawa",
+          "vi": "tấm gương"
+        },
+        {
+          "id": 9074,
+          "tl": "mabuting halimbawa",
+          "vi": "gương tốt"
+        },
+        {
+          "id": 9075,
+          "tl": "pagkakaisa",
+          "vi": "đoàn kết"
+        },
+        {
+          "id": 9076,
+          "tl": "pagsasama-sama",
+          "vi": "sum họp"
+        },
+        {
+          "id": 9077,
+          "tl": "pagsasalo-salo",
+          "vi": "ăn chung vui"
+        },
+        {
+          "id": 9078,
+          "tl": "handaan",
+          "vi": "tiệc"
+        },
+        {
+          "id": 9079,
+          "tl": "salu-salo",
+          "vi": "bữa tiệc chung"
+        },
+        {
+          "id": 9080,
+          "tl": "regalo",
+          "vi": "quà"
+        },
+        {
+          "id": 9081,
+          "tl": "pagbibigay",
+          "vi": "trao tặng"
+        },
+        {
+          "id": 9082,
+          "tl": "kaarawan",
+          "vi": "sinh nhật"
+        },
+        {
+          "id": 9083,
+          "tl": "pista",
+          "vi": "lễ hội"
+        },
+        {
+          "id": 9084,
+          "tl": "Pasko",
+          "vi": "Giáng sinh"
+        },
+        {
+          "id": 9085,
+          "tl": "Bagong Taon",
+          "vi": "Năm mới"
+        },
+        {
+          "id": 9086,
+          "tl": "bakasyon",
+          "vi": "kỳ nghỉ"
+        },
+        {
+          "id": 9087,
+          "tl": "pasyal",
+          "vi": "đi chơi"
+        },
+        {
+          "id": 9088,
+          "tl": "larawan",
+          "vi": "ảnh"
+        },
+        {
+          "id": 9089,
+          "tl": "alaala",
+          "vi": "kỷ niệm"
+        },
+        {
+          "id": 9090,
+          "tl": "kuwentuhan",
+          "vi": "trò chuyện"
+        },
+        {
+          "id": 9091,
+          "tl": "tawanan",
+          "vi": "tiếng cười"
+        },
+        {
+          "id": 9092,
+          "tl": "iyakan",
+          "vi": "tiếng khóc"
+        },
+        {
+          "id": 9093,
+          "tl": "biruan",
+          "vi": "đùa giỡn"
+        },
+        {
+          "id": 9094,
+          "tl": "asaran",
+          "vi": "trêu chọc"
+        },
+        {
+          "id": 9095,
+          "tl": "awayan",
+          "vi": "chỗ cãi nhau"
+        },
+        {
+          "id": 9096,
+          "tl": "tampuhan",
+          "vi": "giận dỗi"
+        },
+        {
+          "id": 9097,
+          "tl": "lambingan",
+          "vi": "âu yếm"
+        },
+        {
+          "id": 9098,
+          "tl": "pagtitiis",
+          "vi": "chịu đựng"
+        },
+        {
+          "id": 9099,
+          "tl": "pagsasakripisyo",
+          "vi": "sự hy sinh"
+        },
+        {
+          "id": 9100,
+          "tl": "pagtulong sa kapatid",
+          "vi": "giúp đỡ anh chị em"
+        }
+      ]
     },
     {
       "id": 10,
@@ -2786,7 +4790,508 @@
       ],
       "dinh_nghia": "Ang pagrespeto at pagsunod sa ama at ina.",
       "bai_hoc": "Paggalang với người đi trước là văn hóa doanh nghiệp; hiếu thảo cũng là cách giữ chữ tín.",
-      "tu_vung": []
+      "tu_vung": [
+        {
+          "id": 10001,
+          "tl": "paggalang",
+          "vi": "sự kính trọng"
+        },
+        {
+          "id": 10002,
+          "tl": "paggalang sa magulang",
+          "vi": "hiếu thảo"
+        },
+        {
+          "id": 10003,
+          "tl": "pagmamahal sa magulang",
+          "vi": "yêu cha mẹ"
+        },
+        {
+          "id": 10004,
+          "tl": "pagsunod",
+          "vi": "sự vâng lời"
+        },
+        {
+          "id": 10005,
+          "tl": "pagtitiwala",
+          "vi": "tin tưởng"
+        },
+        {
+          "id": 10006,
+          "tl": "pasasalamat",
+          "vi": "lòng biết ơn"
+        },
+        {
+          "id": 10007,
+          "tl": "utang na loob",
+          "vi": "ơn nghĩa"
+        },
+        {
+          "id": 10008,
+          "tl": "kabutihang-loob",
+          "vi": "lòng tốt"
+        },
+        {
+          "id": 10009,
+          "tl": "awa",
+          "vi": "lòng thương"
+        },
+        {
+          "id": 10010,
+          "tl": "malasakit",
+          "vi": "sự quan tâm"
+        },
+        {
+          "id": 10011,
+          "tl": "pag-aalaga",
+          "vi": "chăm sóc"
+        },
+        {
+          "id": 10012,
+          "tl": "pag-aaruga",
+          "vi": "nuôi dưỡng"
+        },
+        {
+          "id": 10013,
+          "tl": "pagpapalaki",
+          "vi": "nuôi dạy"
+        },
+        {
+          "id": 10014,
+          "tl": "pagpapakain",
+          "vi": "cho ăn"
+        },
+        {
+          "id": 10015,
+          "tl": "pagpapaligo",
+          "vi": "tắm rửa"
+        },
+        {
+          "id": 10016,
+          "tl": "pagpapagamot",
+          "vi": "chữa bệnh"
+        },
+        {
+          "id": 10017,
+          "tl": "paghahatid",
+          "vi": "đưa đón"
+        },
+        {
+          "id": 10018,
+          "tl": "pagtuturo",
+          "vi": "dạy dỗ"
+        },
+        {
+          "id": 10019,
+          "tl": "pagpapayo",
+          "vi": "khuyên nhủ"
+        },
+        {
+          "id": 10020,
+          "tl": "pangaral",
+          "vi": "lời khuyên"
+        },
+        {
+          "id": 10021,
+          "tl": "tagubilin",
+          "vi": "lời dặn dò"
+        },
+        {
+          "id": 10022,
+          "tl": "halimbawa",
+          "vi": "tấm gương"
+        },
+        {
+          "id": 10023,
+          "tl": "pagbibigay ng baon",
+          "vi": "cho tiền ăn học"
+        },
+        {
+          "id": 10024,
+          "tl": "pagpapaaral",
+          "vi": "cho đi học"
+        },
+        {
+          "id": 10025,
+          "tl": "pagtatapos",
+          "vi": "tốt nghiệp"
+        },
+        {
+          "id": 10026,
+          "tl": "diploma",
+          "vi": "bằng tốt nghiệp"
+        },
+        {
+          "id": 10027,
+          "tl": "tagumpay",
+          "vi": "thành công"
+        },
+        {
+          "id": 10028,
+          "tl": "paggawa ng mabuti",
+          "vi": "làm điều tốt"
+        },
+        {
+          "id": 10029,
+          "tl": "pag-iwas sa kasamaan",
+          "vi": "tránh điều xấu"
+        },
+        {
+          "id": 10030,
+          "tl": "pagbibigay ng regalo",
+          "vi": "tặng quà"
+        },
+        {
+          "id": 10031,
+          "tl": "pagdalaw",
+          "vi": "thăm hỏi"
+        },
+        {
+          "id": 10032,
+          "tl": "pagtawag sa telepono",
+          "vi": "gọi điện"
+        },
+        {
+          "id": 10033,
+          "tl": "pagpapadalhan ng sulat",
+          "vi": "gửi thư"
+        },
+        {
+          "id": 10034,
+          "tl": "pagpapadala ng pera",
+          "vi": "gửi tiền"
+        },
+        {
+          "id": 10035,
+          "tl": "pagtulong sa magulang",
+          "vi": "giúp đỡ cha mẹ"
+        },
+        {
+          "id": 10036,
+          "tl": "pagtulong sa bayan",
+          "vi": "giúp đất nước"
+        },
+        {
+          "id": 10037,
+          "tl": "pagtulong sa kapwa",
+          "vi": "giúp mọi người"
+        },
+        {
+          "id": 10038,
+          "tl": "paggalang sa matanda",
+          "vi": "kính người lớn"
+        },
+        {
+          "id": 10039,
+          "tl": "paggalang sa nakatatanda",
+          "vi": "kính bậc trên"
+        },
+        {
+          "id": 10040,
+          "tl": "paggalang sa guro",
+          "vi": "kính thầy"
+        },
+        {
+          "id": 10041,
+          "tl": "paggalang sa kapitbahay",
+          "vi": "kính hàng xóm"
+        },
+        {
+          "id": 10042,
+          "tl": "pagbati",
+          "vi": "lời chào"
+        },
+        {
+          "id": 10043,
+          "tl": "po at opo",
+          "vi": "lời lễ phép"
+        },
+        {
+          "id": 10044,
+          "tl": "pagmamano",
+          "vi": "cúi chào tay người lớn"
+        },
+        {
+          "id": 10045,
+          "tl": "pagmamano sa lolo",
+          "vi": "chào ông"
+        },
+        {
+          "id": 10046,
+          "tl": "pagmamano sa lola",
+          "vi": "chào bà"
+        },
+        {
+          "id": 10047,
+          "tl": "paghalik sa kamay",
+          "vi": "hôn tay"
+        },
+        {
+          "id": 10048,
+          "tl": "pagyakap",
+          "vi": "ôm"
+        },
+        {
+          "id": 10049,
+          "tl": "paghalik sa noo",
+          "vi": "hôn trán"
+        },
+        {
+          "id": 10050,
+          "tl": "pag-aalay ng bulaklak",
+          "vi": "dâng hoa"
+        },
+        {
+          "id": 10051,
+          "tl": "pag-aalay ng dasal",
+          "vi": "dâng lời cầu nguyện"
+        },
+        {
+          "id": 10052,
+          "tl": "pagdarasal",
+          "vi": "cầu nguyện"
+        },
+        {
+          "id": 10053,
+          "tl": "pagdarasal para sa pamilya",
+          "vi": "cầu cho gia đình"
+        },
+        {
+          "id": 10054,
+          "tl": "pagsisimba",
+          "vi": "đi lễ"
+        },
+        {
+          "id": 10055,
+          "tl": "paglilingkod",
+          "vi": "phục vụ"
+        },
+        {
+          "id": 10056,
+          "tl": "paglilingkod sa Diyos",
+          "vi": "phục vụ Chúa"
+        },
+        {
+          "id": 10057,
+          "tl": "paglilingkod sa pamilya",
+          "vi": "phục vụ gia đình"
+        },
+        {
+          "id": 10058,
+          "tl": "kabanalan",
+          "vi": "lòng đạo đức"
+        },
+        {
+          "id": 10059,
+          "tl": "pagiging mabuting anak",
+          "vi": "làm con ngoan"
+        },
+        {
+          "id": 10060,
+          "tl": "pagiging mabuting magulang",
+          "vi": "làm cha mẹ tốt"
+        },
+        {
+          "id": 10061,
+          "tl": "pagiging mabuting tao",
+          "vi": "làm người tốt"
+        },
+        {
+          "id": 10062,
+          "tl": "pagiging tapat",
+          "vi": "trung thực"
+        },
+        {
+          "id": 10063,
+          "tl": "pagiging masipag",
+          "vi": "siêng năng"
+        },
+        {
+          "id": 10064,
+          "tl": "pagiging magalang",
+          "vi": "lễ phép"
+        },
+        {
+          "id": 10065,
+          "tl": "pagiging mapagbigay",
+          "vi": "hào phóng"
+        },
+        {
+          "id": 10066,
+          "tl": "pagiging mapagmahal",
+          "vi": "giàu tình thương"
+        },
+        {
+          "id": 10067,
+          "tl": "pagiging masunurin",
+          "vi": "vâng lời"
+        },
+        {
+          "id": 10068,
+          "tl": "pagiging matulungin",
+          "vi": "hay giúp đỡ"
+        },
+        {
+          "id": 10069,
+          "tl": "pagiging maalalahanin",
+          "vi": "ân cần"
+        },
+        {
+          "id": 10070,
+          "tl": "pagiging matulungin sa bahay",
+          "vi": "giúp việc nhà"
+        },
+        {
+          "id": 10071,
+          "tl": "pagsunod sa aral",
+          "vi": "nghe lời dạy"
+        },
+        {
+          "id": 10072,
+          "tl": "pagsunod sa utos",
+          "vi": "tuân lệnh"
+        },
+        {
+          "id": 10073,
+          "tl": "pag-iwas sa away",
+          "vi": "tránh cãi vã"
+        },
+        {
+          "id": 10074,
+          "tl": "pag-iwas sa gulo",
+          "vi": "tránh rắc rối"
+        },
+        {
+          "id": 10075,
+          "tl": "pagpigil sa galit",
+          "vi": "kiềm chế giận"
+        },
+        {
+          "id": 10076,
+          "tl": "pagtitimpi",
+          "vi": "tự chủ"
+        },
+        {
+          "id": 10077,
+          "tl": "pagtitiis",
+          "vi": "chịu đựng"
+        },
+        {
+          "id": 10078,
+          "tl": "paghihirap",
+          "vi": "sự khó nhọc"
+        },
+        {
+          "id": 10079,
+          "tl": "hirap ng magulang",
+          "vi": "nỗi vất vả của cha mẹ"
+        },
+        {
+          "id": 10080,
+          "tl": "sakripisyo",
+          "vi": "sự hy sinh"
+        },
+        {
+          "id": 10081,
+          "tl": "pagod",
+          "vi": "mệt mỏi"
+        },
+        {
+          "id": 10082,
+          "tl": "pagpupuyat",
+          "vi": "thức khuya"
+        },
+        {
+          "id": 10083,
+          "tl": "paggising ng maaga",
+          "vi": "dậy sớm"
+        },
+        {
+          "id": 10084,
+          "tl": "pagtatrabaho",
+          "vi": "làm việc"
+        },
+        {
+          "id": 10085,
+          "tl": "paghahanapbuhay",
+          "vi": "kiếm sống"
+        },
+        {
+          "id": 10086,
+          "tl": "kita",
+          "vi": "thu nhập"
+        },
+        {
+          "id": 10087,
+          "tl": "sweldo",
+          "vi": "lương"
+        },
+        {
+          "id": 10088,
+          "tl": "bayarin",
+          "vi": "hóa đơn"
+        },
+        {
+          "id": 10089,
+          "tl": "gastos",
+          "vi": "chi phí"
+        },
+        {
+          "id": 10090,
+          "tl": "ipon",
+          "vi": "tiền tiết kiệm"
+        },
+        {
+          "id": 10091,
+          "tl": "yaman",
+          "vi": "của cải"
+        },
+        {
+          "id": 10092,
+          "tl": "bahay",
+          "vi": "nhà"
+        },
+        {
+          "id": 10093,
+          "tl": "lupa",
+          "vi": "đất"
+        },
+        {
+          "id": 10094,
+          "tl": "mana",
+          "vi": "di sản"
+        },
+        {
+          "id": 10095,
+          "tl": "pamana",
+          "vi": "phần thừa kế"
+        },
+        {
+          "id": 10096,
+          "tl": "kalooban",
+          "vi": "tấm lòng"
+        },
+        {
+          "id": 10097,
+          "tl": "puso",
+          "vi": "trái tim"
+        },
+        {
+          "id": 10098,
+          "tl": "budhi",
+          "vi": "lương tâm"
+        },
+        {
+          "id": 10099,
+          "tl": "dangal",
+          "vi": "phẩm giá"
+        },
+        {
+          "id": 10100,
+          "tl": "karangalan",
+          "vi": "danh dự"
+        }
+      ]
     },
     {
       "id": 11,
